@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-11-29T07:27:35.121713+00:00",
+  "generated_at": "2026-11-29T20:31:28.761675+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -110,8 +110,8 @@
           "RB"
         ],
         "full_name": "Emanuel Wilson",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Coach's Decision",
+        "injury_status": "Out",
         "player_id": "11435",
         "position": "RB",
         "status": "Active",
@@ -614,11 +614,11 @@
       "4046",
       "8138",
       "6813",
-      "5872",
+      "8112",
       "6794",
       "7569",
-      "5022",
-      "12495",
+      "10236",
+      "12512",
       "9224"
     ],
     "taxi": [
