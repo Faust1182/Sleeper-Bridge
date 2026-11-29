@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-11-28T20:02:03.865471+00:00",
+  "generated_at": "2026-11-29T07:27:35.121713+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -223,7 +223,7 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 8,
+        "depth_chart_order": 7,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"

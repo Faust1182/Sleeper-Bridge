@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-11-28T20:02:03.865471+00:00",
+  "generated_at": "2026-11-29T07:27:35.121713+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": null,
@@ -2706,7 +2706,7 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 8,
+        "depth_chart_order": 7,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -4177,7 +4177,7 @@
     "12472": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 6,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4330,7 +4330,7 @@
     "12489": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 7,
+      "depth_chart_order": 6,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4448,7 +4448,7 @@
     },
     "12497": {
       "active": true,
-      "age": 23,
+      "age": 24,
       "depth_chart_order": 4,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
@@ -5351,7 +5351,7 @@
     "13288": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5623,7 +5623,7 @@
     "13329": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 8,
+      "depth_chart_order": 7,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6115,7 +6115,7 @@
     },
     "2449": {
       "active": true,
-      "age": 32,
+      "age": 33,
       "depth_chart_order": 1,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
@@ -6871,10 +6871,10 @@
       ],
       "full_name": "A.J. Brown",
       "injury_body_part": "Hamstring",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "player_id": "5859",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "team": "NE",
       "years_exp": 7
     },
@@ -7204,7 +7204,7 @@
     "6806": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -7543,7 +7543,7 @@
     },
     "7571": {
       "active": true,
-      "age": 26,
+      "age": 27,
       "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
@@ -7782,7 +7782,7 @@
     "8126": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 7,
+      "depth_chart_order": 6,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -8598,7 +8598,7 @@
     "9508": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -10039,7 +10039,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -10089,7 +10089,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 4,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
@@ -10679,7 +10679,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -10798,7 +10798,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -11321,7 +11321,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11593,7 +11593,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 6,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12965,10 +12965,10 @@
           ],
           "full_name": "A.J. Brown",
           "injury_body_part": "Hamstring",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "player_id": "5859",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "NE",
           "years_exp": 7
         },
@@ -12991,7 +12991,7 @@
         },
         {
           "active": true,
-          "age": 26,
+          "age": 27,
           "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
@@ -14502,7 +14502,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 8,
+          "depth_chart_order": 7,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -15061,7 +15061,7 @@
         },
         {
           "active": true,
-          "age": 32,
+          "age": 33,
           "depth_chart_order": 1,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
@@ -15368,7 +15368,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -24781,11 +24781,11 @@
             "4943",
             "7588",
             "4034",
-            "9997",
+            "2216",
             "6801",
             "2449",
             "8130",
-            "2216",
+            "5850",
             "7594"
           ],
           "starters_points": [
