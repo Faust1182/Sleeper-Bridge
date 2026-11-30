@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-11-29T20:31:28.761675+00:00",
+  "generated_at": "2026-11-30T08:22:30.860185+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -104,7 +104,7 @@
       {
         "active": true,
         "age": 27,
-        "depth_chart_order": 3,
+        "depth_chart_order": 6,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -161,8 +161,8 @@
           "RB"
         ],
         "full_name": "Ollie Gordon II",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Knee",
+        "injury_status": "Questionable",
         "player_id": "12495",
         "position": "RB",
         "status": "Active",
@@ -223,7 +223,7 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 7,
+        "depth_chart_order": 5,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -348,8 +348,8 @@
           "WR"
         ],
         "full_name": "Deebo Samuel Sr.",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Shoulder",
+        "injury_status": "Questionable",
         "player_id": "5872",
         "position": "WR",
         "status": "Active",
@@ -495,7 +495,7 @@
       {
         "active": true,
         "age": 27,
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
