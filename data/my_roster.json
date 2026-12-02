@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-01T02:03:06.915086+00:00",
+  "generated_at": "2026-12-02T02:30:13.261186+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -72,9 +72,9 @@
       "allow_pn_inactive_starters": "on",
       "allow_pn_player_injury_status": "on",
       "allow_pn_scoring": "on",
-      "record": "LWLWLLWLWLW",
+      "record": "LWLWLLWLWLWW",
       "restrict_pn_scoring_starters_only": "on",
-      "streak": "1W"
+      "streak": "2W"
     },
     "owner": {
       "display_name": "mklaszky25",
@@ -104,7 +104,7 @@
       {
         "active": true,
         "age": 27,
-        "depth_chart_order": 6,
+        "depth_chart_order": 3,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -121,7 +121,7 @@
       {
         "active": true,
         "age": 25,
-        "depth_chart_order": 3,
+        "depth_chart_order": 4,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -189,7 +189,7 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -223,7 +223,7 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 5,
+        "depth_chart_order": 6,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -240,7 +240,7 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -359,7 +359,7 @@
       {
         "active": true,
         "age": 31,
-        "depth_chart_order": 6,
+        "depth_chart_order": 5,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
@@ -495,7 +495,7 @@
       {
         "active": true,
         "age": 27,
-        "depth_chart_order": 5,
+        "depth_chart_order": 4,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -597,18 +597,18 @@
     ],
     "roster_id": 11,
     "settings": {
-      "fpts": 1178,
-      "fpts_against": 1130,
-      "fpts_against_decimal": 22,
-      "fpts_decimal": 68,
+      "fpts": 1288,
+      "fpts_against": 1211,
+      "fpts_against_decimal": 86,
+      "fpts_decimal": 4,
       "losses": 6,
-      "ppts": 1436,
-      "ppts_decimal": 12,
+      "ppts": 1567,
+      "ppts_decimal": 8,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 135,
       "waiver_position": 6,
-      "wins": 5
+      "wins": 6
     },
     "starters": [
       "4046",
