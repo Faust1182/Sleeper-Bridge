@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-02T02:30:13.261186+00:00",
+  "generated_at": "2026-12-03T07:20:52.706497+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -110,8 +110,8 @@
           "RB"
         ],
         "full_name": "Emanuel Wilson",
-        "injury_body_part": "Coach's Decision",
-        "injury_status": "Out",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "11435",
         "position": "RB",
         "status": "Active",
@@ -161,7 +161,7 @@
           "RB"
         ],
         "full_name": "Ollie Gordon II",
-        "injury_body_part": "Knee",
+        "injury_body_part": "Ankle",
         "injury_status": "Questionable",
         "player_id": "12495",
         "position": "RB",
@@ -195,8 +195,8 @@
           "WR"
         ],
         "full_name": "Chimere Dike",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Shoulder",
+        "injury_status": "Questionable",
         "player_id": "12540",
         "position": "WR",
         "status": "Active",
@@ -308,14 +308,14 @@
       {
         "active": true,
         "age": 31,
-        "depth_chart_order": 1,
+        "depth_chart_order": 5,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
         ],
         "full_name": "Dallas Goedert",
         "injury_body_part": "Shoulder",
-        "injury_status": "Out",
+        "injury_status": "Doubtful",
         "player_id": "5022",
         "position": "TE",
         "status": "Active",
