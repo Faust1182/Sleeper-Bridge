@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-04T20:50:44.319741+00:00",
+  "generated_at": "2026-12-05T07:45:59.378393+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": null,
@@ -2798,7 +2798,7 @@
         ],
         "full_name": "Dallas Goedert",
         "injury_body_part": "Shoulder",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "player_id": "5022",
         "position": "TE",
         "status": "Active",
@@ -2825,14 +2825,14 @@
       {
         "active": true,
         "age": 30,
-        "depth_chart_order": 2,
+        "depth_chart_order": 9,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
         ],
         "full_name": "Deebo Samuel Sr.",
         "injury_body_part": "Shoulder",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "5872",
         "position": "WR",
         "status": "Active",
@@ -3157,7 +3157,7 @@
     "10218": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -3174,7 +3174,7 @@
     "10219": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -3571,8 +3571,8 @@
         "RB"
       ],
       "full_name": "Will Shipley",
-      "injury_body_part": "Foot",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "11577",
       "position": "RB",
       "status": "Active",
@@ -3871,7 +3871,7 @@
     "11628": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -4075,7 +4075,7 @@
     "11655": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4279,14 +4279,14 @@
     "12481": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 1,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
       ],
       "full_name": "Cam Skattebo",
       "injury_body_part": "Calf",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "12481",
       "position": "RB",
       "status": "Active",
@@ -4398,14 +4398,14 @@
     "12490": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 1,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
       ],
       "full_name": "Bhayshul Tuten",
       "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "12490",
       "position": "RB",
       "status": "Active",
@@ -4568,7 +4568,7 @@
     "12501": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -4687,7 +4687,7 @@
     "12508": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "QB",
       "fantasy_positions": [
         "QB"
@@ -4772,7 +4772,7 @@
     "12517": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 3,
+      "depth_chart_order": 6,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -4823,7 +4823,7 @@
     "12521": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -5113,14 +5113,14 @@
     "12634": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Jordan Watkins",
-      "injury_body_part": "Groin",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "12634",
       "position": "WR",
       "status": "Active",
@@ -5844,7 +5844,7 @@
     "13380": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 6,
+      "depth_chart_order": 9,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -6116,7 +6116,7 @@
     "1479": {
       "active": true,
       "age": 34,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -6286,7 +6286,7 @@
     "3286": {
       "active": true,
       "age": 32,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6581,8 +6581,8 @@
         "RB"
       ],
       "full_name": "Austin Ekeler",
-      "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "4663",
       "position": "RB",
       "status": "Active",
@@ -6598,8 +6598,8 @@
         "RB"
       ],
       "full_name": "Saquon Barkley",
-      "injury_body_part": "Neck",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "4866",
       "position": "RB",
       "status": "Active",
@@ -6786,7 +6786,7 @@
       ],
       "full_name": "Dallas Goedert",
       "injury_body_part": "Shoulder",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "player_id": "5022",
       "position": "TE",
       "status": "Active",
@@ -6915,14 +6915,14 @@
     "5872": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 2,
+      "depth_chart_order": 9,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Deebo Samuel Sr.",
       "injury_body_part": "Shoulder",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "5872",
       "position": "WR",
       "status": "Active",
@@ -6938,8 +6938,8 @@
         "RB"
       ],
       "full_name": "David Montgomery",
-      "injury_body_part": "Foot",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "5892",
       "position": "RB",
       "status": "Active",
@@ -6989,8 +6989,8 @@
         "WR"
       ],
       "full_name": "Jakobi Meyers",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "5947",
       "position": "WR",
       "status": "Active",
@@ -7051,7 +7051,7 @@
     "6130": {
       "active": true,
       "age": 29,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -7272,7 +7272,7 @@
     "6826": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -8088,7 +8088,7 @@
     "8167": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -8111,8 +8111,8 @@
         "TE"
       ],
       "full_name": "Greg Dulcich",
-      "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8172",
       "position": "TE",
       "status": "Active",
@@ -8145,7 +8145,7 @@
         "QB"
       ],
       "full_name": "Brock Purdy",
-      "injury_body_part": "Ankle",
+      "injury_body_part": "Personal",
       "injury_status": "Questionable",
       "player_id": "8183",
       "position": "QB",
@@ -8394,14 +8394,14 @@
     "9480": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 1,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
       ],
       "full_name": "Brenton Strange",
       "injury_body_part": "Concussion",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "9480",
       "position": "TE",
       "status": "Active",
@@ -8462,14 +8462,14 @@
     "9487": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 4,
+      "depth_chart_order": 7,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Parker Washington",
       "injury_body_part": "Shoulder",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "9487",
       "position": "WR",
       "status": "Active",
@@ -8570,8 +8570,8 @@
         "WR"
       ],
       "full_name": "Tank Dell",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Shoulder",
+      "injury_status": "Questionable",
       "player_id": "9502",
       "position": "WR",
       "status": "Active",
@@ -8588,7 +8588,7 @@
       ],
       "full_name": "Kayshon Boutte",
       "injury_body_part": "Hip",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "9504",
       "position": "WR",
       "status": "Active",
@@ -8842,7 +8842,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8893,7 +8893,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9149,7 +9149,7 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9183,7 +9183,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -9217,7 +9217,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -9324,7 +9324,7 @@
         "7525",
         "1466",
         "9500",
-        "13317"
+        "6130"
       ],
       "taxi": [
         "12543",
@@ -9351,7 +9351,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9453,7 +9453,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -9646,8 +9646,8 @@
             "WR"
           ],
           "full_name": "Jakobi Meyers",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5947",
           "position": "WR",
           "status": "Active",
@@ -9725,14 +9725,14 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 1,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
           ],
           "full_name": "Brenton Strange",
           "injury_body_part": "Concussion",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "9480",
           "position": "TE",
           "status": "Active",
@@ -9748,8 +9748,8 @@
             "WR"
           ],
           "full_name": "Tank Dell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Questionable",
           "player_id": "9502",
           "position": "WR",
           "status": "Active",
@@ -9971,7 +9971,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10056,14 +10056,14 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 1,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Bhayshul Tuten",
           "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "12490",
           "position": "RB",
           "status": "Active",
@@ -10873,7 +10873,7 @@
           ],
           "full_name": "Kayshon Boutte",
           "injury_body_part": "Hip",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "9504",
           "position": "WR",
           "status": "Active",
@@ -11253,7 +11253,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 6,
+          "depth_chart_order": 9,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11395,8 +11395,8 @@
             "TE"
           ],
           "full_name": "Greg Dulcich",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8172",
           "position": "TE",
           "status": "Active",
@@ -11786,8 +11786,8 @@
             "RB"
           ],
           "full_name": "Austin Ekeler",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "4663",
           "position": "RB",
           "status": "Active",
@@ -12275,7 +12275,7 @@
         {
           "active": true,
           "age": 32,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12400,8 +12400,8 @@
             "RB"
           ],
           "full_name": "David Montgomery",
-          "injury_body_part": "Foot",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5892",
           "position": "RB",
           "status": "Active",
@@ -12930,8 +12930,8 @@
             "RB"
           ],
           "full_name": "Saquon Barkley",
-          "injury_body_part": "Neck",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "4866",
           "position": "RB",
           "status": "Active",
@@ -13094,14 +13094,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 4,
+          "depth_chart_order": 7,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Parker Washington",
           "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "9487",
           "position": "WR",
           "status": "Active",
@@ -13344,14 +13344,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 1,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Cam Skattebo",
           "injury_body_part": "Calf",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "12481",
           "position": "RB",
           "status": "Active",
@@ -13378,7 +13378,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -13395,7 +13395,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 6,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -13429,14 +13429,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Jordan Watkins",
-          "injury_body_part": "Groin",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "12634",
           "position": "WR",
           "status": "Active",
@@ -13774,7 +13774,7 @@
         "8134",
         "9484",
         "5846",
-        "12481"
+        "13294"
       ],
       "taxi": [
         "11565",
@@ -13801,7 +13801,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -14594,7 +14594,7 @@
           ],
           "full_name": "Dallas Goedert",
           "injury_body_part": "Shoulder",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "player_id": "5022",
           "position": "TE",
           "status": "Active",
@@ -14621,14 +14621,14 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 2,
+          "depth_chart_order": 9,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Deebo Samuel Sr.",
           "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "5872",
           "position": "WR",
           "status": "Active",
@@ -14972,8 +14972,8 @@
             "RB"
           ],
           "full_name": "Will Shipley",
-          "injury_body_part": "Foot",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11577",
           "position": "RB",
           "status": "Active",
@@ -15051,7 +15051,7 @@
         {
           "active": true,
           "age": 34,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -15346,7 +15346,7 @@
             "QB"
           ],
           "full_name": "Brock Purdy",
-          "injury_body_part": "Ankle",
+          "injury_body_part": "Personal",
           "injury_status": "Questionable",
           "player_id": "8183",
           "position": "QB",
@@ -23982,7 +23982,7 @@
             "7525",
             "1466",
             "9500",
-            "13317"
+            "6130"
           ],
           "starters_points": [
             0.0,
@@ -24676,7 +24676,7 @@
             "8134",
             "9484",
             "5846",
-            "12481"
+            "13294"
           ],
           "starters_points": [
             0.0,
@@ -25064,7 +25064,7 @@
             "7525",
             "1466",
             "9500",
-            "13317"
+            "6130"
           ],
           "starters_points": [
             0.0,
@@ -25758,7 +25758,7 @@
             "8134",
             "9484",
             "5846",
-            "12481"
+            "13294"
           ],
           "starters_points": [
             0.0,
@@ -26115,7 +26115,7 @@
             "7525",
             "1466",
             "9500",
-            "13317"
+            "6130"
           ],
           "starters_points": [
             0.0,
@@ -26809,7 +26809,7 @@
             "8134",
             "9484",
             "5846",
-            "12481"
+            "13294"
           ],
           "starters_points": [
             0.0,
@@ -27166,7 +27166,7 @@
             "7525",
             "1466",
             "9500",
-            "13317"
+            "6130"
           ],
           "starters_points": [
             0.0,
@@ -27860,7 +27860,7 @@
             "8134",
             "9484",
             "5846",
-            "12481"
+            "13294"
           ],
           "starters_points": [
             0.0,
@@ -28217,7 +28217,7 @@
             "7525",
             "1466",
             "9500",
-            "13317"
+            "6130"
           ],
           "starters_points": [
             0.0,
@@ -28911,7 +28911,7 @@
             "8134",
             "9484",
             "5846",
-            "12481"
+            "13294"
           ],
           "starters_points": [
             0.0,
@@ -29268,7 +29268,7 @@
             "7525",
             "1466",
             "9500",
-            "13317"
+            "6130"
           ],
           "starters_points": [
             0.0,
@@ -29962,7 +29962,7 @@
             "8134",
             "9484",
             "5846",
-            "12481"
+            "13294"
           ],
           "starters_points": [
             0.0,

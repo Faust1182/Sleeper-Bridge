@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-04T20:50:44.319741+00:00",
+  "generated_at": "2026-12-05T07:45:59.378393+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -315,7 +315,7 @@
         ],
         "full_name": "Dallas Goedert",
         "injury_body_part": "Shoulder",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "player_id": "5022",
         "position": "TE",
         "status": "Active",
@@ -342,14 +342,14 @@
       {
         "active": true,
         "age": 30,
-        "depth_chart_order": 2,
+        "depth_chart_order": 9,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
         ],
         "full_name": "Deebo Samuel Sr.",
         "injury_body_part": "Shoulder",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "5872",
         "position": "WR",
         "status": "Active",
