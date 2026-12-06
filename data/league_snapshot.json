@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-05T20:29:27.608743+00:00",
+  "generated_at": "2026-12-06T07:33:08.515500+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": null,
@@ -2587,7 +2587,7 @@
       {
         "active": true,
         "age": 27,
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -2672,17 +2672,17 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 9,
+        "depth_chart_order": 7,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
         ],
         "full_name": "Chimere Dike",
         "injury_body_part": "Shoulder",
-        "injury_status": "Out",
+        "injury_status": "IR",
         "player_id": "12540",
         "position": "WR",
-        "status": "Active",
+        "status": "Inactive",
         "team": "TEN",
         "years_exp": 1
       },
@@ -2825,7 +2825,7 @@
       {
         "active": true,
         "age": 30,
-        "depth_chart_order": 9,
+        "depth_chart_order": 7,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -2842,7 +2842,7 @@
       {
         "active": true,
         "age": 31,
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
@@ -2978,7 +2978,7 @@
       {
         "active": true,
         "age": 27,
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -3361,7 +3361,7 @@
     "11435": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -3769,14 +3769,14 @@
     "11618": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 7,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Jalen McMillan",
       "injury_body_part": "Knee - PCL",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "player_id": "11618",
       "position": "WR",
       "status": "Active",
@@ -3973,7 +3973,7 @@
     "11638": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 10,
+      "depth_chart_order": 8,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -4058,7 +4058,7 @@
     "11651": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4075,7 +4075,7 @@
     "11655": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4160,7 +4160,7 @@
     "12048": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4279,7 +4279,7 @@
     "12481": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4381,17 +4381,17 @@
     "12489": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 6,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
       ],
       "full_name": "RJ Harvey",
       "injury_body_part": "Knee",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "player_id": "12489",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "team": "DEN",
       "years_exp": 1
     },
@@ -5028,24 +5028,24 @@
     "12540": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 9,
+      "depth_chart_order": 7,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Chimere Dike",
       "injury_body_part": "Shoulder",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "player_id": "12540",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "team": "TEN",
       "years_exp": 1
     },
     "12542": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -5096,7 +5096,7 @@
     "12547": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -5368,7 +5368,7 @@
     "13286": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 2,
+      "depth_chart_order": 8,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5521,7 +5521,7 @@
     "13301": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 10,
+      "depth_chart_order": 8,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -5758,7 +5758,7 @@
     },
     "13346": {
       "active": true,
-      "age": 22,
+      "age": 23,
       "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
@@ -5851,10 +5851,10 @@
       ],
       "full_name": "Brenen Thompson",
       "injury_body_part": "Hamstring",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "player_id": "13380",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "team": "LAC",
       "years_exp": 0
     },
@@ -5980,7 +5980,7 @@
     "13417": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 11,
+      "depth_chart_order": 9,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6445,8 +6445,8 @@
         "WR"
       ],
       "full_name": "Cooper Kupp",
-      "injury_body_part": "Hip",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "4039",
       "position": "WR",
       "status": "Active",
@@ -6507,7 +6507,7 @@
     "4177": {
       "active": true,
       "age": 33,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -6881,7 +6881,7 @@
     "5859": {
       "active": true,
       "age": 29,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6915,7 +6915,7 @@
     "5872": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 9,
+      "depth_chart_order": 7,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6966,7 +6966,7 @@
     "5927": {
       "active": true,
       "age": 31,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -7663,14 +7663,14 @@
     "8110": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 1,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
       ],
       "full_name": "Jake Ferguson",
       "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "8110",
       "position": "TE",
       "status": "Active",
@@ -7748,14 +7748,14 @@
     "8121": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 6,
+      "depth_chart_order": 1,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Romeo Doubs",
       "injury_body_part": "Shoulder",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "player_id": "8121",
       "position": "WR",
       "status": "Active",
@@ -7799,7 +7799,7 @@
     "8126": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 7,
+      "depth_chart_order": 6,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -8037,7 +8037,7 @@
     "8154": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8145,8 +8145,8 @@
         "QB"
       ],
       "full_name": "Brock Purdy",
-      "injury_body_part": "Personal",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8183",
       "position": "QB",
       "status": "Active",
@@ -8547,7 +8547,7 @@
     "9501": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -8615,7 +8615,7 @@
     "9508": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8842,7 +8842,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8945,7 +8945,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9937,14 +9937,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 7,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Jalen McMillan",
           "injury_body_part": "Knee - PCL",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "11618",
           "position": "WR",
           "status": "Active",
@@ -10039,17 +10039,17 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 6,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "RJ Harvey",
           "injury_body_part": "Knee",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "12489",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "DEN",
           "years_exp": 1
         },
@@ -10157,7 +10157,7 @@
         },
         {
           "active": true,
-          "age": 22,
+          "age": 23,
           "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
@@ -10192,7 +10192,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 11,
+          "depth_chart_order": 9,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -10277,14 +10277,14 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 1,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
           ],
           "full_name": "Jake Ferguson",
           "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "8110",
           "position": "TE",
           "status": "Active",
@@ -10798,7 +10798,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -11260,10 +11260,10 @@
           ],
           "full_name": "Brenen Thompson",
           "injury_body_part": "Hamstring",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "player_id": "13380",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "LAC",
           "years_exp": 0
         },
@@ -11576,7 +11576,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11712,7 +11712,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 10,
+          "depth_chart_order": 8,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -11735,8 +11735,8 @@
             "WR"
           ],
           "full_name": "Cooper Kupp",
-          "injury_body_part": "Hip",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "4039",
           "position": "WR",
           "status": "Active",
@@ -12001,7 +12001,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -12207,7 +12207,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -12292,7 +12292,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -12958,7 +12958,7 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -13009,14 +13009,14 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 6,
+          "depth_chart_order": 1,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Romeo Doubs",
           "injury_body_part": "Shoulder",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "8121",
           "position": "WR",
           "status": "Active",
@@ -13179,7 +13179,7 @@
         "1166",
         "8150",
         "8228",
-        "12535",
+        "8121",
         "9756",
         "10229",
         "12506",
@@ -13327,7 +13327,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -13344,7 +13344,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -13463,7 +13463,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 2,
+          "depth_chart_order": 8,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -13768,7 +13768,7 @@
       "starters": [
         "3163",
         "9753",
-        "13286",
+        "11583",
         "12519",
         "13279",
         "8134",
@@ -13903,7 +13903,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 10,
+          "depth_chart_order": 8,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -14383,7 +14383,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -14468,17 +14468,17 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 9,
+          "depth_chart_order": 7,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Chimere Dike",
           "injury_body_part": "Shoulder",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "player_id": "12540",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "TEN",
           "years_exp": 1
         },
@@ -14621,7 +14621,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 9,
+          "depth_chart_order": 7,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -14638,7 +14638,7 @@
         {
           "active": true,
           "age": 31,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -14774,7 +14774,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -15346,8 +15346,8 @@
             "QB"
           ],
           "full_name": "Brock Purdy",
-          "injury_body_part": "Personal",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8183",
           "position": "QB",
           "status": "Active",
@@ -15374,7 +15374,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -24583,7 +24583,7 @@
             "1166",
             "8150",
             "8228",
-            "12535",
+            "8121",
             "9756",
             "10229",
             "12506",
@@ -24670,7 +24670,7 @@
           "starters": [
             "3163",
             "9753",
-            "13286",
+            "11583",
             "12519",
             "13279",
             "8134",
@@ -25665,7 +25665,7 @@
             "1166",
             "8150",
             "8228",
-            "12535",
+            "8121",
             "9756",
             "10229",
             "12506",
@@ -25752,7 +25752,7 @@
           "starters": [
             "3163",
             "9753",
-            "13286",
+            "11583",
             "12519",
             "13279",
             "8134",
@@ -26716,7 +26716,7 @@
             "1166",
             "8150",
             "8228",
-            "12535",
+            "8121",
             "9756",
             "10229",
             "12506",
@@ -26803,7 +26803,7 @@
           "starters": [
             "3163",
             "9753",
-            "13286",
+            "11583",
             "12519",
             "13279",
             "8134",
@@ -27767,7 +27767,7 @@
             "1166",
             "8150",
             "8228",
-            "12535",
+            "8121",
             "9756",
             "10229",
             "12506",
@@ -27854,7 +27854,7 @@
           "starters": [
             "3163",
             "9753",
-            "13286",
+            "11583",
             "12519",
             "13279",
             "8134",
@@ -28818,7 +28818,7 @@
             "1166",
             "8150",
             "8228",
-            "12535",
+            "8121",
             "9756",
             "10229",
             "12506",
@@ -28905,7 +28905,7 @@
           "starters": [
             "3163",
             "9753",
-            "13286",
+            "11583",
             "12519",
             "13279",
             "8134",
@@ -29869,7 +29869,7 @@
             "1166",
             "8150",
             "8228",
-            "12535",
+            "8121",
             "9756",
             "10229",
             "12506",
@@ -29956,7 +29956,7 @@
           "starters": [
             "3163",
             "9753",
-            "13286",
+            "11583",
             "12519",
             "13279",
             "8134",
