@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-06T20:31:01.813486+00:00",
+  "generated_at": "2026-12-07T08:11:44.739324+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1304,8 +1304,8 @@
           "RB"
         ],
         "full_name": "Ollie Gordon II",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Ankle",
+        "injury_status": "Questionable",
         "player_id": "12495",
         "position": "RB",
         "status": "Active",
@@ -1321,8 +1321,8 @@
           "RB"
         ],
         "full_name": "Quinshon Judkins",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Undisclosed",
+        "injury_status": "Questionable",
         "player_id": "12512",
         "position": "RB",
         "status": "Active",
@@ -1399,7 +1399,7 @@
       },
       {
         "active": true,
-        "age": 31,
+        "age": 32,
         "depth_chart_order": 1,
         "depth_chart_position": "TE",
         "fantasy_positions": [
@@ -1593,8 +1593,8 @@
           "TE"
         ],
         "full_name": "Pat Freiermuth",
-        "injury_body_part": "Illness",
-        "injury_status": "Questionable",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "7600",
         "position": "TE",
         "status": "Active",
@@ -3029,8 +3029,8 @@
             "WR"
           ],
           "full_name": "Matthew Golden",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12501",
           "position": "WR",
           "status": "Active",
@@ -3370,8 +3370,8 @@
             "RB"
           ],
           "full_name": "Jahmyr Gibbs",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "9221",
           "position": "RB",
           "status": "Active",
@@ -3457,8 +3457,8 @@
             "RB"
           ],
           "full_name": "Jahmyr Gibbs",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "9221",
           "position": "RB",
           "status": "Active",
@@ -3491,8 +3491,8 @@
             "WR"
           ],
           "full_name": "Matthew Golden",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12501",
           "position": "WR",
           "status": "Active",
@@ -3701,7 +3701,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 8,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -3888,7 +3888,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 6,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -4360,7 +4360,7 @@
         },
         {
           "active": true,
-          "age": 24,
+          "age": 25,
           "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
@@ -4401,8 +4401,8 @@
             "WR"
           ],
           "full_name": "Marvin Harrison Jr.",
-          "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11628",
           "position": "WR",
           "status": "Active",
@@ -4690,8 +4690,8 @@
             "RB"
           ],
           "full_name": "Rico Dowdle",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Concussion",
+          "injury_status": "Out",
           "player_id": "7021",
           "position": "RB",
           "status": "Active",
@@ -4930,8 +4930,8 @@
             "RB"
           ],
           "full_name": "Rico Dowdle",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Concussion",
+          "injury_status": "Out",
           "player_id": "7021",
           "position": "RB",
           "status": "Active",
@@ -5027,8 +5027,8 @@
             "QB"
           ],
           "full_name": "Caleb Williams",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Finger",
+          "injury_status": "Questionable",
           "player_id": "11560",
           "position": "QB",
           "status": "Active",
@@ -5038,7 +5038,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -5505,8 +5505,8 @@
             "QB"
           ],
           "full_name": "Caleb Williams",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Finger",
+          "injury_status": "Questionable",
           "player_id": "11560",
           "position": "QB",
           "status": "Active",
@@ -5908,8 +5908,8 @@
             "QB"
           ],
           "full_name": "Drew Allar",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13289",
           "position": "QB",
           "status": "Active",
@@ -6388,8 +6388,8 @@
             "QB"
           ],
           "full_name": "Drew Allar",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13289",
           "position": "QB",
           "status": "Active",
@@ -7188,7 +7188,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8568,7 +8568,7 @@
     {
       "owner": {
         "display_name": "honeybadger1207",
-        "team_name": "The RicDus",
+        "team_name": "The Sidewalk Lost",
         "user_id": "938181215662817280",
         "username": null
       },
@@ -9372,7 +9372,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -10106,8 +10106,8 @@
             "RB"
           ],
           "full_name": "Ollie Gordon II",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12495",
           "position": "RB",
           "status": "Active",
@@ -10123,8 +10123,8 @@
             "RB"
           ],
           "full_name": "Quinshon Judkins",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Undisclosed",
+          "injury_status": "Questionable",
           "player_id": "12512",
           "position": "RB",
           "status": "Active",
@@ -10201,7 +10201,7 @@
         },
         {
           "active": true,
-          "age": 31,
+          "age": 32,
           "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
@@ -10395,8 +10395,8 @@
             "TE"
           ],
           "full_name": "Pat Freiermuth",
-          "injury_body_part": "Illness",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7600",
           "position": "TE",
           "status": "Active",
@@ -10669,8 +10669,8 @@
             "RB"
           ],
           "full_name": "Quinshon Judkins",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Undisclosed",
+          "injury_status": "Questionable",
           "player_id": "12512",
           "position": "RB",
           "status": "Active",
@@ -10862,7 +10862,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -11049,7 +11049,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 6,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11089,8 +11089,8 @@
             "WR"
           ],
           "full_name": "Michael Pittman Jr.",
-          "injury_body_part": "Foot",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "6819",
           "position": "WR",
           "status": "Active",
@@ -11461,7 +11461,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
