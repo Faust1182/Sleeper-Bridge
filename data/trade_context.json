@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-07T08:11:44.739324+00:00",
+  "generated_at": "2026-12-08T01:59:53.695838+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1157,7 +1157,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 6,
+      "daily_waivers_last_ran": 7,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -1689,8 +1689,8 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": null,
-        "depth_chart_position": null,
+        "depth_chart_order": 7,
+        "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
         ],
@@ -2972,7 +2972,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -3400,7 +3400,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -3701,7 +3701,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 8,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -3888,7 +3888,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 6,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -4480,7 +4480,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -5072,7 +5072,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -5465,7 +5465,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6055,8 +6055,8 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 4,
+          "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
@@ -6066,7 +6066,7 @@
           "player_id": "6806",
           "position": "RB",
           "status": "Active",
-          "team": null,
+          "team": "JAX",
           "years_exp": 6
         },
         {
@@ -6884,15 +6884,15 @@
         },
         {
           "active": true,
-          "age": 25,
+          "age": 26,
           "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "DeMario Douglas",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "9501",
           "position": "WR",
           "status": "Active",
@@ -7290,7 +7290,7 @@
         {
           "active": true,
           "age": 21,
-          "depth_chart_order": 8,
+          "depth_chart_order": 7,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8001,7 +8001,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 7,
+          "depth_chart_order": 8,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -8245,8 +8245,8 @@
             "RB"
           ],
           "full_name": "Kyren Williams",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Toe",
+          "injury_status": "Questionable",
           "player_id": "8150",
           "position": "RB",
           "status": "Active",
@@ -8313,8 +8313,8 @@
             "WR"
           ],
           "full_name": "Jordan Addison",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Thumb",
+          "injury_status": "Questionable",
           "player_id": "9756",
           "position": "WR",
           "status": "Active",
@@ -8383,8 +8383,8 @@
             "RB"
           ],
           "full_name": "Kyren Williams",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Toe",
+          "injury_status": "Questionable",
           "player_id": "8150",
           "position": "RB",
           "status": "Active",
@@ -8434,8 +8434,8 @@
             "WR"
           ],
           "full_name": "Jordan Addison",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Thumb",
+          "injury_status": "Questionable",
           "player_id": "9756",
           "position": "WR",
           "status": "Active",
@@ -8549,7 +8549,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 7,
+          "depth_chart_order": 8,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -8678,7 +8678,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8967,7 +8967,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9338,7 +9338,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -10491,8 +10491,8 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 7,
+          "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
@@ -10862,7 +10862,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -11461,7 +11461,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
