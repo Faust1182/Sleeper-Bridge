@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-08T01:59:53.695838+00:00",
+  "generated_at": "2026-12-08T18:26:39.266225+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": null,
@@ -2388,14 +2388,14 @@
     "company_id": null,
     "draft_id": "1382819694574075904",
     "group_id": null,
-    "last_author_avatar": "f65b649e12f0c6956e099fa7150b0b13",
-    "last_author_display_name": "Gumby1199",
-    "last_author_id": "987818309741617152",
-    "last_author_is_bot": false,
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1435474659318431744",
+    "last_message_id": "1436077737524600832",
     "last_message_text_map": null,
-    "last_message_time": 1796606337913,
+    "last_message_time": 1796750122962,
     "last_pinned_message_id": "1426341998603816960",
     "last_read_id": null,
     "league_id": "1314667834135040000",
@@ -2494,13 +2494,13 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 7,
+      "daily_waivers_last_ran": 8,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
       "faab_suggestions": 0,
-      "last_report": 12,
-      "last_scored_leg": 12,
+      "last_report": 13,
+      "last_scored_leg": 13,
       "league_average_match": 0,
       "leg": 13,
       "max_keepers": 1,
@@ -2555,9 +2555,9 @@
       "allow_pn_inactive_starters": "on",
       "allow_pn_player_injury_status": "on",
       "allow_pn_scoring": "on",
-      "record": "LWLWLLWLWLWW",
+      "record": "LWLWLLWLWLWWW",
       "restrict_pn_scoring_starters_only": "on",
-      "streak": "2W"
+      "streak": "3W"
     },
     "owner": {
       "display_name": "mklaszky25",
@@ -2621,7 +2621,7 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -2723,7 +2723,7 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 2,
+        "depth_chart_order": 3,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -2791,7 +2791,7 @@
       {
         "active": true,
         "age": 31,
-        "depth_chart_order": 5,
+        "depth_chart_order": 1,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -2825,7 +2825,7 @@
       {
         "active": true,
         "age": 30,
-        "depth_chart_order": 9,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -2842,7 +2842,7 @@
       {
         "active": true,
         "age": 31,
-        "depth_chart_order": 5,
+        "depth_chart_order": 6,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
@@ -3029,8 +3029,8 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 7,
-        "depth_chart_position": "RB",
+        "depth_chart_order": null,
+        "depth_chart_position": null,
         "fantasy_positions": [
           "RB"
         ],
@@ -3080,18 +3080,18 @@
     ],
     "roster_id": 11,
     "settings": {
-      "fpts": 1288,
-      "fpts_against": 1211,
-      "fpts_against_decimal": 86,
-      "fpts_decimal": 4,
+      "fpts": 1405,
+      "fpts_against": 1294,
+      "fpts_against_decimal": 66,
+      "fpts_decimal": 14,
       "losses": 6,
-      "ppts": 1567,
-      "ppts_decimal": 8,
+      "ppts": 1695,
+      "ppts_decimal": 48,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 135,
       "waiver_position": 5,
-      "wins": 6
+      "wins": 7
     },
     "starters": [
       "4046",
@@ -3128,13 +3128,13 @@
     "display_week": 13,
     "league_create_season": "2027",
     "league_season": "2026",
-    "leg": 13,
+    "leg": 14,
     "previous_season": "2025",
     "season": "2026",
     "season_has_scores": true,
     "season_start_date": "2026-09-09",
     "season_type": "regular",
-    "week": 13
+    "week": 14
   },
   "players": {
     "10213": {
@@ -3157,7 +3157,7 @@
     "10218": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -3174,7 +3174,7 @@
     "10219": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -3344,7 +3344,7 @@
     "11370": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -3395,7 +3395,7 @@
     "11559": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "QB",
       "fantasy_positions": [
         "QB"
@@ -3582,7 +3582,7 @@
     "11579": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -3599,7 +3599,7 @@
     "11581": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -3701,7 +3701,7 @@
     "11597": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -3735,7 +3735,7 @@
     "11604": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -3786,7 +3786,7 @@
     "11620": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -3871,7 +3871,7 @@
     "11628": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -3905,7 +3905,7 @@
     "11631": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -4075,7 +4075,7 @@
     "11655": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4188,7 +4188,7 @@
       "player_id": "12457",
       "position": "RB",
       "status": "Active",
-      "team": "PHI",
+      "team": null,
       "years_exp": 1
     },
     "12467": {
@@ -4279,7 +4279,7 @@
     "12481": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 5,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4398,7 +4398,7 @@
     "12490": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 5,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4432,7 +4432,7 @@
     "12492": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -4449,7 +4449,7 @@
     "12493": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -4602,7 +4602,7 @@
     "12503": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -4619,7 +4619,7 @@
     "12504": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4806,7 +4806,7 @@
     "12519": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5113,7 +5113,7 @@
     "12634": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5164,7 +5164,7 @@
     "13150": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5181,7 +5181,7 @@
     "13268": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 8,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -5283,7 +5283,7 @@
     "13276": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 8,
+      "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -5453,7 +5453,7 @@
     "13294": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -5504,7 +5504,7 @@
     "13298": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -5538,7 +5538,7 @@
     "13302": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5657,7 +5657,7 @@
     "13324": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -5759,7 +5759,7 @@
     "13346": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -5810,7 +5810,7 @@
     "13349": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 1,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -5861,7 +5861,7 @@
     "13394": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -5878,7 +5878,7 @@
     "13400": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -5895,7 +5895,7 @@
     "13402": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -5997,7 +5997,7 @@
     "13420": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6031,7 +6031,7 @@
     "13424": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -6065,7 +6065,7 @@
     "13533": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6116,7 +6116,7 @@
     "1479": {
       "active": true,
       "age": 34,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -6133,7 +6133,7 @@
     "2133": {
       "active": true,
       "age": 33,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6286,7 +6286,7 @@
     "3286": {
       "active": true,
       "age": 32,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6371,7 +6371,7 @@
     "4033": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -6405,7 +6405,7 @@
     "4035": {
       "active": true,
       "age": 31,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -6524,7 +6524,7 @@
     "4199": {
       "active": true,
       "age": 32,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -6779,7 +6779,7 @@
     "5022": {
       "active": true,
       "age": 31,
-      "depth_chart_order": 5,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -6796,7 +6796,7 @@
     "5045": {
       "active": true,
       "age": 31,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6915,7 +6915,7 @@
     "5872": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 9,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6966,7 +6966,7 @@
     "5927": {
       "active": true,
       "age": 31,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -6983,7 +6983,7 @@
     "5947": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -7051,7 +7051,7 @@
     "6130": {
       "active": true,
       "age": 29,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -7170,7 +7170,7 @@
     "6801": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 6,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -7221,7 +7221,7 @@
     "6806": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -7493,7 +7493,7 @@
     "7562": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -7731,7 +7731,7 @@
     "8119": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 6,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -8241,7 +8241,7 @@
     "8408": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8394,7 +8394,7 @@
     "9480": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -8411,7 +8411,7 @@
     "9482": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -8462,7 +8462,7 @@
     "9487": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 7,
+      "depth_chart_order": 1,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -8496,7 +8496,7 @@
     "9493": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 8,
+      "depth_chart_order": 7,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -8564,7 +8564,7 @@
     "9502": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -8717,8 +8717,8 @@
     "9757": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 7,
-      "depth_chart_position": "RB",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "fantasy_positions": [
         "RB"
       ],
@@ -8776,9 +8776,9 @@
         "allow_pn_player_injury_status": "on",
         "allow_pn_scoring": "on",
         "p_nick_5870": "DJ Stormborn",
-        "record": "WWWLWWLWLWLW",
+        "record": "WWWLWWLWLWLWW",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1W"
+        "streak": "2W"
       },
       "owner": {
         "display_name": "Pheewma",
@@ -8825,7 +8825,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 4,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -8842,7 +8842,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8979,7 +8979,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 8,
+          "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9030,7 +9030,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9149,7 +9149,7 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9302,18 +9302,18 @@
       ],
       "roster_id": 1,
       "settings": {
-        "fpts": 1481,
-        "fpts_against": 1289,
-        "fpts_against_decimal": 92,
-        "fpts_decimal": 56,
+        "fpts": 1610,
+        "fpts_against": 1368,
+        "fpts_against_decimal": 96,
+        "fpts_decimal": 36,
         "losses": 4,
-        "ppts": 1717,
-        "ppts_decimal": 10,
+        "ppts": 1856,
+        "ppts_decimal": 50,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
         "waiver_position": 9,
-        "wins": 8
+        "wins": 9
       },
       "starters": [
         "11292",
@@ -9337,8 +9337,8 @@
       "keepers": null,
       "league_id": "1314667834135040000",
       "metadata": {
-        "record": "LLLWWWLLWLWW",
-        "streak": "2W"
+        "record": "LLLWWWLLWLWWL",
+        "streak": "1L"
       },
       "owner": {
         "display_name": "chaelig1",
@@ -9351,7 +9351,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9521,7 +9521,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9589,7 +9589,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -9623,7 +9623,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9640,7 +9640,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9725,7 +9725,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -9742,7 +9742,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9825,13 +9825,13 @@
       ],
       "roster_id": 2,
       "settings": {
-        "fpts": 1060,
-        "fpts_against": 1174,
-        "fpts_against_decimal": 12,
-        "fpts_decimal": 20,
-        "losses": 6,
-        "ppts": 1325,
-        "ppts_decimal": 34,
+        "fpts": 1142,
+        "fpts_against": 1291,
+        "fpts_against_decimal": 22,
+        "fpts_decimal": 99,
+        "losses": 7,
+        "ppts": 1438,
+        "ppts_decimal": 14,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 89,
@@ -9871,9 +9871,9 @@
         "p_nick_8148": "Roll",
         "p_nick_8154": "Gunshot survivor",
         "p_nick_8180": "I barely know her!",
-        "record": "LLWLWLLWWLLW",
+        "record": "LLWLWLLWWLLWL",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1W"
+        "streak": "1L"
       },
       "owner": {
         "display_name": "brettycotz",
@@ -9954,7 +9954,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -9971,7 +9971,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10056,7 +10056,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 5,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -10073,7 +10073,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -10158,7 +10158,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10378,13 +10378,13 @@
       ],
       "roster_id": 3,
       "settings": {
-        "fpts": 1096,
-        "fpts_against": 1214,
-        "fpts_against_decimal": 72,
-        "fpts_decimal": 86,
-        "losses": 7,
-        "ppts": 1443,
-        "ppts_decimal": 48,
+        "fpts": 1209,
+        "fpts_against": 1327,
+        "fpts_against_decimal": 50,
+        "fpts_decimal": 22,
+        "losses": 8,
+        "ppts": 1609,
+        "ppts_decimal": 44,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 192,
@@ -10393,13 +10393,13 @@
       },
       "starters": [
         "6804",
-        "8132",
+        "12489",
         "12533",
         "8148",
         "11620",
         "12514",
         "8131",
-        "7021",
+        "12492",
         "13346"
       ],
       "taxi": [
@@ -10427,8 +10427,8 @@
         "p_nick_9229": "Anthony Jeffardson",
         "p_nick_9488": "Jaxon Smith-?",
         "p_nick_9754": "Quentin Jeffston",
-        "record": "WWLLWWWWLWWW",
-        "streak": "3W"
+        "record": "WWLLWWWWLWWWL",
+        "streak": "1L"
       },
       "owner": {
         "display_name": "Habes44",
@@ -10475,7 +10475,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -10588,7 +10588,7 @@
           "player_id": "12457",
           "position": "RB",
           "status": "Active",
-          "team": "PHI",
+          "team": null,
           "years_exp": 1
         },
         {
@@ -10933,13 +10933,13 @@
       ],
       "roster_id": 4,
       "settings": {
-        "fpts": 1543,
-        "fpts_against": 1154,
-        "fpts_against_decimal": 82,
-        "fpts_decimal": 98,
-        "losses": 3,
-        "ppts": 1803,
-        "ppts_decimal": 40,
+        "fpts": 1631,
+        "fpts_against": 1247,
+        "fpts_against_decimal": 30,
+        "fpts_decimal": 74,
+        "losses": 4,
+        "ppts": 1893,
+        "ppts_decimal": 56,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 99,
@@ -10967,8 +10967,8 @@
       "keepers": null,
       "league_id": "1314667834135040000",
       "metadata": {
-        "record": "LLLLLWLLLLLL",
-        "streak": "6L"
+        "record": "LLLLLWLLLLLLL",
+        "streak": "7L"
       },
       "owner": {
         "display_name": "Schaeffer15",
@@ -10998,7 +10998,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -11100,7 +11100,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -11117,7 +11117,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11219,7 +11219,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 1,
+          "depth_chart_order": 3,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -11304,7 +11304,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -11338,7 +11338,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11372,7 +11372,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 6,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11491,13 +11491,13 @@
       ],
       "roster_id": 5,
       "settings": {
-        "fpts": 826,
-        "fpts_against": 1234,
-        "fpts_against_decimal": 60,
-        "fpts_decimal": 30,
-        "losses": 11,
-        "ppts": 1011,
-        "ppts_decimal": 28,
+        "fpts": 862,
+        "fpts_against": 1355,
+        "fpts_against_decimal": 92,
+        "fpts_decimal": 66,
+        "losses": 12,
+        "ppts": 1090,
+        "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
@@ -11528,8 +11528,8 @@
       "keepers": null,
       "league_id": "1314667834135040000",
       "metadata": {
-        "record": "LWLLLWWLWLLL",
-        "streak": "3L"
+        "record": "LWLLLWWLWLLLL",
+        "streak": "4L"
       },
       "owner": {
         "display_name": "rgreco40",
@@ -11661,7 +11661,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11763,7 +11763,7 @@
         {
           "active": true,
           "age": 32,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11899,7 +11899,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11950,7 +11950,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11984,7 +11984,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -12052,13 +12052,13 @@
       ],
       "roster_id": 6,
       "settings": {
-        "fpts": 1186,
-        "fpts_against": 1309,
-        "fpts_against_decimal": 44,
-        "fpts_decimal": 14,
-        "losses": 8,
-        "ppts": 1480,
-        "ppts_decimal": 84,
+        "fpts": 1257,
+        "fpts_against": 1417,
+        "fpts_against_decimal": 46,
+        "fpts_decimal": 58,
+        "losses": 9,
+        "ppts": 1570,
+        "ppts_decimal": 68,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 155,
@@ -12090,9 +12090,9 @@
         "allow_pn_inactive_starters": "on",
         "allow_pn_player_injury_status": "on",
         "allow_pn_scoring": "on",
-        "record": "WLWWWLLLLLLL",
+        "record": "WLWWWLLLLLLLL",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "7L"
+        "streak": "8L"
       },
       "owner": {
         "display_name": "swaggyp1216",
@@ -12139,7 +12139,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12275,7 +12275,7 @@
         {
           "active": true,
           "age": 32,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12377,7 +12377,7 @@
         {
           "active": true,
           "age": 31,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12597,13 +12597,13 @@
       ],
       "roster_id": 7,
       "settings": {
-        "fpts": 1022,
-        "fpts_against": 1137,
-        "fpts_against_decimal": 26,
-        "fpts_decimal": 44,
-        "losses": 8,
-        "ppts": 1221,
-        "ppts_decimal": 46,
+        "fpts": 1101,
+        "fpts_against": 1266,
+        "fpts_against_decimal": 6,
+        "fpts_decimal": 48,
+        "losses": 9,
+        "ppts": 1314,
+        "ppts_decimal": 50,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 15,
@@ -12637,9 +12637,9 @@
         "allow_pn_player_injury_status": "off",
         "allow_pn_scoring": "on",
         "p_nick_96": "Dark Room",
-        "record": "LLWLWLWWLWWL",
+        "record": "LLWLWLWWLWWLW",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1L"
+        "streak": "1W"
       },
       "owner": {
         "display_name": "ki11job",
@@ -12805,7 +12805,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 8,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12839,7 +12839,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -12873,7 +12873,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12907,7 +12907,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -13094,7 +13094,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 7,
+          "depth_chart_order": 1,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -13162,18 +13162,18 @@
       ],
       "roster_id": 8,
       "settings": {
-        "fpts": 1257,
-        "fpts_against": 1321,
-        "fpts_against_decimal": 94,
-        "fpts_decimal": 34,
+        "fpts": 1349,
+        "fpts_against": 1409,
+        "fpts_against_decimal": 70,
+        "fpts_decimal": 82,
         "losses": 6,
-        "ppts": 1494,
-        "ppts_decimal": 18,
+        "ppts": 1605,
+        "ppts_decimal": 40,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 132,
         "waiver_position": 6,
-        "wins": 6
+        "wins": 7
       },
       "starters": [
         "1166",
@@ -13228,12 +13228,12 @@
         "p_nick_8142": "Haydu",
         "p_nick_9484": "Cheese-du",
         "p_nick_9753": "Haydu",
-        "record": "WLWWLWWLLWLL",
-        "streak": "2L"
+        "record": "WLWWLWWLLWLLW",
+        "streak": "1W"
       },
       "owner": {
         "display_name": "honeybadger1207",
-        "team_name": "The Sidewalk Lost",
+        "team_name": "The First Fullback",
         "user_id": "938181215662817280",
         "username": null
       },
@@ -13344,7 +13344,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 5,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -13412,7 +13412,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -13429,7 +13429,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -13480,7 +13480,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -13752,29 +13752,29 @@
       ],
       "roster_id": 9,
       "settings": {
-        "fpts": 960,
-        "fpts_against": 1134,
-        "fpts_against_decimal": 2,
-        "fpts_decimal": 48,
+        "fpts": 1068,
+        "fpts_against": 1205,
+        "fpts_against_decimal": 46,
+        "fpts_decimal": 50,
         "losses": 6,
-        "ppts": 1213,
-        "ppts_decimal": 42,
+        "ppts": 1330,
+        "ppts_decimal": 64,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 146,
         "waiver_position": 4,
-        "wins": 6
+        "wins": 7
       },
       "starters": [
-        "3163",
-        "9753",
-        "11583",
+        "6904",
+        "11647",
+        "13286",
         "12519",
         "13279",
-        "8134",
-        "9484",
-        "5846",
-        "13294"
+        "8142",
+        "12517",
+        "11651",
+        "12481"
       ],
       "taxi": [
         "11565",
@@ -13787,8 +13787,8 @@
       "keepers": null,
       "league_id": "1314667834135040000",
       "metadata": {
-        "record": "WWWWLLLWWWWL",
-        "streak": "1L"
+        "record": "WWWWLLLWWWWLW",
+        "streak": "1W"
       },
       "owner": {
         "display_name": "bcoe1990",
@@ -13801,7 +13801,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -13835,7 +13835,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -13852,7 +13852,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -13869,7 +13869,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 2,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -14056,7 +14056,7 @@
         {
           "active": true,
           "age": 31,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -14243,7 +14243,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 8,
+          "depth_chart_order": 7,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -14311,18 +14311,18 @@
       ],
       "roster_id": 10,
       "settings": {
-        "fpts": 1423,
-        "fpts_against": 1294,
-        "fpts_against_decimal": 32,
-        "fpts_decimal": 64,
+        "fpts": 1536,
+        "fpts_against": 1406,
+        "fpts_against_decimal": 68,
+        "fpts_decimal": 42,
         "losses": 4,
-        "ppts": 1630,
-        "ppts_decimal": 16,
+        "ppts": 1752,
+        "ppts_decimal": 32,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 111,
         "waiver_position": 8,
-        "wins": 8
+        "wins": 9
       },
       "starters": [
         "4984",
@@ -14351,9 +14351,9 @@
         "allow_pn_inactive_starters": "on",
         "allow_pn_player_injury_status": "on",
         "allow_pn_scoring": "on",
-        "record": "LWLWLLWLWLWW",
+        "record": "LWLWLLWLWLWWW",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "2W"
+        "streak": "3W"
       },
       "owner": {
         "display_name": "mklaszky25",
@@ -14417,7 +14417,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -14519,7 +14519,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -14587,7 +14587,7 @@
         {
           "active": true,
           "age": 31,
-          "depth_chart_order": 5,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -14621,7 +14621,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 9,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -14638,7 +14638,7 @@
         {
           "active": true,
           "age": 31,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -14825,8 +14825,8 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 7,
-          "depth_chart_position": "RB",
+          "depth_chart_order": null,
+          "depth_chart_position": null,
           "fantasy_positions": [
             "RB"
           ],
@@ -14876,18 +14876,18 @@
       ],
       "roster_id": 11,
       "settings": {
-        "fpts": 1288,
-        "fpts_against": 1211,
-        "fpts_against_decimal": 86,
-        "fpts_decimal": 4,
+        "fpts": 1405,
+        "fpts_against": 1294,
+        "fpts_against_decimal": 66,
+        "fpts_decimal": 14,
         "losses": 6,
-        "ppts": 1567,
-        "ppts_decimal": 8,
+        "ppts": 1695,
+        "ppts_decimal": 48,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 135,
         "waiver_position": 5,
-        "wins": 6
+        "wins": 7
       },
       "starters": [
         "4046",
@@ -14918,8 +14918,8 @@
         "p_nick_8161": "Big Dick Malik",
         "p_nick_8183": "Big Cock Brock",
         "p_nick_8207": "Tyler Goodick",
-        "record": "WWLWLLWWWWWW",
-        "streak": "6W"
+        "record": "WWLWLLWWWWWWW",
+        "streak": "7W"
       },
       "owner": {
         "display_name": "TheCamps",
@@ -15034,7 +15034,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -15051,7 +15051,7 @@
         {
           "active": true,
           "age": 34,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -15068,7 +15068,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -15221,7 +15221,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 6,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -15442,29 +15442,29 @@
       ],
       "roster_id": 12,
       "settings": {
-        "fpts": 1608,
-        "fpts_against": 1278,
-        "fpts_against_decimal": 48,
-        "fpts_decimal": 52,
+        "fpts": 1729,
+        "fpts_against": 1314,
+        "fpts_against_decimal": 84,
+        "fpts_decimal": 84,
         "losses": 3,
-        "ppts": 1769,
-        "ppts_decimal": 14,
+        "ppts": 1900,
+        "ppts_decimal": 26,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 145,
         "waiver_position": 11,
-        "wins": 9
+        "wins": 10
       },
       "starters": [
-        "8183",
-        "5850",
-        "4034",
-        "1479",
-        "2216",
-        "2449",
+        "8161",
+        "12529",
+        "9508",
+        "2133",
+        "6803",
+        "6783",
         "8130",
-        "7588",
-        "7594"
+        "8207",
+        "7588"
       ],
       "taxi": [
         "13296",
@@ -16052,7 +16052,7 @@
         "allow_sms": "on",
         "avatar": "https://sleepercdn.com/uploads/89a44b762f931a5bced746cb16a55ff2.jpg",
         "mention_pn": "on",
-        "team_name": "The Sidewalk Lost"
+        "team_name": "The First Fullback"
       },
       "settings": null,
       "user_id": "938181215662817280"
@@ -24114,12 +24114,12 @@
           ],
           "players_points": {
             "11576": 0.0,
-            "11603": 6.1,
+            "11603": 16.1,
             "11610": 0.0,
             "11618": 0.0,
             "11620": 27.4,
             "11628": 6.8,
-            "11783": 0.9,
+            "11783": 5.3,
             "12474": 6.9,
             "12484": 0.0,
             "12489": 15.1,
@@ -24221,13 +24221,13 @@
             "4217": 13.3,
             "5967": 11.2,
             "8126": 0.0,
-            "8137": 1.1,
+            "8137": 3.8,
             "9229": 0.0,
-            "9488": 1.3,
+            "9488": 4.2,
             "9504": 0.0,
             "9754": 2.9
           },
-          "points": 82.16,
+          "points": 87.76,
           "roster_id": 4,
           "starters": [
             "11560",
@@ -24244,9 +24244,9 @@
             21.16,
             19.3,
             11.2,
-            1.3,
+            4.2,
             3.7,
-            1.1,
+            3.8,
             13.3,
             1.5,
             9.6
@@ -24311,11 +24311,11 @@
             "7523": 10.56,
             "8119": 0.0,
             "8172": 3.0,
-            "8676": 2.4,
+            "8676": 3.2,
             "9225": 0.0,
             "9506": 0.0
           },
-          "points": 35.56,
+          "points": 36.36,
           "roster_id": 5,
           "starters": [
             "7523",
@@ -24337,7 +24337,7 @@
             0.0,
             0.0,
             0.0,
-            2.4
+            3.2
           ]
         },
         {
@@ -24385,7 +24385,7 @@
             "13269": 0.0,
             "13272": 0.0,
             "13301": 0.0,
-            "4039": 0.0,
+            "4039": 1.7,
             "4147": 5.7,
             "4199": 15.8,
             "4663": 4.2,
@@ -24403,7 +24403,7 @@
             "9482": 0.0,
             "9501": 10.1
           },
-          "points": 69.74,
+          "points": 71.44,
           "roster_id": 6,
           "starters": [
             "6770",
@@ -24421,7 +24421,7 @@
             11.5,
             15.8,
             9.1,
-            0.0,
+            1.7,
             5.5,
             3.8,
             8.1,
@@ -24481,7 +24481,7 @@
             "5892": 5.9,
             "5906": 2.5,
             "6039": 2.2,
-            "6786": 17.0,
+            "6786": 18.4,
             "7083": 0.0,
             "7090": 12.1,
             "7567": 0.0,
@@ -24489,7 +24489,7 @@
             "8111": 7.8,
             "8125": 0.0
           },
-          "points": 77.64,
+          "points": 79.04,
           "roster_id": 7,
           "starters": [
             "421",
@@ -24506,7 +24506,7 @@
             10.24,
             13.6,
             5.9,
-            17.0,
+            18.4,
             0.0,
             14.2,
             7.8,
@@ -24663,9 +24663,9 @@
             "8134": 17.5,
             "8142": 0.0,
             "9484": 2.7,
-            "9753": 8.7
+            "9753": 25.5
           },
-          "points": 91.22,
+          "points": 108.02,
           "roster_id": 9,
           "starters": [
             "3163",
@@ -24680,7 +24680,7 @@
           ],
           "starters_points": [
             15.32,
-            8.7,
+            25.5,
             1.8,
             6.0,
             27.7,
@@ -24738,7 +24738,7 @@
             "13281": 4.8,
             "13348": 0.0,
             "13425": 0.0,
-            "3294": 8.2,
+            "3294": 7.82,
             "4035": 1.0,
             "4984": 21.68,
             "5844": 8.8,
@@ -24813,7 +24813,7 @@
           ],
           "players_points": {
             "10236": 12.1,
-            "11435": 3.4,
+            "11435": 10.7,
             "11630": 3.6,
             "12493": 0.0,
             "12495": 4.6,
@@ -24839,7 +24839,7 @@
             "8154": 0.0,
             "9224": 8.3,
             "9494": 4.3,
-            "9757": 0.3
+            "9757": 1.8
           },
           "points": 117.1,
           "roster_id": 11,
@@ -24914,13 +24914,13 @@
             "2505": 10.6,
             "4034": 22.3,
             "4066": 6.1,
-            "4943": 1.4,
+            "4943": 6.28,
             "5850": 9.2,
             "6783": 8.2,
             "6801": 0.0,
             "6803": 0.0,
             "6819": 3.9,
-            "7588": 2.7,
+            "7588": 6.1,
             "7594": 11.2,
             "8130": 11.9,
             "8161": 0.0,
@@ -24929,7 +24929,7 @@
             "9508": 0.0,
             "9997": 0.0
           },
-          "points": 117.92,
+          "points": 121.32,
           "roster_id": 12,
           "starters": [
             "8183",
@@ -24950,7 +24950,7 @@
             7.4,
             4.5,
             11.9,
-            2.7,
+            6.1,
             11.2
           ]
         }
@@ -25227,13 +25227,13 @@
           "roster_id": 3,
           "starters": [
             "6804",
-            "8132",
+            "12489",
             "12533",
             "8148",
             "11620",
             "12514",
             "8131",
-            "7021",
+            "12492",
             "13346"
           ],
           "starters_points": [
@@ -25663,13 +25663,13 @@
           "roster_id": 8,
           "starters": [
             "1166",
-            "8150",
+            "11586",
             "8228",
-            "8121",
+            "8146",
             "9756",
             "10229",
             "12506",
-            "11586",
+            "9487",
             "4866"
           ],
           "starters_points": [
@@ -25750,15 +25750,15 @@
           "points": 0.0,
           "roster_id": 9,
           "starters": [
-            "3163",
-            "9753",
-            "11583",
+            "6904",
+            "11647",
+            "13286",
             "12519",
             "13279",
-            "8134",
-            "9484",
-            "5846",
-            "13294"
+            "8142",
+            "12517",
+            "11651",
+            "12481"
           ],
           "starters_points": [
             0.0,
@@ -25840,12 +25840,12 @@
           "starters": [
             "4984",
             "9509",
-            "8155",
+            "8151",
             "13281",
             "7564",
             "8144",
             "5844",
-            "10218",
+            "8155",
             "7543"
           ],
           "starters_points": [
@@ -26014,15 +26014,15 @@
           "points": 0.0,
           "roster_id": 12,
           "starters": [
-            "8183",
-            "7594",
-            "4034",
-            "6801",
-            "9997",
-            "2449",
-            "2505",
-            "2216",
-            "5850"
+            "8161",
+            "12529",
+            "9508",
+            "2133",
+            "6803",
+            "6783",
+            "8130",
+            "8207",
+            "7588"
           ],
           "starters_points": [
             0.0,
@@ -26278,13 +26278,13 @@
           "roster_id": 3,
           "starters": [
             "6804",
-            "8132",
+            "12489",
             "12533",
             "8148",
             "11620",
             "12514",
             "8131",
-            "7021",
+            "12492",
             "13346"
           ],
           "starters_points": [
@@ -26801,15 +26801,15 @@
           "points": 0.0,
           "roster_id": 9,
           "starters": [
-            "3163",
-            "9753",
-            "11583",
+            "6904",
+            "11647",
+            "13286",
             "12519",
             "13279",
-            "8134",
-            "9484",
-            "5846",
-            "13294"
+            "8142",
+            "12517",
+            "11651",
+            "12481"
           ],
           "starters_points": [
             0.0,
@@ -26891,12 +26891,12 @@
           "starters": [
             "4984",
             "9509",
-            "8155",
+            "8151",
             "13281",
             "7564",
             "8144",
             "5844",
-            "10218",
+            "8155",
             "7543"
           ],
           "starters_points": [
@@ -27065,15 +27065,15 @@
           "points": 0.0,
           "roster_id": 12,
           "starters": [
-            "8183",
-            "5850",
-            "4034",
-            "1479",
-            "2216",
-            "2449",
+            "8161",
+            "12529",
+            "9508",
+            "2133",
+            "6803",
+            "6783",
             "8130",
-            "7588",
-            "7594"
+            "8207",
+            "7588"
           ],
           "starters_points": [
             0.0,
@@ -27329,13 +27329,13 @@
           "roster_id": 3,
           "starters": [
             "6804",
-            "8132",
+            "12489",
             "12533",
             "8148",
             "11620",
             "12514",
             "8131",
-            "7021",
+            "12492",
             "13346"
           ],
           "starters_points": [
@@ -27852,15 +27852,15 @@
           "points": 0.0,
           "roster_id": 9,
           "starters": [
-            "3163",
-            "9753",
-            "11583",
+            "6904",
+            "11647",
+            "13286",
             "12519",
             "13279",
-            "8134",
-            "9484",
-            "5846",
-            "13294"
+            "8142",
+            "12517",
+            "11651",
+            "12481"
           ],
           "starters_points": [
             0.0,
@@ -27942,12 +27942,12 @@
           "starters": [
             "4984",
             "9509",
-            "8155",
+            "8151",
             "13281",
             "7564",
             "8144",
             "5844",
-            "10218",
+            "8155",
             "7543"
           ],
           "starters_points": [
@@ -28116,15 +28116,15 @@
           "points": 0.0,
           "roster_id": 12,
           "starters": [
-            "8183",
-            "7588",
-            "4034",
-            "6801",
-            "2216",
-            "9997",
-            "8130",
+            "8161",
+            "12529",
+            "9508",
             "2133",
-            "7594"
+            "6803",
+            "6783",
+            "8130",
+            "8207",
+            "7588"
           ],
           "starters_points": [
             0.0,
@@ -28380,13 +28380,13 @@
           "roster_id": 3,
           "starters": [
             "6804",
-            "8132",
+            "12489",
             "12533",
             "8148",
             "11620",
             "12514",
             "8131",
-            "7021",
+            "12492",
             "13346"
           ],
           "starters_points": [
@@ -28903,15 +28903,15 @@
           "points": 0.0,
           "roster_id": 9,
           "starters": [
-            "3163",
-            "9753",
-            "11583",
+            "6904",
+            "11647",
+            "13286",
             "12519",
             "13279",
-            "8134",
-            "9484",
-            "5846",
-            "13294"
+            "8142",
+            "12517",
+            "11651",
+            "12481"
           ],
           "starters_points": [
             0.0,
@@ -28993,12 +28993,12 @@
           "starters": [
             "4984",
             "9509",
-            "8155",
+            "8151",
             "13281",
             "7564",
             "8144",
             "5844",
-            "10218",
+            "8155",
             "7543"
           ],
           "starters_points": [
@@ -29167,15 +29167,15 @@
           "points": 0.0,
           "roster_id": 12,
           "starters": [
-            "8183",
-            "5850",
-            "4034",
-            "1479",
-            "2216",
-            "2449",
+            "8161",
+            "12529",
+            "9508",
+            "2133",
+            "6803",
+            "6783",
             "8130",
-            "7588",
-            "7594"
+            "8207",
+            "7588"
           ],
           "starters_points": [
             0.0,
@@ -29431,13 +29431,13 @@
           "roster_id": 3,
           "starters": [
             "6804",
-            "8132",
+            "12489",
             "12533",
             "8148",
             "11620",
             "12514",
             "8131",
-            "7021",
+            "12492",
             "13346"
           ],
           "starters_points": [
@@ -29954,15 +29954,15 @@
           "points": 0.0,
           "roster_id": 9,
           "starters": [
-            "3163",
-            "9753",
-            "11583",
+            "6904",
+            "11647",
+            "13286",
             "12519",
             "13279",
-            "8134",
-            "9484",
-            "5846",
-            "13294"
+            "8142",
+            "12517",
+            "11651",
+            "12481"
           ],
           "starters_points": [
             0.0,
@@ -30218,15 +30218,15 @@
           "points": 0.0,
           "roster_id": 12,
           "starters": [
-            "8183",
-            "5850",
-            "4034",
-            "1479",
-            "2216",
-            "2449",
+            "8161",
+            "12529",
+            "9508",
+            "2133",
+            "6803",
+            "6783",
             "8130",
-            "7588",
-            "7594"
+            "8207",
+            "7588"
           ],
           "starters_points": [
             0.0,
