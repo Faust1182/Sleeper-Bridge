@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-09T11:22:22.910742+00:00",
+  "generated_at": "2026-12-10T03:01:39.907730+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1157,7 +1157,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 8,
+      "daily_waivers_last_ran": 9,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -1253,8 +1253,8 @@
           "RB"
         ],
         "full_name": "Emanuel Wilson",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Shoulder",
+        "injury_status": "Questionable",
         "player_id": "11435",
         "position": "RB",
         "status": "Active",
@@ -1321,8 +1321,8 @@
           "RB"
         ],
         "full_name": "Quinshon Judkins",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Concussion",
+        "injury_status": "Questionable",
         "player_id": "12512",
         "position": "RB",
         "status": "Active",
@@ -1367,7 +1367,7 @@
         "active": true,
         "age": 24,
         "depth_chart_order": 6,
-        "depth_chart_position": "SWR",
+        "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -1423,8 +1423,8 @@
           "WR"
         ],
         "full_name": "Tyreek Hill",
-        "injury_body_part": "Knee - ACL",
-        "injury_status": "Questionable",
+        "injury_body_part": "Suspension",
+        "injury_status": "Sus",
         "player_id": "3321",
         "position": "WR",
         "status": "Active",
@@ -2989,7 +2989,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -3029,8 +3029,8 @@
             "WR"
           ],
           "full_name": "Matthew Golden",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12501",
           "position": "WR",
           "status": "Active",
@@ -3115,8 +3115,8 @@
             "WR"
           ],
           "full_name": "Omar Cooper Jr.",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13276",
           "position": "WR",
           "status": "Active",
@@ -3177,7 +3177,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -3262,14 +3262,14 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Chris Godwin Jr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Questionable",
           "player_id": "4037",
           "position": "WR",
           "status": "Active",
@@ -3302,8 +3302,8 @@
             "RB"
           ],
           "full_name": "D'Andre Swift",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "6790",
           "position": "RB",
           "status": "Active",
@@ -3313,7 +3313,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -3336,8 +3336,8 @@
             "WR"
           ],
           "full_name": "DeVonta Smith",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Lower Back",
+          "injury_status": "Questionable",
           "player_id": "7525",
           "position": "WR",
           "status": "Active",
@@ -3353,8 +3353,8 @@
             "WR"
           ],
           "full_name": "Christian Watson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ribs",
+          "injury_status": "Questionable",
           "player_id": "8167",
           "position": "WR",
           "status": "Active",
@@ -3433,20 +3433,20 @@
       "starters": [
         {
           "active": true,
-          "age": 28,
+          "age": 36,
           "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "full_name": "Tommy DeVito",
+          "full_name": "Geno Smith",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "11292",
+          "player_id": "1373",
           "position": "QB",
           "status": "Active",
-          "team": "NE",
-          "years_exp": 3
+          "team": "NYJ",
+          "years_exp": 13
         },
         {
           "active": true,
@@ -3474,8 +3474,8 @@
             "RB"
           ],
           "full_name": "D'Andre Swift",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "6790",
           "position": "RB",
           "status": "Active",
@@ -3491,8 +3491,8 @@
             "WR"
           ],
           "full_name": "Matthew Golden",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12501",
           "position": "WR",
           "status": "Active",
@@ -3508,8 +3508,8 @@
             "WR"
           ],
           "full_name": "Christian Watson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ribs",
+          "injury_status": "Questionable",
           "player_id": "8167",
           "position": "WR",
           "status": "Active",
@@ -3525,8 +3525,8 @@
             "WR"
           ],
           "full_name": "DeVonta Smith",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Lower Back",
+          "injury_status": "Questionable",
           "player_id": "7525",
           "position": "WR",
           "status": "Active",
@@ -3569,20 +3569,20 @@
         },
         {
           "active": true,
-          "age": 29,
-          "depth_chart_order": 2,
-          "depth_chart_position": "RB",
+          "age": 23,
+          "depth_chart_order": 1,
+          "depth_chart_position": "TE",
           "fantasy_positions": [
-            "RB"
+            "TE"
           ],
-          "full_name": "Devin Singletary",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "6130",
-          "position": "RB",
+          "full_name": "Brock Bowers",
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
+          "player_id": "11604",
+          "position": "TE",
           "status": "Active",
-          "team": "NYG",
-          "years_exp": 7
+          "team": "LV",
+          "years_exp": 2
         }
       ],
       "taxi": [
@@ -3826,8 +3826,8 @@
             "WR"
           ],
           "full_name": "KC Concepcion Jr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hamstring",
+          "injury_status": "Questionable",
           "player_id": "13298",
           "position": "WR",
           "status": "Active",
@@ -3922,7 +3922,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 5,
+          "depth_chart_order": 9,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -3973,7 +3973,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -4047,8 +4047,8 @@
             "WR"
           ],
           "full_name": "Tank Dell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Questionable",
           "player_id": "9502",
           "position": "WR",
           "status": "Active",
@@ -4219,8 +4219,8 @@
             "WR"
           ],
           "full_name": "KC Concepcion Jr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hamstring",
+          "injury_status": "Questionable",
           "player_id": "13298",
           "position": "WR",
           "status": "Active",
@@ -4395,7 +4395,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -4429,7 +4429,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -4496,7 +4496,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
@@ -4588,8 +4588,8 @@
             "WR"
           ],
           "full_name": "Denzel Boston",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Quadriceps",
+          "injury_status": "Questionable",
           "player_id": "13346",
           "position": "WR",
           "status": "Active",
@@ -4822,18 +4822,18 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "RJ Harvey",
+          "full_name": "Woody Marks",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "12489",
+          "player_id": "12474",
           "position": "RB",
           "status": "Active",
-          "team": "DEN",
+          "team": "HOU",
           "years_exp": 1
         },
         {
@@ -4923,7 +4923,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
@@ -4947,8 +4947,8 @@
             "WR"
           ],
           "full_name": "Denzel Boston",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Quadriceps",
+          "injury_status": "Questionable",
           "player_id": "13346",
           "position": "WR",
           "status": "Active",
@@ -5027,8 +5027,8 @@
             "QB"
           ],
           "full_name": "Caleb Williams",
-          "injury_body_part": "Finger",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11560",
           "position": "QB",
           "status": "Active",
@@ -5038,7 +5038,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -5112,8 +5112,8 @@
             "WR"
           ],
           "full_name": "Malik Nabers",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Heel",
+          "injury_status": "Questionable",
           "player_id": "11632",
           "position": "WR",
           "status": "Active",
@@ -5214,8 +5214,8 @@
             "WR"
           ],
           "full_name": "Tre' Harris",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Back",
+          "injury_status": "Questionable",
           "player_id": "12509",
           "position": "WR",
           "status": "Active",
@@ -5505,8 +5505,8 @@
             "QB"
           ],
           "full_name": "Caleb Williams",
-          "injury_body_part": "Finger",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11560",
           "position": "QB",
           "status": "Active",
@@ -5573,8 +5573,8 @@
             "WR"
           ],
           "full_name": "Malik Nabers",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Heel",
+          "injury_status": "Questionable",
           "player_id": "11632",
           "position": "WR",
           "status": "Active",
@@ -5817,7 +5817,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -5834,7 +5834,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6055,7 +6055,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6157,7 +6157,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6203,7 +6203,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 1
       },
       "starters": [
@@ -6329,7 +6329,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6714,15 +6714,15 @@
         },
         {
           "active": true,
-          "age": 29,
+          "age": 30,
           "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
           "full_name": "Joe Burrow",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "6770",
           "position": "QB",
           "status": "Active",
@@ -6772,8 +6772,8 @@
             "TE"
           ],
           "full_name": "Kyle Pitts Sr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Foot",
+          "injury_status": "Questionable",
           "player_id": "7553",
           "position": "TE",
           "status": "Active",
@@ -6789,8 +6789,8 @@
             "WR"
           ],
           "full_name": "Tutu Atwell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Illness",
+          "injury_status": "Questionable",
           "player_id": "7562",
           "position": "WR",
           "status": "Active",
@@ -6799,7 +6799,7 @@
         },
         {
           "active": true,
-          "age": 27,
+          "age": 28,
           "depth_chart_order": null,
           "depth_chart_position": null,
           "fantasy_positions": [
@@ -6891,8 +6891,8 @@
             "WR"
           ],
           "full_name": "DeMario Douglas",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9501",
           "position": "WR",
           "status": "Active",
@@ -6937,15 +6937,15 @@
       "starters": [
         {
           "active": true,
-          "age": 29,
+          "age": 30,
           "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
           "full_name": "Joe Burrow",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "6770",
           "position": "QB",
           "status": "Active",
@@ -7364,8 +7364,8 @@
             "QB"
           ],
           "full_name": "Matthew Stafford",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "421",
           "position": "QB",
           "status": "Active",
@@ -7443,17 +7443,17 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 1,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "David Montgomery",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Foot",
+          "injury_status": "IR",
           "player_id": "5892",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "HOU",
           "years_exp": 7
         },
@@ -7545,7 +7545,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -7655,8 +7655,8 @@
             "QB"
           ],
           "full_name": "Matthew Stafford",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "421",
           "position": "QB",
           "status": "Active",
@@ -7683,17 +7683,17 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 1,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "David Montgomery",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Foot",
+          "injury_status": "IR",
           "player_id": "5892",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "HOU",
           "years_exp": 7
         },
@@ -7956,8 +7956,8 @@
             "TE"
           ],
           "full_name": "Harold Fannin Jr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Groin",
+          "injury_status": "Questionable",
           "player_id": "12506",
           "position": "TE",
           "status": "Active",
@@ -8069,7 +8069,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8109,8 +8109,8 @@
             "TE"
           ],
           "full_name": "David Njoku",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Questionable",
           "player_id": "4033",
           "position": "TE",
           "status": "Active",
@@ -8194,8 +8194,8 @@
             "WR"
           ],
           "full_name": "Rashod Bateman",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Illness",
+          "injury_status": "Questionable",
           "player_id": "7571",
           "position": "WR",
           "status": "Active",
@@ -8468,8 +8468,8 @@
             "TE"
           ],
           "full_name": "Harold Fannin Jr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Groin",
+          "injury_status": "Questionable",
           "player_id": "12506",
           "position": "TE",
           "status": "Active",
@@ -8729,7 +8729,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 6,
+          "depth_chart_order": 3,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -8804,10 +8804,10 @@
           ],
           "full_name": "Jadarian Price",
           "injury_body_part": "Knee - ACL",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "player_id": "13286",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "SEA",
           "years_exp": 0
         },
@@ -8956,8 +8956,8 @@
             "QB"
           ],
           "full_name": "Mac Jones",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "7527",
           "position": "QB",
           "status": "Active",
@@ -9001,7 +9001,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 8,
+          "depth_chart_order": 9,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -9129,10 +9129,10 @@
           ],
           "full_name": "Jadarian Price",
           "injury_body_part": "Knee - ACL",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "player_id": "13286",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "SEA",
           "years_exp": 0
         },
@@ -9173,7 +9173,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 8,
+          "depth_chart_order": 9,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -9190,7 +9190,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 6,
+          "depth_chart_order": 3,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -9223,20 +9223,20 @@
         },
         {
           "active": true,
-          "age": 24,
-          "depth_chart_order": 1,
+          "age": 25,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Cam Skattebo",
-          "injury_body_part": "Calf",
-          "injury_status": "Questionable",
-          "player_id": "12481",
+          "full_name": "Zonovan Knight",
+          "injury_body_part": "Back",
+          "injury_status": "Out",
+          "player_id": "8122",
           "position": "RB",
           "status": "Active",
-          "team": "NYG",
-          "years_exp": 1
+          "team": "ARI",
+          "years_exp": 4
         }
       ],
       "taxi": [
@@ -9304,7 +9304,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9345,10 +9345,10 @@
           ],
           "full_name": "Michael Penix Jr.",
           "injury_body_part": "Shoulder",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "player_id": "11559",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "ATL",
           "years_exp": 2
         },
@@ -9746,7 +9746,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 7,
+          "depth_chart_order": 8,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -9935,7 +9935,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -10055,8 +10055,8 @@
             "RB"
           ],
           "full_name": "Emanuel Wilson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Questionable",
           "player_id": "11435",
           "position": "RB",
           "status": "Active",
@@ -10123,8 +10123,8 @@
             "RB"
           ],
           "full_name": "Quinshon Judkins",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Concussion",
+          "injury_status": "Questionable",
           "player_id": "12512",
           "position": "RB",
           "status": "Active",
@@ -10169,7 +10169,7 @@
           "active": true,
           "age": 24,
           "depth_chart_order": 6,
-          "depth_chart_position": "SWR",
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -10225,8 +10225,8 @@
             "WR"
           ],
           "full_name": "Tyreek Hill",
-          "injury_body_part": "Knee - ACL",
-          "injury_status": "Questionable",
+          "injury_body_part": "Suspension",
+          "injury_status": "Sus",
           "player_id": "3321",
           "position": "WR",
           "status": "Active",
@@ -10669,8 +10669,8 @@
             "RB"
           ],
           "full_name": "Quinshon Judkins",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Concussion",
+          "injury_status": "Questionable",
           "player_id": "12512",
           "position": "RB",
           "status": "Active",
@@ -10734,7 +10734,7 @@
           "active": true,
           "age": 24,
           "depth_chart_order": 6,
-          "depth_chart_position": "SWR",
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -10851,8 +10851,8 @@
             "WR"
           ],
           "full_name": "Zachariah Branch",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hamstring",
+          "injury_status": "Questionable",
           "player_id": "13320",
           "position": "WR",
           "status": "Active",
@@ -10878,6 +10878,23 @@
         },
         {
           "active": true,
+          "age": 23,
+          "depth_chart_order": 2,
+          "depth_chart_position": "LWR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "full_name": "Harrison Wallace III",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "13670",
+          "position": "WR",
+          "status": "Active",
+          "team": "ARI",
+          "years_exp": 0
+        },
+        {
+          "active": true,
           "age": 34,
           "depth_chart_order": 3,
           "depth_chart_position": "RWR",
@@ -10896,7 +10913,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10919,8 +10936,8 @@
             "WR"
           ],
           "full_name": "Mike Evans",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Achilles",
+          "injury_status": "Questionable",
           "player_id": "2216",
           "position": "WR",
           "status": "Active",
@@ -10953,8 +10970,8 @@
             "TE"
           ],
           "full_name": "Darren Waller",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "2505",
           "position": "TE",
           "status": "Active",
@@ -10976,23 +10993,6 @@
           "position": "RB",
           "status": "Active",
           "team": "SF",
-          "years_exp": 9
-        },
-        {
-          "active": true,
-          "age": 32,
-          "depth_chart_order": 1,
-          "depth_chart_position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "full_name": "Evan Engram",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "4066",
-          "position": "TE",
-          "status": "Active",
-          "team": "DEN",
           "years_exp": 9
         },
         {
@@ -11021,8 +11021,8 @@
             "RB"
           ],
           "full_name": "Josh Jacobs",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Finger",
+          "injury_status": "Questionable",
           "player_id": "5850",
           "position": "RB",
           "status": "Active",
@@ -11038,8 +11038,8 @@
             "WR"
           ],
           "full_name": "Jerry Jeudy",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hip",
+          "injury_status": "Questionable",
           "player_id": "6783",
           "position": "WR",
           "status": "Active",
@@ -11264,8 +11264,8 @@
         "ppts_decimal": 26,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 145,
-        "waiver_position": 11,
+        "waiver_budget_used": 150,
+        "waiver_position": 12,
         "wins": 10
       },
       "starters": [
@@ -11323,7 +11323,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -11363,8 +11363,8 @@
             "WR"
           ],
           "full_name": "Jerry Jeudy",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hip",
+          "injury_status": "Questionable",
           "player_id": "6783",
           "position": "WR",
           "status": "Active",
@@ -11450,8 +11450,8 @@
             "WR"
           ],
           "full_name": "Zachariah Branch",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hamstring",
+          "injury_status": "Questionable",
           "player_id": "13320",
           "position": "WR",
           "status": "Active",
