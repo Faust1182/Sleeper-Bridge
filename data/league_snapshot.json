@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-10T03:01:39.907730+00:00",
+  "generated_at": "2026-12-10T22:44:30.922591+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": null,
@@ -2494,7 +2494,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 9,
+      "daily_waivers_last_ran": 10,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -3503,8 +3503,8 @@
         "QB"
       ],
       "full_name": "Jayden Daniels",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "11566",
       "position": "QB",
       "status": "Active",
@@ -4568,7 +4568,7 @@
     "12501": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5164,7 +5164,7 @@
     "13150": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5453,7 +5453,7 @@
     "13294": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6072,7 +6072,7 @@
       ],
       "full_name": "Barion Brown",
       "injury_body_part": "Knee",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "player_id": "13533",
       "position": "WR",
       "status": "Active",
@@ -7074,8 +7074,8 @@
         "QB"
       ],
       "full_name": "Joe Burrow",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "6770",
       "position": "QB",
       "status": "Active",
@@ -7176,8 +7176,8 @@
         "WR"
       ],
       "full_name": "Tee Higgins",
-      "injury_body_part": "Hamstring",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "6801",
       "position": "WR",
       "status": "Active",
@@ -8088,7 +8088,7 @@
     "8167": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -8383,8 +8383,8 @@
         "TE"
       ],
       "full_name": "Darnell Washington",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "9479",
       "position": "TE",
       "status": "Active",
@@ -8893,7 +8893,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9217,7 +9217,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -9374,8 +9374,8 @@
             "QB"
           ],
           "full_name": "Jayden Daniels",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11566",
           "position": "QB",
           "status": "Active",
@@ -9630,7 +9630,7 @@
           ],
           "full_name": "Barion Brown",
           "injury_body_part": "Knee",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "player_id": "13533",
           "position": "WR",
           "status": "Active",
@@ -9714,8 +9714,8 @@
             "TE"
           ],
           "full_name": "Darnell Washington",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "9479",
           "position": "TE",
           "status": "Active",
@@ -9839,14 +9839,14 @@
         "wins": 6
       },
       "starters": [
-        "11566",
-        "12507",
-        "13337",
-        "5947",
-        "12526",
-        "13298",
-        "9479",
+        "9758",
         "13345",
+        "13337",
+        "12526",
+        "5947",
+        "13298",
+        "9480",
+        "12507",
         "10219"
       ],
       "taxi": [
@@ -11661,7 +11661,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11837,8 +11837,8 @@
             "QB"
           ],
           "full_name": "Joe Burrow",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "6770",
           "position": "QB",
           "status": "Active",
@@ -12070,10 +12070,10 @@
         "8408",
         "4199",
         "7547",
-        "4039",
+        "7526",
         "4983",
         "10859",
-        "7526",
+        "9501",
         "4147"
       ],
       "taxi": [
@@ -13480,7 +13480,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -15227,8 +15227,8 @@
             "WR"
           ],
           "full_name": "Tee Higgins",
-          "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "6801",
           "position": "WR",
           "status": "Active",
@@ -15438,7 +15438,7 @@
         "9997"
       ],
       "reserve": [
-        "10222"
+        "12529"
       ],
       "roster_id": 12,
       "settings": {
@@ -15457,14 +15457,14 @@
       },
       "starters": [
         "8161",
-        "12529",
+        "7588",
         "9508",
         "2133",
-        "6803",
-        "6783",
+        "13670",
+        "10222",
         "8130",
         "8207",
-        "7588"
+        "6803"
       ],
       "taxi": [
         "13296",
@@ -25170,14 +25170,14 @@
           "points": 0.0,
           "roster_id": 2,
           "starters": [
-            "11566",
-            "12507",
-            "13337",
-            "5947",
-            "12526",
-            "13298",
-            "9479",
+            "9758",
             "13345",
+            "13337",
+            "12526",
+            "5947",
+            "13298",
+            "9480",
+            "12507",
             "10219"
           ],
           "starters_points": [
@@ -25522,10 +25522,10 @@
             "8408",
             "4199",
             "7547",
-            "4039",
+            "7526",
             "4983",
             "10859",
-            "7526",
+            "9501",
             "4147"
           ],
           "starters_points": [
@@ -26045,14 +26045,14 @@
           "roster_id": 12,
           "starters": [
             "8161",
-            "12529",
+            "7588",
             "9508",
             "2133",
-            "6803",
-            "6783",
+            "13670",
+            "10222",
             "8130",
             "8207",
-            "7588"
+            "6803"
           ],
           "starters_points": [
             0.0,
@@ -26221,14 +26221,14 @@
           "points": 0.0,
           "roster_id": 2,
           "starters": [
-            "11566",
-            "12507",
-            "13337",
-            "5947",
-            "12526",
-            "13298",
-            "9479",
+            "9758",
             "13345",
+            "13337",
+            "12526",
+            "5947",
+            "13298",
+            "9480",
+            "12507",
             "10219"
           ],
           "starters_points": [
@@ -26573,10 +26573,10 @@
             "8408",
             "4199",
             "7547",
-            "4039",
+            "7526",
             "4983",
             "10859",
-            "7526",
+            "9501",
             "4147"
           ],
           "starters_points": [
@@ -27096,14 +27096,14 @@
           "roster_id": 12,
           "starters": [
             "8161",
-            "12529",
+            "7588",
             "9508",
             "2133",
-            "6803",
-            "6783",
+            "13670",
+            "10222",
             "8130",
             "8207",
-            "7588"
+            "6803"
           ],
           "starters_points": [
             0.0,
@@ -27272,14 +27272,14 @@
           "points": 0.0,
           "roster_id": 2,
           "starters": [
-            "11566",
-            "12507",
-            "13337",
-            "5947",
-            "12526",
-            "13298",
-            "9479",
+            "9758",
             "13345",
+            "13337",
+            "12526",
+            "5947",
+            "13298",
+            "9480",
+            "12507",
             "10219"
           ],
           "starters_points": [
@@ -27624,10 +27624,10 @@
             "8408",
             "4199",
             "7547",
-            "4039",
+            "7526",
             "4983",
             "10859",
-            "7526",
+            "9501",
             "4147"
           ],
           "starters_points": [
@@ -28147,14 +28147,14 @@
           "roster_id": 12,
           "starters": [
             "8161",
-            "12529",
+            "7588",
             "9508",
             "2133",
-            "6803",
-            "6783",
+            "13670",
+            "10222",
             "8130",
             "8207",
-            "7588"
+            "6803"
           ],
           "starters_points": [
             0.0,
@@ -28323,14 +28323,14 @@
           "points": 0.0,
           "roster_id": 2,
           "starters": [
-            "11566",
-            "12507",
-            "13337",
-            "5947",
-            "12526",
-            "13298",
-            "9479",
+            "9758",
             "13345",
+            "13337",
+            "12526",
+            "5947",
+            "13298",
+            "9480",
+            "12507",
             "10219"
           ],
           "starters_points": [
@@ -28675,10 +28675,10 @@
             "8408",
             "4199",
             "7547",
-            "4039",
+            "7526",
             "4983",
             "10859",
-            "7526",
+            "9501",
             "4147"
           ],
           "starters_points": [
@@ -29198,14 +29198,14 @@
           "roster_id": 12,
           "starters": [
             "8161",
-            "12529",
+            "7588",
             "9508",
             "2133",
-            "6803",
-            "6783",
+            "13670",
+            "10222",
             "8130",
             "8207",
-            "7588"
+            "6803"
           ],
           "starters_points": [
             0.0,
@@ -29374,14 +29374,14 @@
           "points": 0.0,
           "roster_id": 2,
           "starters": [
-            "11566",
-            "12507",
-            "13337",
-            "5947",
-            "12526",
-            "13298",
-            "9479",
+            "9758",
             "13345",
+            "13337",
+            "12526",
+            "5947",
+            "13298",
+            "9480",
+            "12507",
             "10219"
           ],
           "starters_points": [
@@ -29726,10 +29726,10 @@
             "8408",
             "4199",
             "7547",
-            "4039",
+            "7526",
             "4983",
             "10859",
-            "7526",
+            "9501",
             "4147"
           ],
           "starters_points": [
@@ -30249,14 +30249,14 @@
           "roster_id": 12,
           "starters": [
             "8161",
-            "12529",
+            "7588",
             "9508",
             "2133",
-            "6803",
-            "6783",
+            "13670",
+            "10222",
             "8130",
             "8207",
-            "7588"
+            "6803"
           ],
           "starters_points": [
             0.0,
