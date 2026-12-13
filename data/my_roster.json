@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-13T04:26:29.106519+00:00",
+  "generated_at": "2026-12-13T21:36:56.097259+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -155,14 +155,14 @@
       {
         "active": true,
         "age": 22,
-        "depth_chart_order": 1,
+        "depth_chart_order": 6,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
         ],
         "full_name": "Ollie Gordon II",
         "injury_body_part": "Ankle",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "player_id": "12495",
         "position": "RB",
         "status": "Active",
@@ -229,8 +229,8 @@
           "WR"
         ],
         "full_name": "Malik Benson",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Coach's Decision",
+        "injury_status": "Out",
         "player_id": "13329",
         "position": "WR",
         "status": "Active",
@@ -348,8 +348,8 @@
           "WR"
         ],
         "full_name": "Deebo Samuel Sr.",
-        "injury_body_part": "Shoulder",
-        "injury_status": "Questionable",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "5872",
         "position": "WR",
         "status": "Active",
