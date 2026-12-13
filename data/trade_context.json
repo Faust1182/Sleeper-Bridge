@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-12T09:34:55.315906+00:00",
+  "generated_at": "2026-12-13T04:26:29.106519+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1157,7 +1157,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 11,
+      "daily_waivers_last_ran": 12,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -1383,7 +1383,7 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -2954,7 +2954,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
@@ -2972,17 +2972,17 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Tyrone Tracy Jr.",
           "injury_body_part": "Hamstring",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "11655",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "NYG",
           "years_exp": 2
         },
@@ -3535,7 +3535,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
@@ -3939,14 +3939,14 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Jakobi Meyers",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5947",
           "position": "WR",
           "status": "Active",
@@ -4247,14 +4247,14 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Jakobi Meyers",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5947",
           "position": "WR",
           "status": "Active",
@@ -4650,8 +4650,8 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
@@ -5715,7 +5715,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -5970,7 +5970,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 9,
+          "depth_chart_order": 8,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -6147,10 +6147,10 @@
           ],
           "full_name": "Tank Bigsby",
           "injury_body_part": "Abdomen",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "9225",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "PHI",
           "years_exp": 3
         },
@@ -6243,20 +6243,20 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 29,
           "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Jaylen Wright",
+          "full_name": "Justice Hill",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "11643",
+          "player_id": "5995",
           "position": "RB",
           "status": "Active",
-          "team": "MIA",
-          "years_exp": 2
+          "team": "BAL",
+          "years_exp": 7
         },
         {
           "active": true,
@@ -6294,8 +6294,42 @@
         },
         {
           "active": true,
+          "age": 26,
+          "depth_chart_order": 2,
+          "depth_chart_position": "RWR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "full_name": "Jahan Dotson",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "8119",
+          "position": "WR",
+          "status": "Active",
+          "team": "ATL",
+          "years_exp": 4
+        },
+        {
+          "active": true,
+          "age": 23,
+          "depth_chart_order": 2,
+          "depth_chart_position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "full_name": "Eli Stowers",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "13349",
+          "position": "TE",
+          "status": "Active",
+          "team": "PHI",
+          "years_exp": 0
+        },
+        {
+          "active": true,
           "age": 24,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -6311,54 +6345,20 @@
         },
         {
           "active": true,
-          "age": 24,
-          "depth_chart_order": 1,
-          "depth_chart_position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "full_name": "Gunnar Helm",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "12502",
-          "position": "TE",
-          "status": "Active",
-          "team": "TEN",
-          "years_exp": 1
-        },
-        {
-          "active": true,
-          "age": 25,
-          "depth_chart_order": 3,
+          "age": 23,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Sean Tucker",
+          "full_name": "Jaylen Wright",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "9506",
+          "player_id": "11643",
           "position": "RB",
           "status": "Active",
-          "team": "TB",
-          "years_exp": 3
-        },
-        {
-          "active": true,
-          "age": 28,
-          "depth_chart_order": 3,
-          "depth_chart_position": "RWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "full_name": "Rashid Shaheed",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "8676",
-          "position": "WR",
-          "status": "Active",
-          "team": "SEA",
-          "years_exp": 4
+          "team": "MIA",
+          "years_exp": 2
         }
       ],
       "taxi": [
@@ -7966,7 +7966,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 4,
           "depth_chart_position": "QB",
           "fantasy_positions": [
@@ -8069,14 +8069,14 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Seth McGowan",
           "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "13424",
           "position": "RB",
           "status": "Active",
@@ -8263,10 +8263,10 @@
           ],
           "full_name": "Isiah Pacheco",
           "injury_body_part": "Back",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "8205",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "DET",
           "years_exp": 4
         },
@@ -8290,14 +8290,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 1,
+          "depth_chart_order": 7,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Parker Washington",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_body_part": "Shoulder - AC Joint",
+          "injury_status": "Out",
           "player_id": "9487",
           "position": "WR",
           "status": "Active",
@@ -8322,25 +8322,7 @@
           "years_exp": 3
         }
       ],
-      "reserve": [
-        {
-          "active": true,
-          "age": 27,
-          "depth_chart_order": 4,
-          "depth_chart_position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "full_name": "Isiah Pacheco",
-          "injury_body_part": "Back",
-          "injury_status": "IR",
-          "player_id": "8205",
-          "position": "RB",
-          "status": "Inactive",
-          "team": "DET",
-          "years_exp": 4
-        }
-      ],
+      "reserve": [],
       "roster_id": 8,
       "settings": {
         "fpts": 1349,
@@ -8531,7 +8513,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 4,
           "depth_chart_position": "QB",
           "fantasy_positions": [
@@ -10185,7 +10167,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"

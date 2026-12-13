@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-12T09:34:55.315906+00:00",
+  "generated_at": "2026-12-13T04:26:29.106519+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": null,
@@ -2494,7 +2494,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 11,
+      "daily_waivers_last_ran": 12,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -2723,7 +2723,7 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -3734,7 +3734,7 @@
     },
     "11604": {
       "active": true,
-      "age": 23,
+      "age": 24,
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "fantasy_positions": [
@@ -3905,7 +3905,7 @@
     "11631": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -4075,17 +4075,17 @@
     "11655": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
       ],
       "full_name": "Tyrone Tracy Jr.",
       "injury_body_part": "Hamstring",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "player_id": "11655",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "team": "NYG",
       "years_exp": 2
     },
@@ -4720,7 +4720,7 @@
     },
     "12510": {
       "active": true,
-      "age": 23,
+      "age": 24,
       "depth_chart_order": 4,
       "depth_chart_position": "QB",
       "fantasy_positions": [
@@ -5844,7 +5844,7 @@
     "13380": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 9,
+      "depth_chart_order": 8,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5861,7 +5861,7 @@
     "13394": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6031,14 +6031,14 @@
     "13424": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
       ],
       "full_name": "Seth McGowan",
       "injury_body_part": "Hamstring",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "13424",
       "position": "RB",
       "status": "Active",
@@ -6898,8 +6898,8 @@
     "5870": {
       "active": true,
       "age": 29,
-      "depth_chart_order": null,
-      "depth_chart_position": null,
+      "depth_chart_order": 2,
+      "depth_chart_position": "QB",
       "fantasy_positions": [
         "QB"
       ],
@@ -6983,14 +6983,14 @@
     "5947": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Jakobi Meyers",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "5947",
       "position": "WR",
       "status": "Active",
@@ -8180,10 +8180,10 @@
       ],
       "full_name": "Isiah Pacheco",
       "injury_body_part": "Back",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "player_id": "8205",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "team": "DET",
       "years_exp": 4
     },
@@ -8316,10 +8316,10 @@
       ],
       "full_name": "Tank Bigsby",
       "injury_body_part": "Abdomen",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "player_id": "9225",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "team": "PHI",
       "years_exp": 3
     },
@@ -8462,14 +8462,14 @@
     "9487": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 1,
+      "depth_chart_order": 7,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Parker Washington",
-      "injury_body_part": "Shoulder",
-      "injury_status": "Questionable",
+      "injury_body_part": "Shoulder - AC Joint",
+      "injury_status": "Out",
       "player_id": "9487",
       "position": "WR",
       "status": "Active",
@@ -8824,7 +8824,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
@@ -8842,17 +8842,17 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Tyrone Tracy Jr.",
           "injury_body_part": "Hamstring",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "11655",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "NYG",
           "years_exp": 2
         },
@@ -9640,14 +9640,14 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Jakobi Meyers",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5947",
           "position": "WR",
           "status": "Active",
@@ -10226,8 +10226,8 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
@@ -10998,7 +10998,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -11253,7 +11253,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 9,
+          "depth_chart_order": 8,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11430,10 +11430,10 @@
           ],
           "full_name": "Tank Bigsby",
           "injury_body_part": "Abdomen",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "9225",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "PHI",
           "years_exp": 3
         },
@@ -11507,13 +11507,13 @@
       "starters": [
         "7523",
         "12534",
-        "11643",
+        "5995",
         "11834",
         "13285",
+        "8119",
+        "13349",
         "11631",
-        "12502",
-        "9506",
-        "8676"
+        "11643"
       ],
       "taxi": [
         "13275",
@@ -12770,7 +12770,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 4,
           "depth_chart_position": "QB",
           "fantasy_positions": [
@@ -12873,14 +12873,14 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Seth McGowan",
           "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "13424",
           "position": "RB",
           "status": "Active",
@@ -13067,10 +13067,10 @@
           ],
           "full_name": "Isiah Pacheco",
           "injury_body_part": "Back",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "player_id": "8205",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "DET",
           "years_exp": 4
         },
@@ -13094,14 +13094,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 1,
+          "depth_chart_order": 7,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Parker Washington",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_body_part": "Shoulder - AC Joint",
+          "injury_status": "Out",
           "player_id": "9487",
           "position": "WR",
           "status": "Active",
@@ -13157,9 +13157,7 @@
         "9487",
         "9756"
       ],
-      "reserve": [
-        "8205"
-      ],
+      "reserve": null,
       "roster_id": 8,
       "settings": {
         "fpts": 1349,
@@ -14519,7 +14517,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -25432,13 +25430,13 @@
           "starters": [
             "7523",
             "12534",
-            "11643",
+            "5995",
             "11834",
             "13285",
+            "8119",
+            "13349",
             "11631",
-            "12502",
-            "9506",
-            "8676"
+            "11643"
           ],
           "starters_points": [
             0.0,
@@ -26483,13 +26481,13 @@
           "starters": [
             "7523",
             "12534",
-            "11643",
+            "5995",
             "11834",
             "13285",
+            "8119",
+            "13349",
             "11631",
-            "12502",
-            "9506",
-            "8676"
+            "11643"
           ],
           "starters_points": [
             0.0,
@@ -27534,13 +27532,13 @@
           "starters": [
             "7523",
             "12534",
-            "11643",
+            "5995",
             "11834",
             "13285",
+            "8119",
+            "13349",
             "11631",
-            "12502",
-            "9506",
-            "8676"
+            "11643"
           ],
           "starters_points": [
             0.0,
@@ -28585,13 +28583,13 @@
           "starters": [
             "7523",
             "12534",
-            "11643",
+            "5995",
             "11834",
             "13285",
+            "8119",
+            "13349",
             "11631",
-            "12502",
-            "9506",
-            "8676"
+            "11643"
           ],
           "starters_points": [
             0.0,
@@ -29636,13 +29634,13 @@
           "starters": [
             "7523",
             "12534",
-            "11643",
+            "5995",
             "11834",
             "13285",
+            "8119",
+            "13349",
             "11631",
-            "12502",
-            "9506",
-            "8676"
+            "11643"
           ],
           "starters_points": [
             0.0,
