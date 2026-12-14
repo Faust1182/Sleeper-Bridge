@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-13T21:36:56.097259+00:00",
+  "generated_at": "2026-12-14T14:05:43.142961+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -155,7 +155,7 @@
       {
         "active": true,
         "age": 22,
-        "depth_chart_order": 6,
+        "depth_chart_order": 1,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -188,7 +188,7 @@
       },
       {
         "active": true,
-        "age": 24,
+        "age": 25,
         "depth_chart_order": 9,
         "depth_chart_position": null,
         "fantasy_positions": [
@@ -297,8 +297,8 @@
           "QB"
         ],
         "full_name": "Patrick Mahomes",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Hamstring",
+        "injury_status": "Questionable",
         "player_id": "4046",
         "position": "QB",
         "status": "Active",

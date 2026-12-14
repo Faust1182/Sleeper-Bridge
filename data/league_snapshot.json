@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-13T21:36:56.097259+00:00",
+  "generated_at": "2026-12-14T14:05:43.142961+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": null,
@@ -2638,7 +2638,7 @@
       {
         "active": true,
         "age": 22,
-        "depth_chart_order": 6,
+        "depth_chart_order": 1,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -2671,7 +2671,7 @@
       },
       {
         "active": true,
-        "age": 24,
+        "age": 25,
         "depth_chart_order": 9,
         "depth_chart_position": null,
         "fantasy_positions": [
@@ -2780,8 +2780,8 @@
           "QB"
         ],
         "full_name": "Patrick Mahomes",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Hamstring",
+        "injury_status": "Questionable",
         "player_id": "4046",
         "position": "QB",
         "status": "Active",
@@ -3513,7 +3513,7 @@
     },
     "11574": {
       "active": true,
-      "age": 26,
+      "age": 27,
       "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
@@ -3605,8 +3605,8 @@
         "RB"
       ],
       "full_name": "MarShawn Lloyd",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Coach's Decision",
+      "injury_status": "Out",
       "player_id": "11581",
       "position": "RB",
       "status": "Active",
@@ -3769,7 +3769,7 @@
     "11618": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -3990,7 +3990,7 @@
     "11643": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4109,7 +4109,7 @@
     "11729": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4319,8 +4319,8 @@
         "WR"
       ],
       "full_name": "Jack Bech",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Concussion",
+      "injury_status": "Questionable",
       "player_id": "12483",
       "position": "WR",
       "status": "Active",
@@ -4483,7 +4483,7 @@
     "12495": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 6,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4602,7 +4602,7 @@
     "12503": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 7,
+      "depth_chart_order": 5,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -4977,7 +4977,7 @@
     "12534": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5027,7 +5027,7 @@
     },
     "12540": {
       "active": true,
-      "age": 24,
+      "age": 25,
       "depth_chart_order": 9,
       "depth_chart_position": null,
       "fantasy_positions": [
@@ -5164,7 +5164,7 @@
     "13268": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -5248,7 +5248,7 @@
     },
     "13276": {
       "active": true,
-      "age": 22,
+      "age": 23,
       "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
@@ -5402,7 +5402,7 @@
     "13293": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5504,7 +5504,7 @@
     "13302": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5572,7 +5572,7 @@
     "13317": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5867,8 +5867,8 @@
         "WR"
       ],
       "full_name": "Skyler Bell",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Coach's Decision",
+      "injury_status": "Out",
       "player_id": "13402",
       "position": "WR",
       "status": "Active",
@@ -5878,7 +5878,7 @@
     "13405": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5963,7 +5963,7 @@
     "13420": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 10,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6031,7 +6031,7 @@
     "13533": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 8,
+      "depth_chart_order": 9,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6167,7 +6167,7 @@
     "2505": {
       "active": true,
       "age": 34,
-      "depth_chart_order": 5,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -6405,7 +6405,7 @@
     "4037": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 6,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6445,8 +6445,8 @@
         "QB"
       ],
       "full_name": "Patrick Mahomes",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Hamstring",
+      "injury_status": "Questionable",
       "player_id": "4046",
       "position": "QB",
       "status": "Active",
@@ -6795,7 +6795,7 @@
     },
     "5846": {
       "active": true,
-      "age": 28,
+      "age": 29,
       "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
@@ -6836,8 +6836,8 @@
         "RB"
       ],
       "full_name": "Josh Jacobs",
-      "injury_body_part": "Finger",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "5850",
       "position": "RB",
       "status": "Active",
@@ -7085,7 +7085,7 @@
     "6790": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -7329,8 +7329,8 @@
         "WR"
       ],
       "full_name": "Darnell Mooney",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "7090",
       "position": "WR",
       "status": "Active",
@@ -7527,7 +7527,7 @@
     "7571": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 9,
+      "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -8241,7 +8241,7 @@
     "9221": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 3,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8292,7 +8292,7 @@
     "9226": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8400,8 +8400,8 @@
         "TE"
       ],
       "full_name": "Tucker Kraft",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Out",
       "player_id": "9484",
       "position": "TE",
       "status": "Active",
@@ -8848,8 +8848,8 @@
             "WR"
           ],
           "full_name": "Jack Bech",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Concussion",
+          "injury_status": "Questionable",
           "player_id": "12483",
           "position": "WR",
           "status": "Active",
@@ -8944,7 +8944,7 @@
         },
         {
           "active": true,
-          "age": 22,
+          "age": 23,
           "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
@@ -8979,7 +8979,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -8996,7 +8996,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9013,7 +9013,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9098,7 +9098,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 6,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9132,7 +9132,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9200,7 +9200,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9589,7 +9589,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 8,
+          "depth_chart_order": 9,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9903,7 +9903,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10447,8 +10447,8 @@
             "RB"
           ],
           "full_name": "MarShawn Lloyd",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "11581",
           "position": "RB",
           "status": "Active",
@@ -10981,7 +10981,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11066,7 +11066,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 7,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -11100,7 +11100,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11236,7 +11236,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11270,7 +11270,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 10,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -11933,7 +11933,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12121,7 +12121,7 @@
         },
         {
           "active": true,
-          "age": 26,
+          "age": 27,
           "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
@@ -12451,8 +12451,8 @@
             "WR"
           ],
           "full_name": "Darnell Mooney",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "7090",
           "position": "WR",
           "status": "Active",
@@ -12771,7 +12771,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12941,7 +12941,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 9,
+          "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -13527,7 +13527,7 @@
         },
         {
           "active": true,
-          "age": 28,
+          "age": 29,
           "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
@@ -13636,8 +13636,8 @@
             "TE"
           ],
           "full_name": "Tucker Kraft",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Out",
           "player_id": "9484",
           "position": "TE",
           "status": "Active",
@@ -13849,7 +13849,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -14361,7 +14361,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 6,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -14394,7 +14394,7 @@
         },
         {
           "active": true,
-          "age": 24,
+          "age": 25,
           "depth_chart_order": 9,
           "depth_chart_position": null,
           "fantasy_positions": [
@@ -14503,8 +14503,8 @@
             "QB"
           ],
           "full_name": "Patrick Mahomes",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hamstring",
+          "injury_status": "Questionable",
           "player_id": "4046",
           "position": "QB",
           "status": "Active",
@@ -14967,8 +14967,8 @@
             "WR"
           ],
           "full_name": "Skyler Bell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13402",
           "position": "WR",
           "status": "Active",
@@ -15063,7 +15063,7 @@
         {
           "active": true,
           "age": 34,
-          "depth_chart_order": 5,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -15120,8 +15120,8 @@
             "RB"
           ],
           "full_name": "Josh Jacobs",
-          "injury_body_part": "Finger",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5850",
           "position": "RB",
           "status": "Active",
@@ -24985,34 +24985,34 @@
             "11199": 0.0,
             "11292": 2.82,
             "11564": 0.0,
-            "11604": 2.0,
-            "11655": 0.3,
-            "12483": 1.6,
+            "11604": 7.0,
+            "11655": 1.7,
+            "12483": 6.4,
             "12494": 18.1,
-            "12501": 0.0,
+            "12501": 23.4,
             "12530": 0.0,
             "12536": 0.0,
             "12542": 0.0,
             "12543": 0.0,
             "13276": 3.4,
-            "13278": 0.0,
+            "13278": 1.6,
             "13293": 9.5,
             "13302": 0.0,
             "13317": 22.5,
             "13411": 0.0,
             "1373": 13.44,
             "1466": 19.5,
-            "3271": 0.0,
+            "3271": 5.2,
             "4037": 0.0,
-            "6130": 0.0,
+            "6130": 1.3,
             "6790": 0.0,
             "6826": 0.0,
             "7525": 0.0,
-            "8167": 0.0,
+            "8167": 13.8,
             "9221": 0.0,
             "9500": 2.7
           },
-          "points": 37.94,
+          "points": 81.54,
           "roster_id": 1,
           "starters": [
             "1373",
@@ -25027,12 +25027,12 @@
           ],
           "starters_points": [
             13.44,
-            0.3,
+            1.7,
             0.0,
+            23.4,
+            13.8,
             0.0,
-            0.0,
-            0.0,
-            2.0,
+            7.0,
             2.7,
             19.5
           ]
@@ -25072,9 +25072,9 @@
             "10219": 0.0,
             "11566": 14.66,
             "11624": 0.0,
-            "11637": 0.0,
+            "11637": 2.0,
             "12491": 1.1,
-            "12507": 2.6,
+            "12507": 12.4,
             "12521": 0.0,
             "12522": 21.54,
             "12526": 15.6,
@@ -25084,11 +25084,11 @@
             "13337": 0.4,
             "13345": 10.4,
             "13400": 0.0,
-            "13414": 0.0,
+            "13414": 12.5,
             "13533": 0.0,
             "5947": 0.0,
             "8136": 3.0,
-            "8180": 0.0,
+            "8180": 1.2,
             "8188": 0.0,
             "9479": 0.0,
             "9480": 0.0,
@@ -25096,7 +25096,7 @@
             "9511": 0.0,
             "9758": 13.26
           },
-          "points": 59.16,
+          "points": 68.96,
           "roster_id": 2,
           "starters": [
             "9758",
@@ -25118,7 +25118,7 @@
             4.5,
             0.0,
             0.0,
-            2.6
+            12.4
           ]
         },
         {
@@ -25175,14 +25175,14 @@
             "13417": 0.0,
             "4892": 28.24,
             "5870": 0.0,
-            "6804": 0.0,
+            "6804": 29.28,
             "7021": 0.0,
             "8110": 0.0,
-            "8131": 1.0,
+            "8131": 16.1,
             "8132": 0.0,
             "8148": 28.5
           },
-          "points": 83.2,
+          "points": 127.58,
           "roster_id": 3,
           "starters": [
             "6804",
@@ -25196,13 +25196,13 @@
             "13346"
           ],
           "starters_points": [
-            0.0,
+            29.28,
             7.0,
             13.9,
             28.5,
             8.3,
             6.4,
-            1.0,
+            16.1,
             15.9,
             2.2
           ]
@@ -25246,29 +25246,29 @@
             "11584": 7.8,
             "11589": 0.0,
             "11596": 0.0,
-            "11632": 1.0,
+            "11632": 10.1,
             "11646": 13.0,
             "12457": 0.0,
             "12469": 13.1,
             "12476": 0.0,
             "12498": 7.4,
             "12509": 0.0,
-            "12527": 2.7,
+            "12527": 10.5,
             "13288": 1.0,
             "13303": 0.0,
             "13330": 3.4,
             "3198": 8.6,
             "4017": 0.0,
-            "4217": 0.0,
+            "4217": 9.5,
             "5967": 22.3,
             "8126": 0.0,
             "8137": 0.0,
             "9229": 26.5,
-            "9488": 0.0,
+            "9488": 38.6,
             "9504": 0.0,
-            "9754": 15.0
+            "9754": 22.1
           },
-          "points": 72.28,
+          "points": 137.28,
           "roster_id": 4,
           "starters": [
             "11560",
@@ -25285,11 +25285,11 @@
             16.88,
             7.8,
             8.6,
-            0.0,
-            1.0,
+            38.6,
+            10.1,
             13.0,
-            0.0,
-            2.7,
+            9.5,
+            10.5,
             22.3
           ]
         },
@@ -25327,7 +25327,7 @@
             "9506"
           ],
           "players_points": {
-            "11575": 0.0,
+            "11575": 0.6,
             "11631": 0.0,
             "11643": 13.2,
             "11648": 0.0,
@@ -25352,7 +25352,7 @@
             "7523": 0.0,
             "8119": 1.2,
             "8172": 5.4,
-            "8676": 0.0,
+            "8676": 2.7,
             "9225": 0.5,
             "9506": 2.4
           },
@@ -25415,7 +25415,7 @@
             "9501"
           ],
           "players_points": {
-            "10213": 0.0,
+            "10213": 17.2,
             "10859": 4.3,
             "12048": 0.0,
             "12472": 22.7,
@@ -25423,28 +25423,28 @@
             "12500": 0.0,
             "12545": 0.0,
             "13150": 1.2,
-            "13269": 1.94,
+            "13269": 10.34,
             "13272": 0.0,
             "13301": 0.0,
-            "4039": 0.0,
+            "4039": 6.7,
             "4147": 2.6,
             "4199": 8.2,
             "4663": 9.3,
             "4972": 0.0,
-            "4983": 0.0,
+            "4983": 16.5,
             "6770": 14.68,
             "7526": 7.7,
             "7547": 20.2,
             "7553": 4.8,
-            "7562": 0.0,
+            "7562": 6.3,
             "8116": 0.0,
             "8210": 2.7,
             "8408": 10.5,
             "9226": 0.0,
-            "9482": 0.0,
+            "9482": 4.2,
             "9501": 6.6
           },
-          "points": 74.78,
+          "points": 91.28,
           "roster_id": 6,
           "starters": [
             "6770",
@@ -25463,7 +25463,7 @@
             8.2,
             20.2,
             7.7,
-            0.0,
+            16.5,
             4.3,
             6.6,
             2.6
@@ -25504,24 +25504,24 @@
           "players_points": {
             "10232": 0.0,
             "10857": 0.0,
-            "11370": 0.0,
-            "11574": 0.0,
-            "11635": 9.5,
+            "11370": 3.3,
+            "11574": 1.3,
+            "11635": 15.0,
             "12518": 4.9,
             "12547": 0.0,
             "12670": 0.0,
             "13287": 0.0,
             "13338": 9.6,
-            "3286": 0.0,
+            "3286": 2.1,
             "4177": 2.4,
-            "421": 0.0,
+            "421": 5.04,
             "4881": 0.0,
             "4981": 0.0,
             "5012": 0.9,
             "5045": 4.5,
             "5892": 0.0,
-            "5906": 0.0,
-            "6039": 0.0,
+            "5906": 1.6,
+            "6039": 0.6,
             "6786": 0.0,
             "7083": 0.0,
             "7090": 0.0,
@@ -25530,7 +25530,7 @@
             "8111": 17.0,
             "8125": 0.0
           },
-          "points": 44.7,
+          "points": 55.84,
           "roster_id": 7,
           "starters": [
             "421",
@@ -25544,12 +25544,12 @@
             "8111"
           ],
           "starters_points": [
-            0.0,
+            5.04,
             5.5,
-            0.0,
+            0.6,
             2.4,
             4.5,
-            9.5,
+            15.0,
             4.9,
             0.9,
             17.0
@@ -25590,7 +25590,7 @@
           "players_points": {
             "10229": 4.0,
             "11563": 17.16,
-            "11586": 0.9,
+            "11586": 11.6,
             "11625": 6.6,
             "1166": 4.54,
             "12505": 0.0,
@@ -25602,21 +25602,21 @@
             "13421": 0.0,
             "13424": 0.0,
             "3257": 21.52,
-            "4033": 0.0,
+            "4033": 3.4,
             "4866": 5.6,
             "4993": 4.9,
             "5859": 0.0,
-            "6797": 14.16,
+            "6797": 32.58,
             "7571": 0.0,
             "8121": 7.4,
             "8146": 7.1,
-            "8150": 0.0,
+            "8150": 3.5,
             "8205": 8.2,
             "8228": 0.0,
             "9487": 0.0,
             "9756": 8.0
           },
-          "points": 43.64,
+          "points": 57.84,
           "roster_id": 8,
           "starters": [
             "1166",
@@ -25631,13 +25631,13 @@
           ],
           "starters_points": [
             4.54,
-            0.9,
+            11.6,
             0.0,
             7.1,
             8.0,
             4.0,
             13.5,
-            0.0,
+            3.5,
             5.6
           ]
         },
@@ -25676,12 +25676,12 @@
           ],
           "players_points": {
             "11557": 1.96,
-            "11565": 0.4,
+            "11565": 12.14,
             "11583": 13.9,
             "11626": 0.0,
             "11647": 0.0,
             "11651": 0.0,
-            "12481": 0.3,
+            "12481": 5.7,
             "12499": 5.9,
             "12508": 0.0,
             "12517": 0.0,
@@ -25690,7 +25690,7 @@
             "13279": 20.2,
             "13286": 0.0,
             "13294": 6.7,
-            "13305": 0.0,
+            "13305": 5.8,
             "13311": 4.6,
             "3163": 25.84,
             "3634": 13.5,
@@ -25699,12 +25699,12 @@
             "6904": 0.0,
             "7527": 0.0,
             "8122": 0.0,
-            "8134": 0.0,
+            "8134": 16.8,
             "8142": 0.0,
-            "9484": 0.0,
-            "9753": 0.9
+            "9484": 6.7,
+            "9753": 15.9
           },
-          "points": 60.34,
+          "points": 110.04,
           "roster_id": 9,
           "starters": [
             "3163",
@@ -25719,14 +25719,14 @@
           ],
           "starters_points": [
             25.84,
-            0.9,
-            0.3,
+            15.9,
+            5.7,
             13.1,
             20.2,
+            16.8,
+            6.7,
             0.0,
-            0.0,
-            0.0,
-            0.0
+            5.8
           ]
         },
         {
@@ -25769,7 +25769,7 @@
             "11627": 4.2,
             "11638": 0.0,
             "11729": 5.4,
-            "12482": 0.0,
+            "12482": 7.7,
             "12487": 0.0,
             "12524": 15.7,
             "13281": 10.1,
@@ -25777,7 +25777,7 @@
             "13425": 0.0,
             "3294": 0.0,
             "4035": 1.0,
-            "4984": 0.0,
+            "4984": 35.14,
             "5844": 7.3,
             "7002": 10.0,
             "7543": 13.4,
@@ -25790,7 +25790,7 @@
             "9493": 0.0,
             "9509": 12.9
           },
-          "points": 87.4,
+          "points": 122.54,
           "roster_id": 10,
           "starters": [
             "4984",
@@ -25804,7 +25804,7 @@
             "11729"
           ],
           "starters_points": [
-            0.0,
+            35.14,
             12.9,
             9.0,
             10.1,
@@ -25849,14 +25849,14 @@
             "9757"
           ],
           "players_points": {
-            "10236": 0.0,
-            "11435": 0.0,
+            "10236": 5.8,
+            "11435": 7.2,
             "11630": 0.0,
-            "12493": 0.0,
+            "12493": 9.3,
             "12495": 0.0,
             "12512": 0.0,
             "12540": 0.0,
-            "12718": 0.0,
+            "12718": 7.2,
             "13329": 0.0,
             "13394": 0.0,
             "3214": 5.8,
@@ -25864,7 +25864,7 @@
             "4046": 13.92,
             "5022": 0.0,
             "5849": 0.0,
-            "5872": 0.0,
+            "5872": 11.2,
             "5927": 0.0,
             "6794": 11.8,
             "6813": 21.5,
@@ -25872,13 +25872,13 @@
             "7591": 0.0,
             "7600": 0.0,
             "8112": 22.6,
-            "8138": 0.0,
+            "8138": 25.2,
             "8154": 0.0,
             "9224": 19.0,
             "9494": 0.0,
             "9757": 0.0
           },
-          "points": 100.62,
+          "points": 142.82,
           "roster_id": 11,
           "starters": [
             "4046",
@@ -25893,14 +25893,14 @@
           ],
           "starters_points": [
             13.92,
-            0.0,
+            25.2,
             21.5,
             22.6,
             11.8,
             11.8,
-            0.0,
+            5.8,
             19.0,
-            0.0
+            11.2
           ]
         },
         {
@@ -25945,14 +25945,14 @@
             "13320": 3.7,
             "13402": 0.0,
             "13670": 0.0,
-            "1479": 0.0,
+            "1479": 4.4,
             "2133": 0.0,
-            "2216": 0.0,
+            "2216": 2.3,
             "2449": 6.8,
             "2505": 0.0,
-            "4034": -0.2,
-            "4943": 0.4,
-            "5850": 0.0,
+            "4034": 12.1,
+            "4943": 29.36,
+            "5850": 16.6,
             "6783": 1.5,
             "6801": 6.1,
             "6803": 0.0,
@@ -25961,12 +25961,12 @@
             "7594": 38.5,
             "8130": 0.0,
             "8161": 0.0,
-            "8183": 0.32,
+            "8183": 19.48,
             "8207": 0.0,
             "9508": 0.0,
             "9997": 16.8
           },
-          "points": 68.32,
+          "points": 118.68,
           "roster_id": 12,
           "starters": [
             "8183",
@@ -25980,15 +25980,15 @@
             "2216"
           ],
           "starters_points": [
-            0.32,
-            -0.2,
+            19.48,
+            12.1,
             38.5,
             16.8,
             6.1,
             6.8,
             0.0,
-            0.0,
-            0.0
+            16.6,
+            2.3
           ]
         }
       ],
@@ -26920,12 +26920,12 @@
             "4984",
             "9509",
             "8151",
-            "13281",
+            "10218",
             "7564",
             "8144",
             "5844",
             "8155",
-            "11729"
+            "7543"
           ],
           "starters_points": [
             0.0,
