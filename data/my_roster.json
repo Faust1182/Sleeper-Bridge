@@ -1,6 +1,6 @@
 {
   "account": {
-    "avatar": "b824215729810c2280f0842ee9f2e7b0",
+    "avatar": "82bfc6b44d0f03cb43e7405d9485f207",
     "cookies": null,
     "created": null,
     "currencies": null,
@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-15T13:56:23.393759+00:00",
+  "generated_at": "2026-12-16T08:34:12.814332+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -78,7 +78,7 @@
     },
     "owner": {
       "display_name": "mklaszky25",
-      "team_name": "MoPower Mondays",
+      "team_name": "MoBlack PowerStangs",
       "user_id": "988168826942496768",
       "username": null
     },
@@ -162,7 +162,7 @@
         ],
         "full_name": "Ollie Gordon II",
         "injury_body_part": "Ankle",
-        "injury_status": "Out",
+        "injury_status": "Doubtful",
         "player_id": "12495",
         "position": "RB",
         "status": "Active",
@@ -179,7 +179,7 @@
         ],
         "full_name": "Quinshon Judkins",
         "injury_body_part": "Concussion",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "12512",
         "position": "RB",
         "status": "Active",
@@ -189,7 +189,7 @@
       {
         "active": true,
         "age": 25,
-        "depth_chart_order": 9,
+        "depth_chart_order": 6,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
@@ -229,8 +229,8 @@
           "WR"
         ],
         "full_name": "Malik Benson",
-        "injury_body_part": "Coach's Decision",
-        "injury_status": "Out",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "13329",
         "position": "WR",
         "status": "Active",
@@ -315,7 +315,7 @@
         ],
         "full_name": "Dallas Goedert",
         "injury_body_part": "Shoulder",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "5022",
         "position": "TE",
         "status": "Active",
@@ -628,7 +628,7 @@
     ]
   },
   "user": {
-    "avatar": "b824215729810c2280f0842ee9f2e7b0",
+    "avatar": "82bfc6b44d0f03cb43e7405d9485f207",
     "display_name": "cpablo1182",
     "is_bot": false,
     "is_owner": false,
