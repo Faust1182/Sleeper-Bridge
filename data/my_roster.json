@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-16T21:04:04.613264+00:00",
+  "generated_at": "2026-12-17T05:52:25.422570+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -189,7 +189,7 @@
       {
         "active": true,
         "age": 25,
-        "depth_chart_order": 6,
+        "depth_chart_order": 9,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
@@ -212,8 +212,8 @@
           "WR"
         ],
         "full_name": "Konata Mumpfield",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Chest",
+        "injury_status": "Questionable",
         "player_id": "12718",
         "position": "WR",
         "status": "Active",

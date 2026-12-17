@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-16T21:04:04.613264+00:00",
+  "generated_at": "2026-12-17T05:52:25.422570+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2672,7 +2672,7 @@
       {
         "active": true,
         "age": 25,
-        "depth_chart_order": 6,
+        "depth_chart_order": 9,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
@@ -2695,8 +2695,8 @@
           "WR"
         ],
         "full_name": "Konata Mumpfield",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Chest",
+        "injury_status": "Questionable",
         "player_id": "12718",
         "position": "WR",
         "status": "Active",
@@ -3163,8 +3163,8 @@
         "WR"
       ],
       "full_name": "Xavier Hutchinson",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Hip",
+      "injury_status": "Questionable",
       "player_id": "10218",
       "position": "WR",
       "status": "Active",
@@ -3724,8 +3724,8 @@
         "TE"
       ],
       "full_name": "Brock Bowers",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ankle",
+      "injury_status": "Questionable",
       "player_id": "11604",
       "position": "TE",
       "status": "Active",
@@ -3809,8 +3809,8 @@
         "WR"
       ],
       "full_name": "Adonai Mitchell",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Hip",
+      "injury_status": "Questionable",
       "player_id": "11625",
       "position": "WR",
       "status": "Active",
@@ -4014,7 +4014,7 @@
       ],
       "full_name": "Kimani Vidal",
       "injury_body_part": "Knee - MCL",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "player_id": "11647",
       "position": "RB",
       "status": "Active",
@@ -4370,8 +4370,8 @@
         "RB"
       ],
       "full_name": "Bhayshul Tuten",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ankle",
+      "injury_status": "Questionable",
       "player_id": "12490",
       "position": "RB",
       "status": "Active",
@@ -4625,8 +4625,8 @@
         "TE"
       ],
       "full_name": "Harold Fannin Jr.",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Groin",
+      "injury_status": "Questionable",
       "player_id": "12506",
       "position": "TE",
       "status": "Active",
@@ -4994,7 +4994,7 @@
     "12540": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 6,
+      "depth_chart_order": 9,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -5102,8 +5102,8 @@
         "WR"
       ],
       "full_name": "Konata Mumpfield",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Chest",
+      "injury_status": "Questionable",
       "player_id": "12718",
       "position": "WR",
       "status": "Active",
@@ -5470,7 +5470,7 @@
     "13301": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 8,
+      "depth_chart_order": 11,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6343,8 +6343,8 @@
         "TE"
       ],
       "full_name": "David Njoku",
-      "injury_body_part": "Shoulder",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "4033",
       "position": "TE",
       "status": "Active",
@@ -6819,8 +6819,8 @@
         "RB"
       ],
       "full_name": "Josh Jacobs",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Finger",
+      "injury_status": "Questionable",
       "player_id": "5850",
       "position": "RB",
       "status": "Active",
@@ -6955,8 +6955,8 @@
         "RB"
       ],
       "full_name": "Tony Pollard",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ankle",
+      "injury_status": "Questionable",
       "player_id": "5967",
       "position": "RB",
       "status": "Active",
@@ -7057,8 +7057,8 @@
         "WR"
       ],
       "full_name": "CeeDee Lamb",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "6786",
       "position": "WR",
       "status": "Active",
@@ -7169,7 +7169,7 @@
     },
     "6806": {
       "active": true,
-      "age": 27,
+      "age": 28,
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
@@ -7380,8 +7380,8 @@
         "QB"
       ],
       "full_name": "Mac Jones",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "7527",
       "position": "QB",
       "status": "Active",
@@ -7516,8 +7516,8 @@
         "WR"
       ],
       "full_name": "Rashod Bateman",
-      "injury_body_part": "Illness",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "7571",
       "position": "WR",
       "status": "Active",
@@ -7533,8 +7533,8 @@
         "RB"
       ],
       "full_name": "Javonte Williams",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "7588",
       "position": "RB",
       "status": "Active",
@@ -7765,7 +7765,7 @@
     "8126": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 5,
+      "depth_chart_order": 7,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -7856,8 +7856,8 @@
         "RB"
       ],
       "full_name": "Rachaad White",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Illness",
+      "injury_status": "Questionable",
       "player_id": "8136",
       "position": "RB",
       "status": "Active",
@@ -7975,8 +7975,8 @@
         "RB"
       ],
       "full_name": "Kyren Williams",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Toe",
+      "injury_status": "Questionable",
       "player_id": "8150",
       "position": "RB",
       "status": "Active",
@@ -8077,8 +8077,8 @@
         "TE"
       ],
       "full_name": "Greg Dulcich",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ankle",
+      "injury_status": "Questionable",
       "player_id": "8172",
       "position": "TE",
       "status": "Active",
@@ -8094,8 +8094,8 @@
         "WR"
       ],
       "full_name": "Jalen Nailor",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "8180",
       "position": "WR",
       "status": "Active",
@@ -8230,8 +8230,8 @@
         "WR"
       ],
       "full_name": "Rashid Shaheed",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8676",
       "position": "WR",
       "status": "Active",
@@ -8400,11 +8400,11 @@
         "TE"
       ],
       "full_name": "Tucker Kraft",
-      "injury_body_part": "Knee",
-      "injury_status": "Out",
+      "injury_body_part": "Knee - MCL",
+      "injury_status": "IR",
       "player_id": "9484",
       "position": "TE",
-      "status": "Active",
+      "status": "Inactive",
       "team": "GB",
       "years_exp": 3
     },
@@ -8536,8 +8536,8 @@
         "WR"
       ],
       "full_name": "Tank Dell",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Shoulder",
+      "injury_status": "Questionable",
       "player_id": "9502",
       "position": "WR",
       "status": "Active",
@@ -8553,8 +8553,8 @@
         "WR"
       ],
       "full_name": "Kayshon Boutte",
-      "injury_body_part": "Hip",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "9504",
       "position": "WR",
       "status": "Active",
@@ -8581,7 +8581,7 @@
     "9508": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8723,8 +8723,8 @@
         "WR"
       ],
       "full_name": "Zay Flowers",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Foot",
+      "injury_status": "Questionable",
       "player_id": "9997",
       "position": "WR",
       "status": "Active",
@@ -8814,8 +8814,8 @@
             "TE"
           ],
           "full_name": "Brock Bowers",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "11604",
           "position": "TE",
           "status": "Active",
@@ -9629,8 +9629,8 @@
             "RB"
           ],
           "full_name": "Rachaad White",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Illness",
+          "injury_status": "Questionable",
           "player_id": "8136",
           "position": "RB",
           "status": "Active",
@@ -9646,8 +9646,8 @@
             "WR"
           ],
           "full_name": "Jalen Nailor",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "8180",
           "position": "WR",
           "status": "Active",
@@ -9714,8 +9714,8 @@
             "WR"
           ],
           "full_name": "Tank Dell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Questionable",
           "player_id": "9502",
           "position": "WR",
           "status": "Active",
@@ -10028,8 +10028,8 @@
             "RB"
           ],
           "full_name": "Bhayshul Tuten",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12490",
           "position": "RB",
           "status": "Active",
@@ -10753,8 +10753,8 @@
             "RB"
           ],
           "full_name": "Tony Pollard",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "5967",
           "position": "RB",
           "status": "Active",
@@ -10764,7 +10764,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 5,
+          "depth_chart_order": 7,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -10838,8 +10838,8 @@
             "WR"
           ],
           "full_name": "Kayshon Boutte",
-          "injury_body_part": "Hip",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9504",
           "position": "WR",
           "status": "Active",
@@ -11303,7 +11303,7 @@
         },
         {
           "active": true,
-          "age": 27,
+          "age": 28,
           "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
@@ -11361,8 +11361,8 @@
             "TE"
           ],
           "full_name": "Greg Dulcich",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "8172",
           "position": "TE",
           "status": "Active",
@@ -11378,8 +11378,8 @@
             "WR"
           ],
           "full_name": "Rashid Shaheed",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8676",
           "position": "WR",
           "status": "Active",
@@ -11678,7 +11678,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 8,
+          "depth_chart_order": 11,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12417,8 +12417,8 @@
             "WR"
           ],
           "full_name": "CeeDee Lamb",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "6786",
           "position": "WR",
           "status": "Active",
@@ -12675,8 +12675,8 @@
             "WR"
           ],
           "full_name": "Adonai Mitchell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hip",
+          "injury_status": "Questionable",
           "player_id": "11625",
           "position": "WR",
           "status": "Active",
@@ -12726,8 +12726,8 @@
             "TE"
           ],
           "full_name": "Harold Fannin Jr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Groin",
+          "injury_status": "Questionable",
           "player_id": "12506",
           "position": "TE",
           "status": "Active",
@@ -12862,8 +12862,8 @@
             "TE"
           ],
           "full_name": "David Njoku",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "4033",
           "position": "TE",
           "status": "Active",
@@ -12947,8 +12947,8 @@
             "WR"
           ],
           "full_name": "Rashod Bateman",
-          "injury_body_part": "Illness",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7571",
           "position": "WR",
           "status": "Active",
@@ -12998,8 +12998,8 @@
             "RB"
           ],
           "full_name": "Kyren Williams",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Toe",
+          "injury_status": "Questionable",
           "player_id": "8150",
           "position": "RB",
           "status": "Active",
@@ -13263,7 +13263,7 @@
           ],
           "full_name": "Kimani Vidal",
           "injury_body_part": "Knee - MCL",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "player_id": "11647",
           "position": "RB",
           "status": "Active",
@@ -13568,8 +13568,8 @@
             "QB"
           ],
           "full_name": "Mac Jones",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7527",
           "position": "QB",
           "status": "Active",
@@ -13636,11 +13636,11 @@
             "TE"
           ],
           "full_name": "Tucker Kraft",
-          "injury_body_part": "Knee",
-          "injury_status": "Out",
+          "injury_body_part": "Knee - MCL",
+          "injury_status": "IR",
           "player_id": "9484",
           "position": "TE",
-          "status": "Active",
+          "status": "Inactive",
           "team": "GB",
           "years_exp": 3
         },
@@ -13753,8 +13753,8 @@
             "WR"
           ],
           "full_name": "Xavier Hutchinson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hip",
+          "injury_status": "Questionable",
           "player_id": "10218",
           "position": "WR",
           "status": "Active",
@@ -14395,7 +14395,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 6,
+          "depth_chart_order": 9,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -14418,8 +14418,8 @@
             "WR"
           ],
           "full_name": "Konata Mumpfield",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Chest",
+          "injury_status": "Questionable",
           "player_id": "12718",
           "position": "WR",
           "status": "Active",
@@ -15111,8 +15111,8 @@
             "RB"
           ],
           "full_name": "Josh Jacobs",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Finger",
+          "injury_status": "Questionable",
           "player_id": "5850",
           "position": "RB",
           "status": "Active",
@@ -15196,8 +15196,8 @@
             "RB"
           ],
           "full_name": "Javonte Williams",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7588",
           "position": "RB",
           "status": "Active",
@@ -15309,7 +15309,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -15332,8 +15332,8 @@
             "WR"
           ],
           "full_name": "Zay Flowers",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Foot",
+          "injury_status": "Questionable",
           "player_id": "9997",
           "position": "WR",
           "status": "Active",
