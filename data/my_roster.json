@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-17T13:05:01.498043+00:00",
+  "generated_at": "2026-12-17T22:05:58.060289+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -297,8 +297,8 @@
           "QB"
         ],
         "full_name": "Patrick Mahomes",
-        "injury_body_part": "Hamstring",
-        "injury_status": "Questionable",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "4046",
         "position": "QB",
         "status": "Active",
@@ -315,7 +315,7 @@
         ],
         "full_name": "Dallas Goedert",
         "injury_body_part": "Shoulder",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "5022",
         "position": "TE",
         "status": "Active",
@@ -636,7 +636,8 @@
     "metadata": {
       "allow_pn": "on",
       "mention_pn": "on",
-      "team_name": "MoPower Mondays"
+      "team_name": "MoPower Mondays",
+      "user_message_pn": "off"
     },
     "settings": null,
     "user_id": "917893980082749440"

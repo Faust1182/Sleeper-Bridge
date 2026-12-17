@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-17T13:05:01.498043+00:00",
+  "generated_at": "2026-12-17T22:05:58.060289+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2393,9 +2393,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1438974055372816384",
+    "last_message_id": "1439403402646814720",
     "last_message_text_map": null,
-    "last_message_time": 1797440658947,
+    "last_message_time": 1797543023315,
     "last_pinned_message_id": "1426341998603816960",
     "last_read_id": null,
     "league_id": "1314667834135040000",
@@ -2494,7 +2494,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 16,
+      "daily_waivers_last_ran": 17,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -2780,8 +2780,8 @@
           "QB"
         ],
         "full_name": "Patrick Mahomes",
-        "injury_body_part": "Hamstring",
-        "injury_status": "Questionable",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "4046",
         "position": "QB",
         "status": "Active",
@@ -2798,7 +2798,7 @@
         ],
         "full_name": "Dallas Goedert",
         "injury_body_part": "Shoulder",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "5022",
         "position": "TE",
         "status": "Active",
@@ -3119,7 +3119,8 @@
     "metadata": {
       "allow_pn": "on",
       "mention_pn": "on",
-      "team_name": "MoPower Mondays"
+      "team_name": "MoPower Mondays",
+      "user_message_pn": "off"
     },
     "settings": null,
     "user_id": "917893980082749440"
@@ -4738,7 +4739,7 @@
     "12517": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 3,
+      "depth_chart_order": 6,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -5137,7 +5138,7 @@
       ],
       "full_name": "Darius Cooper",
       "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "13150",
       "position": "WR",
       "status": "Active",
@@ -5425,8 +5426,8 @@
         "WR"
       ],
       "full_name": "Caleb Douglas",
-      "injury_body_part": "Quadriceps",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "13296",
       "position": "WR",
       "status": "Active",
@@ -5595,8 +5596,8 @@
         "WR"
       ],
       "full_name": "Zachariah Branch",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Hamstring",
+      "injury_status": "Questionable",
       "player_id": "13320",
       "position": "WR",
       "status": "Active",
@@ -5986,8 +5987,8 @@
         "RB"
       ],
       "full_name": "Seth McGowan",
-      "injury_body_part": "Hamstring",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "13424",
       "position": "RB",
       "status": "Active",
@@ -6157,7 +6158,7 @@
       ],
       "full_name": "Darren Waller",
       "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "player_id": "2505",
       "position": "TE",
       "status": "Active",
@@ -6428,8 +6429,8 @@
         "QB"
       ],
       "full_name": "Patrick Mahomes",
-      "injury_body_part": "Hamstring",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "4046",
       "position": "QB",
       "status": "Active",
@@ -6445,8 +6446,8 @@
         "RB"
       ],
       "full_name": "Samaje Perine",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Hip",
+      "injury_status": "Questionable",
       "player_id": "4147",
       "position": "RB",
       "status": "Active",
@@ -6735,7 +6736,7 @@
       ],
       "full_name": "Dallas Goedert",
       "injury_body_part": "Shoulder",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "5022",
       "position": "TE",
       "status": "Active",
@@ -6955,8 +6956,8 @@
         "RB"
       ],
       "full_name": "Tony Pollard",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "5967",
       "position": "RB",
       "status": "Active",
@@ -7023,8 +7024,8 @@
         "QB"
       ],
       "full_name": "Joe Burrow",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ribs",
+      "injury_status": "Questionable",
       "player_id": "6770",
       "position": "QB",
       "status": "Active",
@@ -7142,8 +7143,8 @@
         "WR"
       ],
       "full_name": "Brandon Aiyuk",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Undisclosed",
+      "injury_status": "Questionable",
       "player_id": "6803",
       "position": "WR",
       "status": "Active",
@@ -7221,7 +7222,7 @@
     "6826": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -7601,8 +7602,8 @@
         "RB"
       ],
       "full_name": "Rhamondre Stevenson",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "7611",
       "position": "RB",
       "status": "Active",
@@ -7691,7 +7692,7 @@
       "player_id": "8116",
       "position": "RB",
       "status": "Active",
-      "team": null,
+      "team": "PIT",
       "years_exp": 4
     },
     "8119": {
@@ -7856,8 +7857,8 @@
         "RB"
       ],
       "full_name": "Rachaad White",
-      "injury_body_part": "Illness",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8136",
       "position": "RB",
       "status": "Active",
@@ -8145,8 +8146,8 @@
         "RB"
       ],
       "full_name": "Isiah Pacheco",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ankle",
+      "injury_status": "Questionable",
       "player_id": "8205",
       "position": "RB",
       "status": "Active",
@@ -8394,7 +8395,7 @@
     "9484": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -8434,8 +8435,8 @@
         "WR"
       ],
       "full_name": "Parker Washington",
-      "injury_body_part": "Shoulder - AC Joint",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "9487",
       "position": "WR",
       "status": "Active",
@@ -8519,8 +8520,8 @@
         "WR"
       ],
       "full_name": "DeMario Douglas",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ankle",
+      "injury_status": "Questionable",
       "player_id": "9501",
       "position": "WR",
       "status": "Active",
@@ -8638,8 +8639,8 @@
         "RB"
       ],
       "full_name": "Zach Charbonnet",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "9753",
       "position": "RB",
       "status": "Active",
@@ -9149,7 +9150,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -9629,8 +9630,8 @@
             "RB"
           ],
           "full_name": "Rachaad White",
-          "injury_body_part": "Illness",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8136",
           "position": "RB",
           "status": "Active",
@@ -10753,8 +10754,8 @@
             "RB"
           ],
           "full_name": "Tony Pollard",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5967",
           "position": "RB",
           "status": "Active",
@@ -11634,7 +11635,7 @@
           ],
           "full_name": "Darius Cooper",
           "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "13150",
           "position": "WR",
           "status": "Active",
@@ -11718,8 +11719,8 @@
             "RB"
           ],
           "full_name": "Samaje Perine",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hip",
+          "injury_status": "Questionable",
           "player_id": "4147",
           "position": "RB",
           "status": "Active",
@@ -11803,8 +11804,8 @@
             "QB"
           ],
           "full_name": "Joe Burrow",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ribs",
+          "injury_status": "Questionable",
           "player_id": "6770",
           "position": "QB",
           "status": "Active",
@@ -11893,7 +11894,7 @@
           "player_id": "8116",
           "position": "RB",
           "status": "Active",
-          "team": null,
+          "team": "PIT",
           "years_exp": 4
         },
         {
@@ -11973,8 +11974,8 @@
             "WR"
           ],
           "full_name": "DeMario Douglas",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "9501",
           "position": "WR",
           "status": "Active",
@@ -12485,8 +12486,8 @@
             "RB"
           ],
           "full_name": "Rhamondre Stevenson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "7611",
           "position": "RB",
           "status": "Active",
@@ -12828,8 +12829,8 @@
             "RB"
           ],
           "full_name": "Seth McGowan",
-          "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13424",
           "position": "RB",
           "status": "Active",
@@ -13015,8 +13016,8 @@
             "RB"
           ],
           "full_name": "Isiah Pacheco",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "8205",
           "position": "RB",
           "status": "Active",
@@ -13049,8 +13050,8 @@
             "WR"
           ],
           "full_name": "Parker Washington",
-          "injury_body_part": "Shoulder - AC Joint",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9487",
           "position": "WR",
           "status": "Active",
@@ -13341,7 +13342,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 6,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -13630,7 +13631,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -13653,8 +13654,8 @@
             "RB"
           ],
           "full_name": "Zach Charbonnet",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "9753",
           "position": "RB",
           "status": "Active",
@@ -14503,8 +14504,8 @@
             "QB"
           ],
           "full_name": "Patrick Mahomes",
-          "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "4046",
           "position": "QB",
           "status": "Active",
@@ -14521,7 +14522,7 @@
           ],
           "full_name": "Dallas Goedert",
           "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "5022",
           "position": "TE",
           "status": "Active",
@@ -14838,21 +14839,30 @@
       "keepers": null,
       "league_id": "1314667834135040000",
       "metadata": {
+        "p_nick_10222": "Not Captain",
+        "p_nick_11562": "Not Captain",
         "p_nick_11577": "Shirley Checkdown",
         "p_nick_12529": "Not Captain",
         "p_nick_13296": "Not Captain",
         "p_nick_13320": "Not Captain",
         "p_nick_13402": "Not Captain",
         "p_nick_13670": "Not Captain",
+        "p_nick_1479": "Not Captain",
         "p_nick_2133": "Not Captain",
+        "p_nick_2449": "Not Captain",
         "p_nick_2505": "Not Captain",
         "p_nick_4034": "Not Captain",
+        "p_nick_4943": "Not Captain",
         "p_nick_6783": "Not Captain",
+        "p_nick_6801": "Not Captain",
+        "p_nick_6803": "Not Captain",
         "p_nick_6819": "Not Captain",
+        "p_nick_7694": "Not Captain",
         "p_nick_8161": "Not Captain",
         "p_nick_8183": "Not Captain",
         "p_nick_8207": "Not Captain",
         "p_nick_9508": "Not Captain",
+        "p_nick_9997": "Not Captain",
         "record": "WWLWLLWWWWWWWW",
         "streak": "8W"
       },
@@ -14924,8 +14934,8 @@
             "WR"
           ],
           "full_name": "Caleb Douglas",
-          "injury_body_part": "Quadriceps",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13296",
           "position": "WR",
           "status": "Active",
@@ -14941,8 +14951,8 @@
             "WR"
           ],
           "full_name": "Zachariah Branch",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hamstring",
+          "injury_status": "Questionable",
           "player_id": "13320",
           "position": "WR",
           "status": "Active",
@@ -15061,7 +15071,7 @@
           ],
           "full_name": "Darren Waller",
           "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "player_id": "2505",
           "position": "TE",
           "status": "Active",
@@ -15162,8 +15172,8 @@
             "WR"
           ],
           "full_name": "Brandon Aiyuk",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Undisclosed",
+          "injury_status": "Questionable",
           "player_id": "6803",
           "position": "WR",
           "status": "Active",
@@ -15956,7 +15966,8 @@
       "metadata": {
         "allow_pn": "on",
         "mention_pn": "on",
-        "team_name": "MoPower Mondays"
+        "team_name": "MoPower Mondays",
+        "user_message_pn": "off"
       },
       "settings": null,
       "user_id": "917893980082749440"
