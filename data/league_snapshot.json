@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-18T12:45:59.002954+00:00",
+  "generated_at": "2026-12-18T21:59:03.817194+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2393,9 +2393,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1439600406526193664",
+    "last_message_id": "1439703332510777344",
     "last_message_text_map": null,
-    "last_message_time": 1797589992699,
+    "last_message_time": 1797614532166,
     "last_pinned_message_id": "1426341998603816960",
     "last_read_id": null,
     "league_id": "1314667834135040000",
@@ -2494,7 +2494,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 17,
+      "daily_waivers_last_ran": 18,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -2655,14 +2655,14 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 3,
+        "depth_chart_order": 5,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
         ],
         "full_name": "Quinshon Judkins",
         "injury_body_part": "Concussion",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "12512",
         "position": "RB",
         "status": "Active",
@@ -3120,7 +3120,7 @@
       "allow_pn": "on",
       "mention_pn": "on",
       "team_name": "MoPower Mondays",
-      "user_message_pn": "off"
+      "user_message_pn": "on"
     },
     "settings": null,
     "user_id": "917893980082749440"
@@ -3164,8 +3164,8 @@
         "WR"
       ],
       "full_name": "Xavier Hutchinson",
-      "injury_body_part": "Hip",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "10218",
       "position": "WR",
       "status": "Active",
@@ -3617,14 +3617,14 @@
     "11584": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 2,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
       ],
       "full_name": "Bucky Irving",
       "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "11584",
       "position": "RB",
       "status": "Active",
@@ -4100,7 +4100,7 @@
       ],
       "full_name": "Sione Vaki",
       "injury_body_part": "Concussion",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "11729",
       "position": "RB",
       "status": "Active",
@@ -4371,8 +4371,8 @@
         "RB"
       ],
       "full_name": "Bhayshul Tuten",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "12490",
       "position": "RB",
       "status": "Active",
@@ -4518,7 +4518,7 @@
     "12500": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "fantasy_positions": [
         "QB"
@@ -4626,8 +4626,8 @@
         "TE"
       ],
       "full_name": "Harold Fannin Jr.",
-      "injury_body_part": "Groin",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "12506",
       "position": "TE",
       "status": "Active",
@@ -4705,14 +4705,14 @@
     "12512": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 3,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
       ],
       "full_name": "Quinshon Judkins",
       "injury_body_part": "Concussion",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "12512",
       "position": "RB",
       "status": "Active",
@@ -5114,7 +5114,7 @@
     "12787": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5596,8 +5596,8 @@
         "WR"
       ],
       "full_name": "Zachariah Branch",
-      "injury_body_part": "Hamstring",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "13320",
       "position": "WR",
       "status": "Active",
@@ -6378,8 +6378,8 @@
         "RB"
       ],
       "full_name": "Alvin Kamara",
-      "injury_body_part": "Illness",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "4035",
       "position": "RB",
       "status": "Active",
@@ -6820,8 +6820,8 @@
         "RB"
       ],
       "full_name": "Josh Jacobs",
-      "injury_body_part": "Finger",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "5850",
       "position": "RB",
       "status": "Active",
@@ -7024,8 +7024,8 @@
         "QB"
       ],
       "full_name": "Joe Burrow",
-      "injury_body_part": "Ribs",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "6770",
       "position": "QB",
       "status": "Active",
@@ -7143,8 +7143,8 @@
         "WR"
       ],
       "full_name": "Brandon Aiyuk",
-      "injury_body_part": "Undisclosed",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "6803",
       "position": "WR",
       "status": "Active",
@@ -7314,7 +7314,7 @@
       ],
       "full_name": "Darnell Mooney",
       "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "7090",
       "position": "WR",
       "status": "Active",
@@ -7324,14 +7324,14 @@
     "7523": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "fantasy_positions": [
         "QB"
       ],
       "full_name": "Trevor Lawrence",
       "injury_body_part": "Concussion",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "7523",
       "position": "QB",
       "status": "Active",
@@ -7432,8 +7432,8 @@
         "TE"
       ],
       "full_name": "Kyle Pitts Sr.",
-      "injury_body_part": "Foot",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "7553",
       "position": "TE",
       "status": "Active",
@@ -7477,7 +7477,7 @@
     "7567": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -7738,8 +7738,8 @@
         "RB"
       ],
       "full_name": "Zonovan Knight",
-      "injury_body_part": "Back",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8122",
       "position": "RB",
       "status": "Active",
@@ -8078,8 +8078,8 @@
         "TE"
       ],
       "full_name": "Greg Dulcich",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8172",
       "position": "TE",
       "status": "Active",
@@ -8147,7 +8147,7 @@
       ],
       "full_name": "Isiah Pacheco",
       "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "8205",
       "position": "RB",
       "status": "Active",
@@ -8248,8 +8248,8 @@
         "RB"
       ],
       "full_name": "Jahmyr Gibbs",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "9221",
       "position": "RB",
       "status": "Active",
@@ -8537,8 +8537,8 @@
         "WR"
       ],
       "full_name": "Tank Dell",
-      "injury_body_part": "Shoulder",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "9502",
       "position": "WR",
       "status": "Active",
@@ -8724,8 +8724,8 @@
         "WR"
       ],
       "full_name": "Zay Flowers",
-      "injury_body_part": "Foot",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "9997",
       "position": "WR",
       "status": "Active",
@@ -9207,8 +9207,8 @@
             "RB"
           ],
           "full_name": "Jahmyr Gibbs",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9221",
           "position": "RB",
           "status": "Active",
@@ -9715,8 +9715,8 @@
             "WR"
           ],
           "full_name": "Tank Dell",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9502",
           "position": "WR",
           "status": "Active",
@@ -10029,8 +10029,8 @@
             "RB"
           ],
           "full_name": "Bhayshul Tuten",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "12490",
           "position": "RB",
           "status": "Active",
@@ -10459,14 +10459,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 2,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Bucky Irving",
           "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "11584",
           "position": "RB",
           "status": "Active",
@@ -10629,7 +10629,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11322,14 +11322,14 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
           "full_name": "Trevor Lawrence",
           "injury_body_part": "Concussion",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "7523",
           "position": "QB",
           "status": "Active",
@@ -11362,8 +11362,8 @@
             "TE"
           ],
           "full_name": "Greg Dulcich",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8172",
           "position": "TE",
           "status": "Active",
@@ -11594,7 +11594,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -11804,8 +11804,8 @@
             "QB"
           ],
           "full_name": "Joe Burrow",
-          "injury_body_part": "Ribs",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "6770",
           "position": "QB",
           "status": "Active",
@@ -11855,8 +11855,8 @@
             "TE"
           ],
           "full_name": "Kyle Pitts Sr.",
-          "injury_body_part": "Foot",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7553",
           "position": "TE",
           "status": "Active",
@@ -12453,7 +12453,7 @@
           ],
           "full_name": "Darnell Mooney",
           "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "7090",
           "position": "WR",
           "status": "Active",
@@ -12463,7 +12463,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12727,8 +12727,8 @@
             "TE"
           ],
           "full_name": "Harold Fannin Jr.",
-          "injury_body_part": "Groin",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "12506",
           "position": "TE",
           "status": "Active",
@@ -13017,7 +13017,7 @@
           ],
           "full_name": "Isiah Pacheco",
           "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "8205",
           "position": "RB",
           "status": "Active",
@@ -13586,8 +13586,8 @@
             "RB"
           ],
           "full_name": "Zonovan Knight",
-          "injury_body_part": "Back",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8122",
           "position": "RB",
           "status": "Active",
@@ -13754,8 +13754,8 @@
             "WR"
           ],
           "full_name": "Xavier Hutchinson",
-          "injury_body_part": "Hip",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "10218",
           "position": "WR",
           "status": "Active",
@@ -13857,7 +13857,7 @@
           ],
           "full_name": "Sione Vaki",
           "injury_body_part": "Concussion",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "11729",
           "position": "RB",
           "status": "Active",
@@ -13992,8 +13992,8 @@
             "RB"
           ],
           "full_name": "Alvin Kamara",
-          "injury_body_part": "Illness",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "4035",
           "position": "RB",
           "status": "Active",
@@ -14379,14 +14379,14 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Quinshon Judkins",
           "injury_body_part": "Concussion",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "12512",
           "position": "RB",
           "status": "Active",
@@ -14854,11 +14854,15 @@
         "p_nick_2505": "Not Captain",
         "p_nick_4034": "Not Captain",
         "p_nick_4943": "Not Captain",
+        "p_nick_5850": "THE CAMPTAIN",
         "p_nick_6783": "Not Captain",
         "p_nick_6801": "Not Captain",
         "p_nick_6803": "Not Captain",
         "p_nick_6819": "Not Captain",
+        "p_nick_7588": "Not Captain",
+        "p_nick_7594": "Not Captain",
         "p_nick_7694": "Not Captain",
+        "p_nick_8130": "Not Captain",
         "p_nick_8161": "Not Captain",
         "p_nick_8183": "Not Captain",
         "p_nick_8207": "Not Captain",
@@ -14952,8 +14956,8 @@
             "WR"
           ],
           "full_name": "Zachariah Branch",
-          "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13320",
           "position": "WR",
           "status": "Active",
@@ -15122,8 +15126,8 @@
             "RB"
           ],
           "full_name": "Josh Jacobs",
-          "injury_body_part": "Finger",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "5850",
           "position": "RB",
           "status": "Active",
@@ -15173,8 +15177,8 @@
             "WR"
           ],
           "full_name": "Brandon Aiyuk",
-          "injury_body_part": "Undisclosed",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "6803",
           "position": "WR",
           "status": "Active",
@@ -15343,8 +15347,8 @@
             "WR"
           ],
           "full_name": "Zay Flowers",
-          "injury_body_part": "Foot",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9997",
           "position": "WR",
           "status": "Active",
@@ -15404,12 +15408,12 @@
       "starters": [
         "8183",
         "4034",
-        "7594",
+        "5850",
         "9997",
         "6801",
         "2216",
         "8130",
-        "5850",
+        "7594",
         "7588"
       ],
       "taxi": [
@@ -15915,7 +15919,7 @@
         "transaction_free_agent": "on",
         "transaction_trade": "on",
         "transaction_waiver": "on",
-        "user_message_pn": "on"
+        "user_message_pn": "off"
       },
       "settings": null,
       "user_id": "207005759236472832"
@@ -15968,7 +15972,7 @@
         "allow_pn": "on",
         "mention_pn": "on",
         "team_name": "MoPower Mondays",
-        "user_message_pn": "off"
+        "user_message_pn": "on"
       },
       "settings": null,
       "user_id": "917893980082749440"
@@ -27250,12 +27254,12 @@
           "starters": [
             "8183",
             "4034",
-            "7594",
+            "5850",
             "9997",
             "6801",
             "2216",
             "8130",
-            "5850",
+            "7594",
             "7588"
           ],
           "starters_points": [
@@ -28384,12 +28388,12 @@
           "starters": [
             "8183",
             "4034",
-            "7594",
+            "5850",
             "9997",
             "6801",
-            "2449",
+            "2216",
             "8130",
-            "5850",
+            "7594",
             "7588"
           ],
           "starters_points": [
@@ -29431,12 +29435,12 @@
           "starters": [
             "8183",
             "4034",
-            "7594",
+            "5850",
             "9997",
             "6801",
-            "2216",
+            "2133",
             "8130",
-            "5850",
+            "7594",
             "7588"
           ],
           "starters_points": [
@@ -30478,12 +30482,12 @@
           "starters": [
             "8183",
             "4034",
-            "7594",
+            "5850",
             "9997",
             "6801",
             "2216",
             "8130",
-            "5850",
+            "7594",
             "7588"
           ],
           "starters_points": [

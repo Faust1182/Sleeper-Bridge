@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-18T12:45:59.002954+00:00",
+  "generated_at": "2026-12-18T21:59:03.817194+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -172,14 +172,14 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 3,
+        "depth_chart_order": 5,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
         ],
         "full_name": "Quinshon Judkins",
         "injury_body_part": "Concussion",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "12512",
         "position": "RB",
         "status": "Active",
@@ -637,7 +637,7 @@
       "allow_pn": "on",
       "mention_pn": "on",
       "team_name": "MoPower Mondays",
-      "user_message_pn": "off"
+      "user_message_pn": "on"
     },
     "settings": null,
     "user_id": "917893980082749440"
