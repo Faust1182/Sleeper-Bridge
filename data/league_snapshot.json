@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-18T05:23:45.949715+00:00",
+  "generated_at": "2026-12-18T12:45:59.002954+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2393,9 +2393,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1439403402646814720",
+    "last_message_id": "1439600406526193664",
     "last_message_text_map": null,
-    "last_message_time": 1797543023315,
+    "last_message_time": 1797589992699,
     "last_pinned_message_id": "1426341998603816960",
     "last_read_id": null,
     "league_id": "1314667834135040000",
@@ -2655,7 +2655,7 @@
       {
         "active": true,
         "age": 23,
-        "depth_chart_order": 1,
+        "depth_chart_order": 3,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -4178,7 +4178,7 @@
     "12469": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4195,7 +4195,7 @@
     "12472": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4671,7 +4671,7 @@
     "12509": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -4705,7 +4705,7 @@
     "12512": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 1,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -6151,7 +6151,7 @@
     "2505": {
       "active": true,
       "age": 34,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
@@ -10544,7 +10544,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -10595,7 +10595,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 7,
+          "depth_chart_order": 8,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11560,7 +11560,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -14379,7 +14379,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 1,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -14849,6 +14849,7 @@
         "p_nick_13670": "Not Captain",
         "p_nick_1479": "Not Captain",
         "p_nick_2133": "Not Captain",
+        "p_nick_2216": "Not Captain",
         "p_nick_2449": "Not Captain",
         "p_nick_2505": "Not Captain",
         "p_nick_4034": "Not Captain",
@@ -15064,7 +15065,7 @@
         {
           "active": true,
           "age": 34,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -28386,7 +28387,7 @@
             "7594",
             "9997",
             "6801",
-            "2216",
+            "2449",
             "8130",
             "5850",
             "7588"
