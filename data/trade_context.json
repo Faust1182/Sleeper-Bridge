@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-17T22:05:58.060289+00:00",
+  "generated_at": "2026-12-18T05:23:45.949715+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1355,8 +1355,8 @@
           "WR"
         ],
         "full_name": "Konata Mumpfield",
-        "injury_body_part": "Chest",
-        "injury_status": "Questionable",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "12718",
         "position": "WR",
         "status": "Active",
@@ -1451,7 +1451,7 @@
       {
         "active": true,
         "age": 31,
-        "depth_chart_order": 1,
+        "depth_chart_order": 5,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -3006,7 +3006,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
@@ -3553,20 +3553,20 @@
         },
         {
           "active": true,
-          "age": 25,
-          "depth_chart_order": 2,
-          "depth_chart_position": "LWR",
+          "age": 23,
+          "depth_chart_order": 3,
+          "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
-          "full_name": "Josh Downs",
+          "full_name": "Omar Cooper Jr.",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "9500",
+          "player_id": "13276",
           "position": "WR",
           "status": "Active",
-          "team": "KC",
-          "years_exp": 3
+          "team": "NYJ",
+          "years_exp": 0
         },
         {
           "active": true,
@@ -3667,7 +3667,7 @@
         },
         {
           "active": true,
-          "age": 25,
+          "age": 26,
           "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
@@ -4151,30 +4151,30 @@
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Jonah Coleman",
+          "full_name": "Omarion Hampton",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "13345",
+          "player_id": "12507",
           "position": "RB",
           "status": "Active",
-          "team": "DEN",
-          "years_exp": 0
+          "team": "LAC",
+          "years_exp": 1
         },
         {
           "active": true,
-          "age": 23,
+          "age": 25,
           "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Emmett Johnson",
+          "full_name": "Kaelon Black",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "13337",
+          "player_id": "13414",
           "position": "RB",
           "status": "Active",
-          "team": "KC",
+          "team": "SF",
           "years_exp": 0
         },
         {
@@ -4213,20 +4213,20 @@
         },
         {
           "active": true,
-          "age": 27,
-          "depth_chart_order": 4,
+          "age": 30,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
-          "full_name": "Tank Dell",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
-          "player_id": "9502",
+          "full_name": "Jakobi Meyers",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "5947",
           "position": "WR",
           "status": "Active",
-          "team": "HOU",
-          "years_exp": 3
+          "team": "JAX",
+          "years_exp": 7
         },
         {
           "active": true,
@@ -4247,37 +4247,37 @@
         },
         {
           "active": true,
-          "age": 30,
-          "depth_chart_order": 2,
-          "depth_chart_position": "RWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "full_name": "Jakobi Meyers",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "5947",
-          "position": "WR",
-          "status": "Active",
-          "team": "JAX",
-          "years_exp": 7
-        },
-        {
-          "active": true,
           "age": 23,
           "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Omarion Hampton",
+          "full_name": "Jonah Coleman",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "12507",
+          "player_id": "13345",
           "position": "RB",
           "status": "Active",
-          "team": "LAC",
-          "years_exp": 1
+          "team": "DEN",
+          "years_exp": 0
+        },
+        {
+          "active": true,
+          "age": 27,
+          "depth_chart_order": 4,
+          "depth_chart_position": "RWR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "full_name": "Tank Dell",
+          "injury_body_part": "Shoulder",
+          "injury_status": "Questionable",
+          "player_id": "9502",
+          "position": "WR",
+          "status": "Active",
+          "team": "HOU",
+          "years_exp": 3
         }
       ],
       "taxi": [
@@ -4616,7 +4616,7 @@
         },
         {
           "active": true,
-          "age": 23,
+          "age": 24,
           "depth_chart_order": 11,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
@@ -5192,14 +5192,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 3,
+          "depth_chart_order": 7,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Tre' Harris",
           "injury_body_part": "Back",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "12509",
           "position": "WR",
           "status": "Active",
@@ -5937,7 +5937,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -6313,7 +6313,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -6546,7 +6546,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 8,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -7274,7 +7274,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -7906,8 +7906,8 @@
             "WR"
           ],
           "full_name": "Adonai Mitchell",
-          "injury_body_part": "Hip",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11625",
           "position": "WR",
           "status": "Active",
@@ -8229,8 +8229,8 @@
             "RB"
           ],
           "full_name": "Kyren Williams",
-          "injury_body_part": "Toe",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8150",
           "position": "RB",
           "status": "Active",
@@ -8451,8 +8451,8 @@
             "RB"
           ],
           "full_name": "Kyren Williams",
-          "injury_body_part": "Toe",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8150",
           "position": "RB",
           "status": "Active",
@@ -8610,7 +8610,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8780,7 +8780,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9514,8 +9514,8 @@
             "RB"
           ],
           "full_name": "Alvin Kamara",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Illness",
+          "injury_status": "Questionable",
           "player_id": "4035",
           "position": "RB",
           "status": "Active",
@@ -9678,7 +9678,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 6,
+          "depth_chart_order": 5,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -10089,8 +10089,8 @@
             "WR"
           ],
           "full_name": "Konata Mumpfield",
-          "injury_body_part": "Chest",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "12718",
           "position": "WR",
           "status": "Active",
@@ -10185,7 +10185,7 @@
         {
           "active": true,
           "age": 31,
-          "depth_chart_order": 1,
+          "depth_chart_order": 5,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -10852,7 +10852,7 @@
           ],
           "full_name": "Mike Evans",
           "injury_body_part": "Achilles",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "2216",
           "position": "WR",
           "status": "Active",
@@ -10879,7 +10879,7 @@
         {
           "active": true,
           "age": 34,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -11049,7 +11049,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -11296,7 +11296,7 @@
           ],
           "full_name": "Mike Evans",
           "injury_body_part": "Achilles",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "2216",
           "position": "WR",
           "status": "Active",
