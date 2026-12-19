@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-19T17:05:27.342596+00:00",
+  "generated_at": "2026-12-19T21:18:26.221707+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1638,17 +1638,17 @@
       {
         "active": true,
         "age": 27,
-        "depth_chart_order": 5,
+        "depth_chart_order": 2,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
         ],
         "full_name": "Brian Robinson Jr.",
-        "injury_body_part": "Hamstring",
-        "injury_status": "IR",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "8154",
         "position": "RB",
-        "status": "Inactive",
+        "status": "Active",
         "team": "ATL",
         "years_exp": 4
       },
@@ -3024,7 +3024,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -4128,36 +4128,19 @@
       "starters": [
         {
           "active": true,
-          "age": 25,
+          "age": 24,
           "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "full_name": "C.J. Stroud",
+          "full_name": "Cam Ward",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "9758",
+          "player_id": "12522",
           "position": "QB",
           "status": "Active",
-          "team": "HOU",
-          "years_exp": 3
-        },
-        {
-          "active": true,
-          "age": 23,
-          "depth_chart_order": 1,
-          "depth_chart_position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "full_name": "Omarion Hampton",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "12507",
-          "position": "RB",
-          "status": "Active",
-          "team": "LAC",
+          "team": "TEN",
           "years_exp": 1
         },
         {
@@ -4176,6 +4159,23 @@
           "status": "Active",
           "team": "SF",
           "years_exp": 0
+        },
+        {
+          "active": true,
+          "age": 23,
+          "depth_chart_order": 1,
+          "depth_chart_position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "full_name": "Omarion Hampton",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "12507",
+          "position": "RB",
+          "status": "Active",
+          "team": "LAC",
+          "years_exp": 1
         },
         {
           "active": true,
@@ -7569,8 +7569,8 @@
             "RB"
           ],
           "full_name": "Rhamondre Stevenson",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7611",
           "position": "RB",
           "status": "Active",
@@ -7673,8 +7673,8 @@
             "RB"
           ],
           "full_name": "Rhamondre Stevenson",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7611",
           "position": "RB",
           "status": "Active",
@@ -9007,8 +9007,8 @@
             "RB"
           ],
           "full_name": "Zach Charbonnet",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9753",
           "position": "RB",
           "status": "Active",
@@ -9077,8 +9077,8 @@
             "RB"
           ],
           "full_name": "Zach Charbonnet",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "9753",
           "position": "RB",
           "status": "Active",
@@ -10372,17 +10372,17 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 5,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
           "full_name": "Brian Robinson Jr.",
-          "injury_body_part": "Hamstring",
-          "injury_status": "IR",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8154",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "ATL",
           "years_exp": 4
         },
@@ -11089,11 +11089,11 @@
             "QB"
           ],
           "full_name": "Malik Willis",
-          "injury_body_part": "Groin",
-          "injury_status": "IR",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8161",
           "position": "QB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "MIA",
           "years_exp": 4
         },
