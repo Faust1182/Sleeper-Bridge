@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-19T12:07:43.876259+00:00",
+  "generated_at": "2026-12-19T17:05:27.342596+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2494,7 +2494,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 18,
+      "daily_waivers_last_ran": 19,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,

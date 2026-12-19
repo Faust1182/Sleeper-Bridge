@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-19T12:07:43.876259+00:00",
+  "generated_at": "2026-12-19T17:05:27.342596+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1157,7 +1157,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 18,
+      "daily_waivers_last_ran": 19,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
