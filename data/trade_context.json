@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-18T21:59:03.817194+00:00",
+  "generated_at": "2026-12-19T05:12:37.838090+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -2979,8 +2979,8 @@
             "TE"
           ],
           "full_name": "Brock Bowers",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11604",
           "position": "TE",
           "status": "Active",
@@ -3543,8 +3543,8 @@
             "TE"
           ],
           "full_name": "Brock Bowers",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11604",
           "position": "TE",
           "status": "Active",
@@ -3980,8 +3980,8 @@
             "WR"
           ],
           "full_name": "Jalen Nailor",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8180",
           "position": "WR",
           "status": "Active",
@@ -4362,7 +4362,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -5141,7 +5141,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6210,20 +6210,20 @@
       "starters": [
         {
           "active": true,
-          "age": 27,
-          "depth_chart_order": 2,
+          "age": 25,
+          "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "full_name": "Trevor Lawrence",
-          "injury_body_part": "Concussion",
-          "injury_status": "Out",
-          "player_id": "7523",
+          "full_name": "Kedon Slovis",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "11648",
           "position": "QB",
           "status": "Active",
-          "team": "JAX",
-          "years_exp": 5
+          "team": "ARI",
+          "years_exp": 2
         },
         {
           "active": true,
@@ -6244,20 +6244,20 @@
         },
         {
           "active": true,
-          "age": 29,
-          "depth_chart_order": 2,
+          "age": 25,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Justice Hill",
+          "full_name": "Sean Tucker",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "5995",
+          "player_id": "9506",
           "position": "RB",
           "status": "Active",
-          "team": "BAL",
-          "years_exp": 7
+          "team": "TB",
+          "years_exp": 3
         },
         {
           "active": true,
@@ -6329,37 +6329,37 @@
         },
         {
           "active": true,
-          "age": 24,
-          "depth_chart_order": 4,
-          "depth_chart_position": "LWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "full_name": "Brian Thomas Jr.",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "11631",
-          "position": "WR",
-          "status": "Active",
-          "team": "JAX",
-          "years_exp": 2
-        },
-        {
-          "active": true,
-          "age": 23,
+          "age": 28,
           "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Jaylen Wright",
+          "full_name": "J.K. Dobbins",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "11643",
+          "player_id": "6806",
           "position": "RB",
           "status": "Active",
-          "team": "MIA",
-          "years_exp": 2
+          "team": "JAX",
+          "years_exp": 6
+        },
+        {
+          "active": true,
+          "age": 29,
+          "depth_chart_order": 2,
+          "depth_chart_position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "full_name": "Justice Hill",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "5995",
+          "position": "RB",
+          "status": "Active",
+          "team": "BAL",
+          "years_exp": 7
         }
       ],
       "taxi": [
@@ -6478,7 +6478,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6597,7 +6597,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -7529,7 +7529,7 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 3,
+          "depth_chart_order": 7,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -8002,7 +8002,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -8240,7 +8240,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8515,7 +8515,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -9372,7 +9372,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9901,7 +9901,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"

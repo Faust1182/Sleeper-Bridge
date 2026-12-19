@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-18T21:59:03.817194+00:00",
+  "generated_at": "2026-12-19T05:12:37.838090+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -3725,8 +3725,8 @@
         "TE"
       ],
       "full_name": "Brock Bowers",
-      "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "11604",
       "position": "TE",
       "status": "Active",
@@ -3753,7 +3753,7 @@
     "11618": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -4093,7 +4093,7 @@
     "11729": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4178,7 +4178,7 @@
     "12469": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -4195,7 +4195,7 @@
     "12472": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5148,7 +5148,7 @@
     "13268": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -5471,7 +5471,7 @@
     "13301": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -7307,7 +7307,7 @@
     "7090": {
       "active": true,
       "age": 29,
-      "depth_chart_order": 3,
+      "depth_chart_order": 7,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -8095,8 +8095,8 @@
         "WR"
       ],
       "full_name": "Jalen Nailor",
-      "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8180",
       "position": "WR",
       "status": "Active",
@@ -8140,7 +8140,7 @@
     "8205": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8815,8 +8815,8 @@
             "TE"
           ],
           "full_name": "Brock Bowers",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "11604",
           "position": "TE",
           "status": "Active",
@@ -9647,8 +9647,8 @@
             "WR"
           ],
           "full_name": "Jalen Nailor",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8180",
           "position": "WR",
           "status": "Active",
@@ -9904,7 +9904,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10544,7 +10544,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11472,15 +11472,15 @@
         "wins": 1
       },
       "starters": [
-        "7523",
+        "11648",
         "12534",
-        "5995",
+        "9506",
         "11834",
         "13285",
         "8119",
         "13349",
-        "11631",
-        "11643"
+        "6806",
+        "5995"
       ],
       "taxi": [
         "13275",
@@ -11560,7 +11560,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11679,7 +11679,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12446,7 +12446,7 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 3,
+          "depth_chart_order": 7,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -12772,7 +12772,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -13010,7 +13010,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -13850,7 +13850,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -26642,15 +26642,15 @@
           "points": 0.0,
           "roster_id": 5,
           "starters": [
-            "7523",
+            "11648",
             "12534",
-            "5995",
+            "9506",
             "11834",
             "13285",
             "8119",
             "13349",
-            "11631",
-            "11643"
+            "6806",
+            "5995"
           ],
           "starters_points": [
             0.0,
@@ -27776,15 +27776,15 @@
           "points": 0.0,
           "roster_id": 5,
           "starters": [
-            "7523",
+            "11648",
             "12534",
-            "5995",
+            "9506",
             "11834",
             "13285",
             "8119",
             "13349",
-            "11631",
-            "11643"
+            "6806",
+            "5995"
           ],
           "starters_points": [
             0.0,
@@ -28823,15 +28823,15 @@
           "points": 0.0,
           "roster_id": 5,
           "starters": [
-            "7523",
+            "11648",
             "12534",
-            "5995",
+            "9506",
             "11834",
             "13285",
             "8119",
             "13349",
-            "11631",
-            "11643"
+            "6806",
+            "5995"
           ],
           "starters_points": [
             0.0,
@@ -29870,15 +29870,15 @@
           "points": 0.0,
           "roster_id": 5,
           "starters": [
-            "7523",
+            "11648",
             "12534",
-            "5995",
+            "9506",
             "11834",
             "13285",
             "8119",
             "13349",
-            "11631",
-            "11643"
+            "6806",
+            "5995"
           ],
           "starters_points": [
             0.0,
