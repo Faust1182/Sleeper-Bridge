@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-20T17:24:21.363518+00:00",
+  "generated_at": "2026-12-20T21:36:59.080614+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -155,7 +155,7 @@
       {
         "active": true,
         "age": 22,
-        "depth_chart_order": 1,
+        "depth_chart_order": 6,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -223,7 +223,7 @@
       {
         "active": true,
         "age": 24,
-        "depth_chart_order": 6,
+        "depth_chart_order": 5,
         "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
@@ -467,8 +467,8 @@
           "WR"
         ],
         "full_name": "Drake London",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Concussion",
+        "injury_status": "Out",
         "player_id": "8112",
         "position": "WR",
         "status": "Active",
@@ -518,8 +518,8 @@
           "RB"
         ],
         "full_name": "Chase Brown",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Ankle",
+        "injury_status": "Questionable",
         "player_id": "9224",
         "position": "RB",
         "status": "Active",
