@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-19T21:18:26.221707+00:00",
+  "generated_at": "2026-12-20T05:00:26.920296+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -2922,7 +2922,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -3314,7 +3314,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -3337,8 +3337,8 @@
             "WR"
           ],
           "full_name": "DeVonta Smith",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Back",
+          "injury_status": "Questionable",
           "player_id": "7525",
           "position": "WR",
           "status": "Active",
@@ -3401,7 +3401,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -3526,8 +3526,8 @@
             "WR"
           ],
           "full_name": "DeVonta Smith",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Back",
+          "injury_status": "Questionable",
           "player_id": "7525",
           "position": "WR",
           "status": "Active",
@@ -4651,8 +4651,8 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
@@ -5818,7 +5818,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -7057,37 +7057,37 @@
         },
         {
           "active": true,
-          "age": 26,
-          "depth_chart_order": 3,
-          "depth_chart_position": "SWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "full_name": "DeMario Douglas",
-          "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
-          "player_id": "9501",
-          "position": "WR",
-          "status": "Active",
-          "team": "NE",
-          "years_exp": 3
-        },
-        {
-          "active": true,
-          "age": 31,
-          "depth_chart_order": 2,
+          "age": 24,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Samaje Perine",
-          "injury_body_part": "Hip",
-          "injury_status": "Questionable",
-          "player_id": "4147",
+          "full_name": "Raheim Sanders",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "12472",
           "position": "RB",
           "status": "Active",
-          "team": "CIN",
-          "years_exp": 9
+          "team": "CLE",
+          "years_exp": 1
+        },
+        {
+          "active": true,
+          "age": 25,
+          "depth_chart_order": 1,
+          "depth_chart_position": "RWR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "full_name": "Tre Tucker",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "10213",
+          "position": "WR",
+          "status": "Active",
+          "team": "LV",
+          "years_exp": 3
         }
       ],
       "taxi": [
@@ -7392,7 +7392,7 @@
         },
         {
           "active": true,
-          "age": 31,
+          "age": 32,
           "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
@@ -7444,7 +7444,7 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -8110,8 +8110,8 @@
             "RB"
           ],
           "full_name": "Saquon Barkley",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Out",
           "player_id": "4866",
           "position": "RB",
           "status": "Active",
@@ -8468,8 +8468,8 @@
             "RB"
           ],
           "full_name": "Saquon Barkley",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Shoulder",
+          "injury_status": "Out",
           "player_id": "4866",
           "position": "RB",
           "status": "Active",
@@ -8548,8 +8548,8 @@
             "QB"
           ],
           "full_name": "Joe Milton",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "11557",
           "position": "QB",
           "status": "Active",
@@ -8695,7 +8695,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 6,
+          "depth_chart_order": 7,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -9007,8 +9007,8 @@
             "RB"
           ],
           "full_name": "Zach Charbonnet",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Concussion",
+          "injury_status": "Out",
           "player_id": "9753",
           "position": "RB",
           "status": "Active",
@@ -9077,8 +9077,8 @@
             "RB"
           ],
           "full_name": "Zach Charbonnet",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Concussion",
+          "injury_status": "Out",
           "player_id": "9753",
           "position": "RB",
           "status": "Active",
@@ -10777,14 +10777,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 6,
+          "depth_chart_order": 9,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Skyler Bell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13402",
           "position": "WR",
           "status": "Active",
@@ -11089,8 +11089,8 @@
             "QB"
           ],
           "full_name": "Malik Willis",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Groin",
+          "injury_status": "Questionable",
           "player_id": "8161",
           "position": "QB",
           "status": "Active",
@@ -11393,14 +11393,14 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 6,
+          "depth_chart_order": 9,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Skyler Bell",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13402",
           "position": "WR",
           "status": "Active",
