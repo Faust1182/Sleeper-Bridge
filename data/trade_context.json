@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-20T12:16:31.479492+00:00",
+  "generated_at": "2026-12-20T17:24:21.363518+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1157,7 +1157,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 19,
+      "daily_waivers_last_ran": 20,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -1305,7 +1305,7 @@
         ],
         "full_name": "Ollie Gordon II",
         "injury_body_part": "Ankle",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "12495",
         "position": "RB",
         "status": "Active",
@@ -3167,8 +3167,8 @@
             "RB"
           ],
           "full_name": "Adam Randall",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13302",
           "position": "RB",
           "status": "Active",
@@ -3428,7 +3428,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 9
       },
       "starters": [
@@ -3553,19 +3553,19 @@
         },
         {
           "active": true,
-          "age": 23,
-          "depth_chart_order": 3,
-          "depth_chart_position": "SWR",
+          "age": 22,
+          "depth_chart_order": 2,
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
-          "full_name": "Omar Cooper Jr.",
+          "full_name": "Ted Hurst III",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "13276",
+          "player_id": "13317",
           "position": "WR",
           "status": "Active",
-          "team": "NYJ",
+          "team": "TB",
           "years_exp": 0
         },
         {
@@ -4589,8 +4589,8 @@
             "WR"
           ],
           "full_name": "Denzel Boston",
-          "injury_body_part": "Concussion",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13346",
           "position": "WR",
           "status": "Active",
@@ -4948,8 +4948,8 @@
             "WR"
           ],
           "full_name": "Denzel Boston",
-          "injury_body_part": "Concussion",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13346",
           "position": "WR",
           "status": "Active",
@@ -5045,8 +5045,8 @@
             "RB"
           ],
           "full_name": "MarShawn Lloyd",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "11581",
           "position": "RB",
           "status": "Active",
@@ -5436,8 +5436,8 @@
             "WR"
           ],
           "full_name": "Kayshon Boutte",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "9504",
           "position": "WR",
           "status": "Active",
@@ -5493,7 +5493,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 11,
+        "waiver_position": 10,
         "wins": 10
       },
       "starters": [
@@ -5824,8 +5824,8 @@
             "WR"
           ],
           "full_name": "Isaiah Bond",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "12503",
           "position": "WR",
           "status": "Active",
@@ -5909,8 +5909,8 @@
             "QB"
           ],
           "full_name": "Drew Allar",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13289",
           "position": "QB",
           "status": "Active",
@@ -6028,8 +6028,8 @@
             "WR"
           ],
           "full_name": "Bryce Lance",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13420",
           "position": "WR",
           "status": "Active",
@@ -6204,7 +6204,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 1
       },
       "starters": [
@@ -6389,8 +6389,8 @@
             "QB"
           ],
           "full_name": "Drew Allar",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Coach's Decision",
+          "injury_status": "Out",
           "player_id": "13289",
           "position": "QB",
           "status": "Active",
@@ -6603,8 +6603,8 @@
             "WR"
           ],
           "full_name": "Antonio Williams",
-          "injury_body_part": "Knee - Meniscus",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13301",
           "position": "WR",
           "status": "Active",
@@ -6637,8 +6637,8 @@
             "RB"
           ],
           "full_name": "Samaje Perine",
-          "injury_body_part": "Hip",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "4147",
           "position": "RB",
           "status": "Active",
@@ -6852,7 +6852,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6905,7 +6905,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -6932,7 +6932,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 155,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 4
       },
       "starters": [
@@ -8626,23 +8626,6 @@
         },
         {
           "active": true,
-          "age": 26,
-          "depth_chart_order": 6,
-          "depth_chart_position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "full_name": "Isaac Guerendo",
-          "injury_body_part": "Pectoral",
-          "injury_status": "PUP",
-          "player_id": "11651",
-          "position": "RB",
-          "status": "Active",
-          "team": "SF",
-          "years_exp": 2
-        },
-        {
-          "active": true,
           "age": 24,
           "depth_chart_order": 1,
           "depth_chart_position": "RB",
@@ -9155,20 +9138,20 @@
         },
         {
           "active": true,
-          "age": 26,
-          "depth_chart_order": 4,
+          "age": 30,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "full_name": "Tucker Kraft",
-          "injury_body_part": "Knee - MCL",
-          "injury_status": "IR",
-          "player_id": "9484",
+          "full_name": "Dalton Schultz",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "5001",
           "position": "TE",
-          "status": "Inactive",
-          "team": "GB",
-          "years_exp": 3
+          "status": "Active",
+          "team": "HOU",
+          "years_exp": 8
         },
         {
           "active": true,
@@ -9191,18 +9174,18 @@
           "active": true,
           "age": 23,
           "depth_chart_order": 2,
-          "depth_chart_position": "RB",
+          "depth_chart_position": "LWR",
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "full_name": "Mike Washington Jr.",
+          "full_name": "Elic Ayomanor",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "13305",
-          "position": "RB",
+          "player_id": "12499",
+          "position": "WR",
           "status": "Active",
-          "team": "LV",
-          "years_exp": 0
+          "team": "TEN",
+          "years_exp": 1
         }
       ],
       "taxi": [
@@ -9239,23 +9222,6 @@
           "status": "Inactive",
           "team": "CAR",
           "years_exp": 2
-        },
-        {
-          "active": true,
-          "age": 23,
-          "depth_chart_order": 2,
-          "depth_chart_position": "LWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "full_name": "Elic Ayomanor",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "12499",
-          "position": "WR",
-          "status": "Active",
-          "team": "TEN",
-          "years_exp": 1
         }
       ]
     },
@@ -9316,23 +9282,6 @@
           "position": "RB",
           "status": "Active",
           "team": "NO",
-          "years_exp": 2
-        },
-        {
-          "active": true,
-          "age": 25,
-          "depth_chart_order": 2,
-          "depth_chart_position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "full_name": "Theo Johnson",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "11597",
-          "position": "TE",
-          "status": "Active",
-          "team": "NYG",
           "years_exp": 2
         },
         {
@@ -9558,6 +9507,23 @@
         },
         {
           "active": true,
+          "age": 27,
+          "depth_chart_order": 2,
+          "depth_chart_position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "full_name": "Colby Parkinson",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "6865",
+          "position": "TE",
+          "status": "Active",
+          "team": "LAR",
+          "years_exp": 6
+        },
+        {
+          "active": true,
           "age": 30,
           "depth_chart_order": 1,
           "depth_chart_position": "TE",
@@ -9758,7 +9724,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 111,
-        "waiver_position": 7,
+        "waiver_position": 12,
         "wins": 10
       },
       "starters": [
@@ -9798,37 +9764,37 @@
         },
         {
           "active": true,
-          "age": 26,
+          "age": 27,
           "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Kenneth Walker III",
+          "full_name": "Travis Etienne Jr.",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "8151",
+          "player_id": "7543",
           "position": "RB",
           "status": "Active",
-          "team": "KC",
-          "years_exp": 4
+          "team": "NO",
+          "years_exp": 5
         },
         {
           "active": true,
-          "age": 22,
+          "age": 26,
           "depth_chart_order": 3,
-          "depth_chart_position": "RWR",
+          "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
-          "full_name": "Jordyn Tyson",
+          "full_name": "Xavier Hutchinson",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "13281",
+          "player_id": "10218",
           "position": "WR",
           "status": "Active",
-          "team": "NO",
-          "years_exp": 0
+          "team": "HOU",
+          "years_exp": 3
         },
         {
           "active": true,
@@ -9900,20 +9866,20 @@
         },
         {
           "active": true,
-          "age": 25,
-          "depth_chart_order": 4,
+          "age": 26,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "full_name": "Sione Vaki",
-          "injury_body_part": "Concussion",
-          "injury_status": "Out",
-          "player_id": "11729",
+          "full_name": "Kenneth Walker III",
+          "injury_body_part": null,
+          "injury_status": null,
+          "player_id": "8151",
           "position": "RB",
           "status": "Active",
-          "team": "DET",
-          "years_exp": 2
+          "team": "KC",
+          "years_exp": 4
         }
       ],
       "taxi": [
@@ -10039,7 +10005,7 @@
           ],
           "full_name": "Ollie Gordon II",
           "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "12495",
           "position": "RB",
           "status": "Active",
@@ -10886,7 +10852,7 @@
           ],
           "full_name": "Darren Waller",
           "injury_body_part": "Knee",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "player_id": "2505",
           "position": "TE",
           "status": "Active",
@@ -11089,8 +11055,8 @@
             "QB"
           ],
           "full_name": "Malik Willis",
-          "injury_body_part": "Groin",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8161",
           "position": "QB",
           "status": "Active",
@@ -11197,7 +11163,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 175,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 11
       },
       "starters": [

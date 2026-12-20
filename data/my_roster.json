@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-20T12:16:31.479492+00:00",
+  "generated_at": "2026-12-20T17:24:21.363518+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -162,7 +162,7 @@
         ],
         "full_name": "Ollie Gordon II",
         "injury_body_part": "Ankle",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "player_id": "12495",
         "position": "RB",
         "status": "Active",
