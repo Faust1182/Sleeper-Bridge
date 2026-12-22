@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-22T14:00:31.209572+00:00",
+  "generated_at": "2026-12-22T23:07:09.498269+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2494,7 +2494,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 21,
+      "daily_waivers_last_ran": 22,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -2604,7 +2604,7 @@
       {
         "active": true,
         "age": 25,
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "depth_chart_position": "LWR",
         "fantasy_positions": [
           "WR"
@@ -3583,7 +3583,7 @@
     "11581": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -3736,7 +3736,7 @@
     "11618": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -3855,7 +3855,7 @@
     "11630": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -4008,7 +4008,7 @@
     "11648": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "QB",
       "fantasy_positions": [
         "QB"
@@ -4552,7 +4552,7 @@
     "12504": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -5046,7 +5046,7 @@
     "12670": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -5352,7 +5352,7 @@
     "13293": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5443,8 +5443,8 @@
         "WR"
       ],
       "full_name": "Antonio Williams",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "13301",
       "position": "WR",
       "status": "Active",
@@ -5913,7 +5913,7 @@
     "13420": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -6106,8 +6106,8 @@
         "WR"
       ],
       "full_name": "Stefon Diggs",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "2449",
       "position": "WR",
       "status": "Active",
@@ -6446,8 +6446,8 @@
         "RB"
       ],
       "full_name": "Aaron Jones Sr.",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Knee",
+      "injury_status": "Questionable",
       "player_id": "4199",
       "position": "RB",
       "status": "Active",
@@ -6735,8 +6735,8 @@
         "TE"
       ],
       "full_name": "T.J. Hockenson",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Chest",
+      "injury_status": "Questionable",
       "player_id": "5844",
       "position": "TE",
       "status": "Active",
@@ -6990,8 +6990,8 @@
         "QB"
       ],
       "full_name": "Joe Burrow",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Undisclosed",
+      "injury_status": "Questionable",
       "player_id": "6770",
       "position": "QB",
       "status": "Active",
@@ -7109,8 +7109,8 @@
         "WR"
       ],
       "full_name": "Brandon Aiyuk",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Lower Body",
+      "injury_status": "Questionable",
       "player_id": "6803",
       "position": "WR",
       "status": "Active",
@@ -7171,7 +7171,7 @@
     "6819": {
       "active": true,
       "age": 29,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -7494,14 +7494,14 @@
     "7571": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 2,
+      "depth_chart_order": 6,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
       ],
       "full_name": "Rashod Bateman",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Personal",
+      "injury_status": "NA",
       "player_id": "7571",
       "position": "WR",
       "status": "Active",
@@ -7885,7 +7885,7 @@
     "8142": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 9,
+      "depth_chart_order": 7,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -8044,8 +8044,8 @@
         "WR"
       ],
       "full_name": "Christian Watson",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Quadriceps",
+      "injury_status": "Questionable",
       "player_id": "8167",
       "position": "WR",
       "status": "Active",
@@ -8140,7 +8140,7 @@
     "8207": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -8963,7 +8963,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9173,8 +9173,8 @@
             "WR"
           ],
           "full_name": "Christian Watson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Quadriceps",
+          "injury_status": "Questionable",
           "player_id": "8167",
           "position": "WR",
           "status": "Active",
@@ -9271,9 +9271,9 @@
         "6790",
         "12501",
         "8167",
-        "7525",
-        "11604",
         "13317",
+        "11604",
+        "11655",
         "1466"
       ],
       "taxi": [
@@ -9887,7 +9887,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10425,7 +10425,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -10982,7 +10982,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -11067,7 +11067,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -11254,7 +11254,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -11668,8 +11668,8 @@
             "WR"
           ],
           "full_name": "Antonio Williams",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "13301",
           "position": "WR",
           "status": "Active",
@@ -11719,8 +11719,8 @@
             "RB"
           ],
           "full_name": "Aaron Jones Sr.",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "4199",
           "position": "RB",
           "status": "Active",
@@ -11787,8 +11787,8 @@
             "QB"
           ],
           "full_name": "Joe Burrow",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Undisclosed",
+          "injury_status": "Questionable",
           "player_id": "6770",
           "position": "QB",
           "status": "Active",
@@ -12174,7 +12174,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -12925,14 +12925,14 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 6,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
           ],
           "full_name": "Rashod Bateman",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Personal",
+          "injury_status": "NA",
           "player_id": "7571",
           "position": "WR",
           "status": "Active",
@@ -13582,7 +13582,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 9,
+          "depth_chart_order": 7,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -13975,8 +13975,8 @@
             "TE"
           ],
           "full_name": "T.J. Hockenson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Chest",
+          "injury_status": "Questionable",
           "player_id": "5844",
           "position": "TE",
           "status": "Active",
@@ -14294,7 +14294,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -15024,8 +15024,8 @@
             "WR"
           ],
           "full_name": "Stefon Diggs",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Knee",
+          "injury_status": "Questionable",
           "player_id": "2449",
           "position": "WR",
           "status": "Active",
@@ -15143,8 +15143,8 @@
             "WR"
           ],
           "full_name": "Brandon Aiyuk",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Lower Body",
+          "injury_status": "Questionable",
           "player_id": "6803",
           "position": "WR",
           "status": "Active",
@@ -15154,7 +15154,7 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -15273,7 +15273,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -27456,9 +27456,9 @@
             "6790",
             "12501",
             "8167",
-            "7525",
-            "11604",
             "13317",
+            "11604",
+            "11655",
             "1466"
           ],
           "starters_points": [
@@ -28501,9 +28501,9 @@
             "6790",
             "12501",
             "8167",
-            "7525",
-            "11604",
             "13317",
+            "11604",
+            "11655",
             "1466"
           ],
           "starters_points": [
@@ -29546,9 +29546,9 @@
             "6790",
             "12501",
             "8167",
-            "7525",
-            "11604",
             "13317",
+            "11604",
+            "11655",
             "1466"
           ],
           "starters_points": [
