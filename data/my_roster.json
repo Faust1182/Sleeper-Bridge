@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-23T13:49:15.518599+00:00",
+  "generated_at": "2026-12-23T22:56:24.571847+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -450,8 +450,8 @@
           "TE"
         ],
         "full_name": "Pat Freiermuth",
-        "injury_body_part": null,
-        "injury_status": null,
+        "injury_body_part": "Knee",
+        "injury_status": "Questionable",
         "player_id": "7600",
         "position": "TE",
         "status": "Active",
