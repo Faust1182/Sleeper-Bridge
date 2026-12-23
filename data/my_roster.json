@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-23T06:00:11.916832+00:00",
+  "generated_at": "2026-12-23T13:49:15.518599+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -162,7 +162,7 @@
         ],
         "full_name": "Ollie Gordon II",
         "injury_body_part": "Ankle",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "12495",
         "position": "RB",
         "status": "Active",
@@ -179,7 +179,7 @@
         ],
         "full_name": "Quinshon Judkins",
         "injury_body_part": "Concussion",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "12512",
         "position": "RB",
         "status": "Active",
@@ -314,8 +314,8 @@
           "TE"
         ],
         "full_name": "Dallas Goedert",
-        "injury_body_part": "Shoulder",
-        "injury_status": "Out",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "5022",
         "position": "TE",
         "status": "Active",
@@ -468,7 +468,7 @@
         ],
         "full_name": "Drake London",
         "injury_body_part": "Concussion",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "8112",
         "position": "WR",
         "status": "Active",
