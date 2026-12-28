@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-28T06:33:57.136127+00:00",
+  "generated_at": "2026-12-28T22:28:29.591265+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1157,7 +1157,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 27,
+      "daily_waivers_last_ran": 28,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -3263,7 +3263,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -3889,8 +3889,8 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
-          "depth_chart_position": "TE",
+          "depth_chart_order": null,
+          "depth_chart_position": null,
           "fantasy_positions": [
             "TE"
           ],
@@ -4362,7 +4362,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -4651,8 +4651,8 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
+          "depth_chart_order": null,
+          "depth_chart_position": null,
           "fantasy_positions": [
             "QB"
           ],
@@ -6546,7 +6546,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 8,
+          "depth_chart_order": 7,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9532,8 +9532,8 @@
             "TE"
           ],
           "full_name": "Colby Parkinson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hip",
+          "injury_status": "Questionable",
           "player_id": "6865",
           "position": "TE",
           "status": "Active",
@@ -10668,7 +10668,7 @@
     {
       "owner": {
         "display_name": "TheCamps",
-        "team_name": "Prayers for Jahmyr",
+        "team_name": "I\u2019m Just Kev",
         "user_id": "988586141739696128",
         "username": null
       },
@@ -10706,23 +10706,6 @@
           "status": "Active",
           "team": "NO",
           "years_exp": 2
-        },
-        {
-          "active": true,
-          "age": 25,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "full_name": "Will Howard",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "12511",
-          "position": "QB",
-          "status": "Active",
-          "team": "PIT",
-          "years_exp": 1
         },
         {
           "active": true,
@@ -11090,11 +11073,11 @@
             "QB"
           ],
           "full_name": "Malik Willis",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Abdomen",
+          "injury_status": "Out",
           "player_id": "8161",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "MIA",
           "years_exp": 4
         },

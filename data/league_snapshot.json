@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-28T06:33:57.136127+00:00",
+  "generated_at": "2026-12-28T22:28:29.591265+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2393,9 +2393,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1443052583705919488",
+    "last_message_id": "1443250283206418432",
     "last_message_text_map": null,
-    "last_message_time": 1798413055877,
+    "last_message_time": 1798460191111,
     "last_pinned_message_id": "1426341998603816960",
     "last_read_id": null,
     "league_id": "1314667834135040000",
@@ -2494,7 +2494,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 27,
+      "daily_waivers_last_ran": 28,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -3736,7 +3736,7 @@
     "11618": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -4651,23 +4651,6 @@
       "team": "SEA",
       "years_exp": 1
     },
-    "12511": {
-      "active": true,
-      "age": 25,
-      "depth_chart_order": 1,
-      "depth_chart_position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "full_name": "Will Howard",
-      "injury_body_part": null,
-      "injury_status": null,
-      "player_id": "12511",
-      "position": "QB",
-      "status": "Active",
-      "team": "PIT",
-      "years_exp": 1
-    },
     "12512": {
       "active": true,
       "age": 23,
@@ -5114,7 +5097,7 @@
     "13150": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 8,
+      "depth_chart_order": 7,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5811,8 +5794,8 @@
     "13400": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 3,
-      "depth_chart_position": "TE",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "fantasy_positions": [
         "TE"
       ],
@@ -6372,7 +6355,7 @@
     "4037": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6831,8 +6814,8 @@
     "5870": {
       "active": true,
       "age": 29,
-      "depth_chart_order": 1,
-      "depth_chart_position": "QB",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "fantasy_positions": [
         "QB"
       ],
@@ -7228,8 +7211,8 @@
         "TE"
       ],
       "full_name": "Colby Parkinson",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Hip",
+      "injury_status": "Questionable",
       "player_id": "6865",
       "position": "TE",
       "status": "Active",
@@ -8044,11 +8027,11 @@
         "QB"
       ],
       "full_name": "Malik Willis",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Abdomen",
+      "injury_status": "Out",
       "player_id": "8161",
       "position": "QB",
-      "status": "Active",
+      "status": "Inactive",
       "team": "MIA",
       "years_exp": 4
     },
@@ -9082,7 +9065,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -9539,8 +9522,8 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 3,
-          "depth_chart_position": "TE",
+          "depth_chart_order": null,
+          "depth_chart_position": null,
           "fantasy_positions": [
             "TE"
           ],
@@ -9887,7 +9870,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10176,8 +10159,8 @@
         {
           "active": true,
           "age": 29,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
+          "depth_chart_order": null,
+          "depth_chart_position": null,
           "fantasy_positions": [
             "QB"
           ],
@@ -11611,7 +11594,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 8,
+          "depth_chart_order": 7,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -13992,8 +13975,8 @@
             "TE"
           ],
           "full_name": "Colby Parkinson",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Hip",
+          "injury_status": "Questionable",
           "player_id": "6865",
           "position": "TE",
           "status": "Active",
@@ -14841,7 +14824,7 @@
       },
       "owner": {
         "display_name": "TheCamps",
-        "team_name": "Prayers for Jahmyr",
+        "team_name": "I\u2019m Just Kev",
         "user_id": "988586141739696128",
         "username": null
       },
@@ -14880,23 +14863,6 @@
           "status": "Active",
           "team": "NO",
           "years_exp": 2
-        },
-        {
-          "active": true,
-          "age": 25,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "full_name": "Will Howard",
-          "injury_body_part": null,
-          "injury_status": null,
-          "player_id": "12511",
-          "position": "QB",
-          "status": "Active",
-          "team": "PIT",
-          "years_exp": 1
         },
         {
           "active": true,
@@ -15264,11 +15230,11 @@
             "QB"
           ],
           "full_name": "Malik Willis",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Abdomen",
+          "injury_status": "Out",
           "player_id": "8161",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "MIA",
           "years_exp": 4
         },
@@ -15328,7 +15294,6 @@
       "players": [
         "10222",
         "11562",
-        "12511",
         "12520",
         "12529",
         "13296",
@@ -16140,7 +16105,7 @@
         "avatar": "https://sleepercdn.com/uploads/5d61667a49062bb7a84bd6961101cc63.jpg",
         "mention_pn": "on",
         "show_mascots": "off",
-        "team_name": "Prayers for Jahmyr"
+        "team_name": "I\u2019m Just Kev"
       },
       "settings": null,
       "user_id": "988586141739696128"
@@ -28458,6 +28423,29 @@
       ],
       "transactions": [
         {
+          "adds": null,
+          "consenter_ids": [
+            12
+          ],
+          "created": 1798460191086,
+          "creator": "988586141739696128",
+          "draft_picks": [],
+          "drops": {
+            "12511": 12
+          },
+          "leg": 16,
+          "metadata": null,
+          "roster_ids": [
+            12
+          ],
+          "settings": null,
+          "status": "complete",
+          "status_updated": 1798460191086,
+          "transaction_id": "1443250283101560832",
+          "type": "free_agent",
+          "waiver_budget": []
+        },
+        {
           "adds": {
             "4018": 1
           },
@@ -29569,7 +29557,6 @@
           "players": [
             "10222",
             "11562",
-            "12511",
             "12520",
             "12529",
             "13296",
@@ -29599,7 +29586,6 @@
           "players_points": {
             "10222": 0.0,
             "11562": 0.0,
-            "12511": 0.0,
             "12520": 0.0,
             "12529": 0.0,
             "13296": 0.0,
@@ -30614,7 +30600,6 @@
           "players": [
             "10222",
             "11562",
-            "12511",
             "12520",
             "12529",
             "13296",
@@ -30644,7 +30629,6 @@
           "players_points": {
             "10222": 0.0,
             "11562": 0.0,
-            "12511": 0.0,
             "12520": 0.0,
             "12529": 0.0,
             "13296": 0.0,
