@@ -60,7 +60,7 @@
       "season": "2029"
     }
   ],
-  "generated_at": "2026-12-30T06:27:17.118617+00:00",
+  "generated_at": "2026-12-30T19:31:45.405025+00:00",
   "league_id": "1314667834135040000",
   "roster": {
     "co_owners": [
@@ -349,7 +349,7 @@
         ],
         "full_name": "Deebo Samuel Sr.",
         "injury_body_part": "Shoulder",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "5872",
         "position": "WR",
         "status": "Active",
@@ -451,7 +451,7 @@
         ],
         "full_name": "Pat Freiermuth",
         "injury_body_part": "Knee",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "7600",
         "position": "TE",
         "status": "Active",
@@ -468,7 +468,7 @@
         ],
         "full_name": "Drake London",
         "injury_body_part": "Concussion",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "player_id": "8112",
         "position": "WR",
         "status": "Active",
@@ -518,8 +518,8 @@
           "RB"
         ],
         "full_name": "Chase Brown",
-        "injury_body_part": "Ankle",
-        "injury_status": "Out",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "9224",
         "position": "RB",
         "status": "Active",
