@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-31T06:22:04.237230+00:00",
+  "generated_at": "2026-12-31T19:50:54.918963+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2393,9 +2393,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1444047371242594304",
+    "last_message_id": "1444449013972615168",
     "last_message_text_map": null,
-    "last_message_time": 1798650231709,
+    "last_message_time": 1798745990798,
     "last_pinned_message_id": "1426341998603816960",
     "last_read_id": null,
     "league_id": "1314667834135040000",
@@ -2500,7 +2500,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 30,
+      "daily_waivers_last_ran": 31,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -2831,7 +2831,7 @@
       {
         "active": true,
         "age": 30,
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -3385,7 +3385,7 @@
     "11557": {
       "active": true,
       "age": 26,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "QB",
       "fantasy_positions": [
         "QB"
@@ -4190,8 +4190,8 @@
         "RB"
       ],
       "full_name": "Woody Marks",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Ankle",
+      "injury_status": "Questionable",
       "player_id": "12474",
       "position": "RB",
       "status": "Active",
@@ -6106,7 +6106,7 @@
     "2216": {
       "active": true,
       "age": 33,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6854,7 +6854,7 @@
     "5872": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -7132,8 +7132,8 @@
         "WR"
       ],
       "full_name": "Brandon Aiyuk",
-      "injury_body_part": null,
-      "injury_status": null,
+      "injury_body_part": "Lower Body",
+      "injury_status": "Out",
       "player_id": "6803",
       "position": "WR",
       "status": "Active",
@@ -9278,9 +9278,9 @@
         "12501",
         "8167",
         "7525",
-        "11604",
+        "1466",
         "11655",
-        "1466"
+        "11604"
       ],
       "taxi": [
         "12543",
@@ -9967,8 +9967,8 @@
             "RB"
           ],
           "full_name": "Woody Marks",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12474",
           "position": "RB",
           "status": "Active",
@@ -13180,7 +13180,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -14521,7 +14521,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -14811,37 +14811,38 @@
       "keepers": null,
       "league_id": "1314667834135040000",
       "metadata": {
-        "p_nick_10222": "Not Captain",
-        "p_nick_11562": "Not Captain",
+        "p_nick_10222": "J",
+        "p_nick_11562": ".",
         "p_nick_11577": "Shirley Checkdown",
         "p_nick_12511": "Not Captain",
-        "p_nick_12520": "Not Captain",
-        "p_nick_12529": "Not Captain",
-        "p_nick_13296": "Not Captain",
-        "p_nick_13320": "Not Captain",
-        "p_nick_13402": "Not Captain",
-        "p_nick_13670": "Not Captain",
-        "p_nick_1479": "Not Captain",
-        "p_nick_2133": "Not Captain",
-        "p_nick_2216": "Not Captain",
-        "p_nick_2449": "Not Captain",
+        "p_nick_12520": ".",
+        "p_nick_12529": ".",
+        "p_nick_13282": "\u2018",
+        "p_nick_13296": ".",
+        "p_nick_13320": ".",
+        "p_nick_13402": ".",
+        "p_nick_13670": "I",
+        "p_nick_1479": "T",
+        "p_nick_2133": ".",
+        "p_nick_2216": "V",
+        "p_nick_2449": ".",
         "p_nick_2505": "Not Captain",
-        "p_nick_4034": "Not Captain",
-        "p_nick_4943": "Not Captain",
-        "p_nick_5850": "Not Captain",
-        "p_nick_6783": "Not Captain",
-        "p_nick_6801": "Not Captain",
-        "p_nick_6803": "Not Captain",
-        "p_nick_6819": "Not Captain",
-        "p_nick_7588": "Not Captain",
-        "p_nick_7594": "Not Captain",
-        "p_nick_7694": "Not Captain",
-        "p_nick_8130": "Not Captain",
-        "p_nick_8161": "Not Captain",
-        "p_nick_8183": "Not Captain",
+        "p_nick_4034": ".",
+        "p_nick_4943": ".",
+        "p_nick_5850": "S",
+        "p_nick_6783": "U",
+        "p_nick_6801": ".",
+        "p_nick_6803": ".",
+        "p_nick_6819": "E",
+        "p_nick_7588": "M",
+        "p_nick_7594": ".",
+        "p_nick_7694": ".",
+        "p_nick_8130": ".",
+        "p_nick_8161": "K",
+        "p_nick_8183": ".",
         "p_nick_8207": "Not Captain",
-        "p_nick_9508": "Not Captain",
-        "p_nick_9997": "Not Captain",
+        "p_nick_9508": ".",
+        "p_nick_9997": ".",
         "record": "WWLWLLWWWWWWWW",
         "streak": "8W"
       },
@@ -15043,7 +15044,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -15168,8 +15169,8 @@
             "WR"
           ],
           "full_name": "Brandon Aiyuk",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Lower Body",
+          "injury_status": "Out",
           "player_id": "6803",
           "position": "WR",
           "status": "Active",
@@ -28857,9 +28858,9 @@
             "12501",
             "8167",
             "7525",
-            "11604",
+            "1466",
             "11655",
-            "1466"
+            "11604"
           ],
           "starters_points": [
             0.0,
@@ -29902,9 +29903,9 @@
             "12501",
             "8167",
             "7525",
-            "11604",
+            "1466",
             "11655",
-            "1466"
+            "11604"
           ],
           "starters_points": [
             0.0,

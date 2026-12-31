@@ -1069,7 +1069,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-31T06:22:04.237230+00:00",
+  "generated_at": "2026-12-31T19:50:54.918963+00:00",
   "league": {
     "league_id": "1314667834135040000",
     "name": "TKE Alumni Fantasy Football",
@@ -1157,7 +1157,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 30,
+      "daily_waivers_last_ran": 31,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -1485,7 +1485,7 @@
       {
         "active": true,
         "age": 30,
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -3536,20 +3536,20 @@
         },
         {
           "active": true,
-          "age": 24,
+          "age": 37,
           "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "full_name": "Brock Bowers",
+          "full_name": "Travis Kelce",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "11604",
+          "player_id": "1466",
           "position": "TE",
           "status": "Active",
-          "team": "LV",
-          "years_exp": 2
+          "team": "KC",
+          "years_exp": 13
         },
         {
           "active": true,
@@ -3570,20 +3570,20 @@
         },
         {
           "active": true,
-          "age": 37,
+          "age": 24,
           "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "full_name": "Travis Kelce",
+          "full_name": "Brock Bowers",
           "injury_body_part": null,
           "injury_status": null,
-          "player_id": "1466",
+          "player_id": "11604",
           "position": "TE",
           "status": "Active",
-          "team": "KC",
-          "years_exp": 13
+          "team": "LV",
+          "years_exp": 2
         }
       ],
       "taxi": [
@@ -4436,8 +4436,8 @@
             "RB"
           ],
           "full_name": "Woody Marks",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12474",
           "position": "RB",
           "status": "Active",
@@ -4829,8 +4829,8 @@
             "RB"
           ],
           "full_name": "Woody Marks",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Ankle",
+          "injury_status": "Questionable",
           "player_id": "12474",
           "position": "RB",
           "status": "Active",
@@ -8560,7 +8560,7 @@
         {
           "active": true,
           "age": 26,
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -10203,7 +10203,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -10863,7 +10863,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -10988,8 +10988,8 @@
             "WR"
           ],
           "full_name": "Brandon Aiyuk",
-          "injury_body_part": null,
-          "injury_status": null,
+          "injury_body_part": "Lower Body",
+          "injury_status": "Out",
           "player_id": "6803",
           "position": "WR",
           "status": "Active",
@@ -11273,7 +11273,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
