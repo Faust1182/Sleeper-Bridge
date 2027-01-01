@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-01T06:55:12.434022+00:00",
+  "generated_at": "2027-01-01T19:52:13.008255+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -2500,7 +2500,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 5461,
       "daily_waivers_hour": 9,
-      "daily_waivers_last_ran": 31,
+      "daily_waivers_last_ran": 1,
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 4,
@@ -2939,8 +2939,8 @@
           "TE"
         ],
         "full_name": "Pat Freiermuth",
-        "injury_body_part": "Knee",
-        "injury_status": "Questionable",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "7600",
         "position": "TE",
         "status": "Active",
@@ -2956,8 +2956,8 @@
           "WR"
         ],
         "full_name": "Drake London",
-        "injury_body_part": "Concussion",
-        "injury_status": "Questionable",
+        "injury_body_part": null,
+        "injury_status": null,
         "player_id": "8112",
         "position": "WR",
         "status": "Active",
@@ -4490,7 +4490,7 @@
     "12501": {
       "active": true,
       "age": 23,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -5246,7 +5246,7 @@
       ],
       "full_name": "Carnell Tate",
       "injury_body_part": "Ankle",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "13279",
       "position": "WR",
       "status": "Active",
@@ -5460,7 +5460,7 @@
     "13301": {
       "active": true,
       "age": 22,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -5704,8 +5704,8 @@
         "WR"
       ],
       "full_name": "Denzel Boston",
-      "injury_body_part": "Hamstring",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "13346",
       "position": "WR",
       "status": "Active",
@@ -5817,8 +5817,8 @@
     "13400": {
       "active": true,
       "age": 22,
-      "depth_chart_order": null,
-      "depth_chart_position": null,
+      "depth_chart_order": 4,
+      "depth_chart_position": "TE",
       "fantasy_positions": [
         "TE"
       ],
@@ -5902,7 +5902,7 @@
     "13414": {
       "active": true,
       "age": 25,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -6072,7 +6072,7 @@
     "1479": {
       "active": true,
       "age": 34,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "fantasy_positions": [
         "WR"
@@ -6106,7 +6106,7 @@
     "2216": {
       "active": true,
       "age": 33,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -6140,7 +6140,7 @@
     "2449": {
       "active": true,
       "age": 33,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -6344,7 +6344,7 @@
     "4034": {
       "active": true,
       "age": 30,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "fantasy_positions": [
         "RB"
@@ -6640,7 +6640,7 @@
       ],
       "full_name": "DJ Moore",
       "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "player_id": "4983",
       "position": "WR",
       "status": "Active",
@@ -6894,8 +6894,8 @@
         "TE"
       ],
       "full_name": "Dawson Knox",
-      "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_body_part": "Ankle",
+      "injury_status": "Out",
       "player_id": "5906",
       "position": "TE",
       "status": "Active",
@@ -7047,8 +7047,8 @@
         "WR"
       ],
       "full_name": "CeeDee Lamb",
-      "injury_body_part": "Shoulder",
-      "injury_status": "Questionable",
+      "injury_body_part": "Concussion",
+      "injury_status": "Doubtful",
       "player_id": "6786",
       "position": "WR",
       "status": "Active",
@@ -7438,8 +7438,8 @@
         "TE"
       ],
       "full_name": "Kyle Pitts Sr.",
-      "injury_body_part": "Foot",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "7553",
       "position": "TE",
       "status": "Active",
@@ -7517,7 +7517,7 @@
     "7571": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 7,
+      "depth_chart_order": 6,
       "depth_chart_position": null,
       "fantasy_positions": [
         "WR"
@@ -7591,8 +7591,8 @@
         "TE"
       ],
       "full_name": "Pat Freiermuth",
-      "injury_body_part": "Knee",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "7600",
       "position": "TE",
       "status": "Active",
@@ -7676,8 +7676,8 @@
         "WR"
       ],
       "full_name": "Drake London",
-      "injury_body_part": "Concussion",
-      "injury_status": "Questionable",
+      "injury_body_part": null,
+      "injury_status": null,
       "player_id": "8112",
       "position": "WR",
       "status": "Active",
@@ -8061,7 +8061,7 @@
     "8167": {
       "active": true,
       "age": 27,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "fantasy_positions": [
         "WR"
@@ -8849,7 +8849,7 @@
         {
           "active": true,
           "age": 23,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9173,7 +9173,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -9545,8 +9545,8 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 4,
+          "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
           ],
@@ -9562,7 +9562,7 @@
         {
           "active": true,
           "age": 25,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -10120,8 +10120,8 @@
             "WR"
           ],
           "full_name": "Denzel Boston",
-          "injury_body_part": "Hamstring",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "13346",
           "position": "WR",
           "status": "Active",
@@ -11668,7 +11668,7 @@
         {
           "active": true,
           "age": 22,
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -11777,7 +11777,7 @@
           ],
           "full_name": "DJ Moore",
           "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "4983",
           "position": "WR",
           "status": "Active",
@@ -11844,8 +11844,8 @@
             "TE"
           ],
           "full_name": "Kyle Pitts Sr.",
-          "injury_body_part": "Foot",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7553",
           "position": "TE",
           "status": "Active",
@@ -12373,8 +12373,8 @@
             "TE"
           ],
           "full_name": "Dawson Knox",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": "Ankle",
+          "injury_status": "Out",
           "player_id": "5906",
           "position": "TE",
           "status": "Active",
@@ -12407,8 +12407,8 @@
             "WR"
           ],
           "full_name": "CeeDee Lamb",
-          "injury_body_part": "Shoulder",
-          "injury_status": "Questionable",
+          "injury_body_part": "Concussion",
+          "injury_status": "Doubtful",
           "player_id": "6786",
           "position": "WR",
           "status": "Active",
@@ -12931,7 +12931,7 @@
         {
           "active": true,
           "age": 27,
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -13374,7 +13374,7 @@
           ],
           "full_name": "Carnell Tate",
           "injury_body_part": "Ankle",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "player_id": "13279",
           "position": "WR",
           "status": "Active",
@@ -14629,8 +14629,8 @@
             "TE"
           ],
           "full_name": "Pat Freiermuth",
-          "injury_body_part": "Knee",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "7600",
           "position": "TE",
           "status": "Active",
@@ -14646,8 +14646,8 @@
             "WR"
           ],
           "full_name": "Drake London",
-          "injury_body_part": "Concussion",
-          "injury_status": "Questionable",
+          "injury_body_part": null,
+          "injury_status": null,
           "player_id": "8112",
           "position": "WR",
           "status": "Active",
@@ -15010,7 +15010,7 @@
         {
           "active": true,
           "age": 34,
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -15044,7 +15044,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -15061,7 +15061,7 @@
         {
           "active": true,
           "age": 33,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -15078,7 +15078,7 @@
         {
           "active": true,
           "age": 30,
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
