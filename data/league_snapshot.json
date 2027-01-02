@@ -2380,7 +2380,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T06:15:36.882799+00:00",
+  "generated_at": "2027-01-02T13:50:58.687053+00:00",
   "league": {
     "avatar": "92540ad72fadfc35b744be10325426b8",
     "bracket_id": 1438816585954373632,
@@ -5834,7 +5834,7 @@
     "13402": {
       "active": true,
       "age": 24,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "SWR",
       "fantasy_positions": [
         "WR"
@@ -14976,7 +14976,7 @@
         {
           "active": true,
           "age": 24,
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -15383,13 +15383,13 @@
       "starters": [
         "8183",
         "7594",
-        "5850",
+        "7588",
         "9997",
         "6801",
         "13670",
         "8130",
         "1479",
-        "7588"
+        "5850"
       ],
       "taxi": [
         "13296",
@@ -29806,13 +29806,13 @@
           "starters": [
             "8183",
             "7594",
-            "5850",
+            "7588",
             "9997",
             "6801",
             "13670",
             "8130",
             "1479",
-            "7588"
+            "5850"
           ],
           "starters_points": [
             0.0,
@@ -30851,13 +30851,13 @@
           "starters": [
             "8183",
             "7594",
-            "5850",
+            "7588",
             "9997",
             "6801",
             "13670",
             "8130",
             "1479",
-            "7588"
+            "5850"
           ],
           "starters_points": [
             0.0,
